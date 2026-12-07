@@ -2,7 +2,7 @@ name: collect-live
 
 on:
   schedule:
-    - cron: "7 0 * * *"   # 매일 09:07 KST (00:07 UTC), 하루 한 번
+    - cron: "7 * * * *"      # 매시 7분 (1시간마다)
   workflow_dispatch: {}    # Actions 탭에서 수동 실행
 
 permissions:
@@ -24,10 +24,12 @@ jobs:
         run: node scripts/selftest.mjs
       - name: 실제 공개 원천 조회 후 저장
         run: node scripts/collect.mjs
+      - name: 환율·종목·뉴스 조회 후 저장
+        run: node scripts/collect-board.mjs
       - name: 저장 결과 커밋
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add data/live-state.json
+          git add data/live-state.json data/board.json
           git diff --cached --quiet || git commit -m "live: $(TZ=Asia/Seoul date +%F) 조회 결과"
           git push
