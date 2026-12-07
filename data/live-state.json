@@ -32,25 +32,25 @@
       "record_id": "seoul-temperature-2m-2026-12-07",
       "signal_id": "seoul-temperature-2m",
       "record_date": "2026-12-07",
-      "normalized_value": 11.5,
+      "normalized_value": 7.7,
       "unit": "°C",
       "first_fetched_at": "2026-12-07T01:34:42.024Z",
-      "last_fetched_at": "2026-12-07T01:34:42.024Z",
+      "last_fetched_at": "2026-12-07T11:25:37.857Z",
       "reading": {
         "signal_id": "seoul-temperature-2m",
-        "normalized_value": 11.5,
+        "normalized_value": 7.7,
         "unit": "°C",
         "source_name": "Open-Meteo Forecast API (current)",
         "source_url": "https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.978&current=temperature_2m&timezone=Asia%2FSeoul",
-        "source_time": "2026-12-07T01:30:00.000Z",
-        "fetched_at": "2026-12-07T01:34:42.024Z",
+        "source_time": "2026-12-07T11:15:00.000Z",
+        "fetched_at": "2026-12-07T11:25:37.857Z",
         "record_timezone": "Asia/Seoul",
         "record_date": "2026-12-07"
       },
       "raw": {
         "path": "current.temperature_2m",
-        "value": 11.5,
-        "time": "2026-12-07T10:30",
+        "value": 7.7,
+        "time": "2026-12-07T20:15",
         "utc_offset_seconds": 32400,
         "unit": "°C"
       }
@@ -58,12 +58,12 @@
   ],
   "current_reading": {
     "signal_id": "seoul-temperature-2m",
-    "normalized_value": 11.5,
+    "normalized_value": 7.7,
     "unit": "°C",
     "source_name": "Open-Meteo Forecast API (current)",
     "source_url": "https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.978&current=temperature_2m&timezone=Asia%2FSeoul",
-    "source_time": "2026-12-07T01:30:00.000Z",
-    "fetched_at": "2026-12-07T01:34:42.024Z",
+    "source_time": "2026-12-07T11:15:00.000Z",
+    "fetched_at": "2026-12-07T11:25:37.857Z",
     "record_timezone": "Asia/Seoul",
     "record_date": "2026-12-07"
   },
@@ -71,12 +71,12 @@
     "freshness": "fresh",
     "error_code": "none"
   },
-  "last_delta": 2,
+  "last_delta": 5.8,
   "last_comparison": {
     "state": "comparable",
     "direction": "decrease",
-    "magnitude": 2,
-    "signed": -2,
+    "magnitude": 5.8,
+    "signed": -5.8,
     "unit": "°C",
     "previous_date": "2026-10-31",
     "previous_value": 13.5,
@@ -84,12 +84,12 @@
   },
   "last_run": {
     "fixture_id": null,
-    "virtual_now": "2026-12-07T01:34:42.024Z",
-    "attempted_at": "2026-12-07T01:34:41.016Z",
+    "virtual_now": "2026-12-07T11:25:37.857Z",
+    "attempted_at": "2026-12-07T11:25:37.679Z",
     "outcome": "success",
     "error_code": "none",
     "retry_after_seconds": null,
     "message": null
   },
-  "sequence": 3
+  "sequence": 4
 }
