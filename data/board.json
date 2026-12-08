@@ -1,201 +1,201 @@
 {
-  "fetched_at": "2026-12-07T11:25:37.970Z",
+  "fetched_at": "2026-12-08T01:52:00.654Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1312.43,
-      "previous_close": 1318.08,
-      "change_pct": -0.43,
+      "price": 1314.05,
+      "previous_close": 1312.5,
+      "change_pct": 0.12,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-07T11:25:28.000Z",
+      "market_time": "2026-12-08T01:51:51.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-07T11:25:38.171Z",
+    "fetched_at": "2026-12-08T01:52:00.792Z",
     "stale": false
   },
   "stocks_kr": {
     "data": [
       {
-        "symbol": "000270.KS",
-        "price": 100000,
-        "previous_close": 97900,
-        "change_pct": 2.15,
+        "symbol": "373220.KS",
+        "price": 318500,
+        "previous_close": 302000,
+        "change_pct": 5.46,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-07T06:30:05.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000270.KS?range=1d&interval=1d",
-        "name": "기아"
-      },
-      {
-        "symbol": "207940.KS",
-        "price": 1338000,
-        "previous_close": 1314000,
-        "change_pct": 1.83,
-        "currency": "KRW",
-        "exchange": "KSE",
-        "market_time": "2026-12-07T06:30:29.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/207940.KS?range=1d&interval=1d",
-        "name": "삼성바이오로직스"
-      },
-      {
-        "symbol": "035720.KS",
-        "price": 30850,
-        "previous_close": 30450,
-        "change_pct": 1.31,
-        "currency": "KRW",
-        "exchange": "KSE",
-        "market_time": "2026-12-07T06:30:12.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/035720.KS?range=1d&interval=1d",
-        "name": "카카오"
+        "market_time": "2026-12-08T01:31:59.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/373220.KS?range=1d&interval=1d",
+        "name": "LG에너지솔루션"
       },
       {
         "symbol": "105560.KS",
-        "price": 149300,
+        "price": 155900,
         "previous_close": 149300,
-        "change_pct": 0,
+        "change_pct": 4.42,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-07T06:30:22.000Z",
+        "market_time": "2026-12-08T01:31:58.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/105560.KS?range=1d&interval=1d",
         "name": "KB금융"
       },
       {
-        "symbol": "068270.KS",
-        "price": 217500,
-        "previous_close": 218000,
-        "change_pct": -0.23,
+        "symbol": "005380.KS",
+        "price": 270000,
+        "previous_close": 268000,
+        "change_pct": 0.75,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-07T06:30:25.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/068270.KS?range=1d&interval=1d",
-        "name": "셀트리온"
+        "market_time": "2026-12-08T01:32:00.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/005380.KS?range=1d&interval=1d",
+        "name": "현대차"
+      },
+      {
+        "symbol": "000270.KS",
+        "price": 100400,
+        "previous_close": 100000,
+        "change_pct": 0.4,
+        "currency": "KRW",
+        "exchange": "KSE",
+        "market_time": "2026-12-08T01:31:58.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000270.KS?range=1d&interval=1d",
+        "name": "기아"
+      },
+      {
+        "symbol": "035720.KS",
+        "price": 30950,
+        "previous_close": 30850,
+        "change_pct": 0.32,
+        "currency": "KRW",
+        "exchange": "KSE",
+        "market_time": "2026-12-08T01:31:57.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/035720.KS?range=1d&interval=1d",
+        "name": "카카오"
       }
     ],
-    "fetched_at": "2026-12-07T11:25:38.356Z",
+    "fetched_at": "2026-12-08T01:52:00.918Z",
     "stale": false
   },
   "stocks_us": {
     "data": [
       {
-        "symbol": "AAPL",
-        "price": 345.87,
-        "previous_close": 346.85,
-        "change_pct": -0.28,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-04T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1d&interval=1d",
-        "name": "애플"
-      },
-      {
         "symbol": "META",
-        "price": 625.7,
-        "previous_close": 627.51,
-        "change_pct": -0.29,
+        "price": 650.6,
+        "previous_close": 625.7,
+        "change_pct": 3.98,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-04T21:00:01.000Z",
+        "market_time": "2026-12-07T21:00:00.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=1d&interval=1d",
         "name": "메타"
       },
       {
-        "symbol": "AMZN",
-        "price": 254.52,
-        "previous_close": 258.78,
-        "change_pct": -1.65,
+        "symbol": "MSFT",
+        "price": 458.57,
+        "previous_close": 450,
+        "change_pct": 1.9,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-04T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1d&interval=1d",
-        "name": "아마존"
-      },
-      {
-        "symbol": "GOOGL",
-        "price": 285.39,
-        "previous_close": 291.71,
-        "change_pct": -2.17,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-04T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=1d&interval=1d",
-        "name": "알파벳"
+        "market_time": "2026-12-07T21:00:01.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=1d&interval=1d",
+        "name": "마이크로소프트"
       },
       {
         "symbol": "NFLX",
-        "price": 57.98,
-        "previous_close": 59.78,
-        "change_pct": -3.01,
+        "price": 58.98,
+        "previous_close": 57.98,
+        "change_pct": 1.72,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-04T21:00:01.000Z",
+        "market_time": "2026-12-07T21:00:00.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX?range=1d&interval=1d",
         "name": "넷플릭스"
+      },
+      {
+        "symbol": "AAPL",
+        "price": 349.46,
+        "previous_close": 345.87,
+        "change_pct": 1.04,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-07T21:00:01.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1d&interval=1d",
+        "name": "애플"
+      },
+      {
+        "symbol": "GOOGL",
+        "price": 287.75,
+        "previous_close": 285.17,
+        "change_pct": 0.9,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-07T21:00:01.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=1d&interval=1d",
+        "name": "알파벳"
       }
     ],
-    "fetched_at": "2026-12-07T11:25:38.456Z",
+    "fetched_at": "2026-12-08T01:52:01.035Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "[亞증시-종합] 엔비디아 불안에 홍콩 빼고 약세…臺 5%↓ - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoeGRoZ2x1V2VGWUJDSzhJNjdYN0Nmc2dxRDVzaC1MSUV4MXUwYWNIQ1dwWFZYdS1ITDM3TGJ5aW82RU1yT1RsdTVlZF9HWXlLQWNmQ2JySUFxc0JwOUJfZzFqd243ZUs1S3dTZnBTMnE?oc=5",
-        "published_at": "2026-12-07T10:23:48.000Z",
-        "source": "연합인포맥스"
+        "title": "미 증시 '23시간 시대' 개막...AI 불안·합병 무산에 기술주 '출렁' - YTN",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00d1VVYkgyaGRKZ29CcHA0RFp0ZlJGa1QtNFZocG50T01nRGZBMk11RnZnYzN4ekE4amtuMmN2aDdReWpwVmNCWHJQMHloMXZqWXR1YjdMZUNhejUzZC1ad3JRdXhFZ09jUVhBczRoRQ?oc=5",
+        "published_at": "2026-12-07T20:51:00.000Z",
+        "source": "YTN"
       },
       {
         "category": "증시",
-        "title": "미국 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다 - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3FaQnlBSGVFR21LNXJ1NGxRZU9NUWUyeXZSQVFPeGFCVkFjUzR2ZV9aM19qcG9TWTRndFZOYzJ6RFZIZ2g1RlRuYzlVM1JSQlFjX0R4NXJnOWVxcGfSAWNBVV95cUxQczl5VXFpaWxGLWZJNldfNXFlVUpSN0hHMFJDa1ZzN3N3eFQ4R0RCZ0hDeVd3dVE2OUhyNnFWSVphaWlpdGtYVG5JODVyUXRrT2pWYzZtc3BUQ1REUldVcHpsMlU?oc=5",
-        "published_at": "2026-12-07T08:37:09.000Z",
-        "source": "BBC"
-      },
-      {
-        "category": "경제",
-        "title": "코리아넷뉴스 - OECD, 대한민국 경제성장률 3.8%로 상향 - 문화체육관광부 한국문화원",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTHpvM2ZXdmRnZUdobUFBWjRBT0Y1cGF5ZElENHd2UHZ0QnZaXzR1NFM0TzkwMTF3TG8xTWNJSUZpS2h0U3B1aGdwdW1veFUzbEQ5T2psMFFKZWxBazlTaFpjek15M3B6RzRKaV9RZ280MEtKa2xaZmxqVlp3eUgyYzIzb09FV01UdnlWSFNRVXhqQklXWU54ZDdFVWo4NlFYMnppb3llbEZBWjhkOXdoT3Vyd085aGdRM1VDVGJWLS1MY3dibEd3V0lZei1TdE50MmdlTHlua184cnU3bmhaRjNRWlFDczJvbUxNYlRtVXM1aThlblE?oc=5",
-        "published_at": "2026-12-07T09:11:14.000Z",
-        "source": "문화체육관광부 한국문화원"
-      },
-      {
-        "category": "경제",
-        "title": "2027년 국내외 경제 전망 - PwC",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzZUdEYkVFQUpLdnZWQl9kUGV2SXNXd25PWE5zNVFRVHFNenQtbnlwdFJWQ2pxaUVCbzdzUjJVb1QxWmVBWExtcGd1YWtPclFZSGhZUWdzNHc0NVdyaXMybklVdUdVX2F2cFBBbFUtdnpyVzdhSzBDNk1tQm9JNVk?oc=5",
-        "published_at": "2026-12-07T07:44:10.000Z",
-        "source": "PwC"
-      },
-      {
-        "category": "산업",
-        "title": "'강금실 행적' 따라가는 언니 업체‥방위산업·베트남까지? - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16OGdRQUlWZHBHTkdFbVJDSTBtSVVXRUlfelA1bEdEdWtEa3ZaLWozVGQ4Y21qTGVnRUFCTkd5OEtuR1JXaWhJRUJUQUJnTmhQTV84RE1EcGxpSTE2ZHY3WXFKYjZmSW9xUEkwUmduYW1zc2RSRHRJcNIBeEFVX3lxTE1NbktYZW56N3VHRm5YUkFMS1doTE51UEU2S1Q1X193Qnl5dnVyYjRjOWQtMEZ5dW1UUVkycFVtQm9TQXdEVzB2N1VGRUp0dkFYQ2FGTnBUTFZmeHNfWi1IQmc3RkcteUptWS03Q0luTzlOWWhLdHBwMA?oc=5",
-        "published_at": "2026-12-07T11:05:57.000Z",
+        "title": "오늘의 증시 - MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tQmNleE1WZEVyRkZSWHZLNVpqM1NPM3NfYk93QmhzWEdWZkVINHZDTXRJYnVGek1OUDZvWmsyU1c1a3dQSWlEejNGWGNIVmR3clp2cU1oRzBLWDRJMnpYWG9xd3Fyek56aEZjdkIyMV92Qy11dUlR0gF3QVVfeXFMTktDQmZUMXc3SnVheHBiazF6NTkzc1RkRFliUEFCR1Y0VUpZWURWZHpSaXQtSnFHSmpPTzdZQy1EYlZfWU5xRGtyUnFnWS1sa3QwUTRnOUVhRXV5cWdUTC10X3BrUThPeHdlX3QwZXFLSjhZUUFfVnM?oc=5",
+        "published_at": "2026-12-08T00:42:02.000Z",
         "source": "MBC 뉴스"
       },
       {
+        "category": "경제",
+        "title": "‘재벌’ 견제 끈질긴 잽으로…경제개혁연대 20년의 길 - 한겨레",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMdDRIMVlxMlgwMEtNU0pzREozdkNRX1dyaXVIZHFFYXZEcFlyVVJPaXZVU0dmVnZ2X2d1dnVJOEhyaHA2elc0M0R1cUkzS0dhSlFWdXltZENMa1FlcFlRR2ZWS25DbXdYc3A3RlVDWnhSQQ?oc=5",
+        "published_at": "2026-12-07T22:41:00.000Z",
+        "source": "한겨레"
+      },
+      {
+        "category": "경제",
+        "title": "제6차 한-오만 경제협력위원회 개최 - 산업통상부",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4ZGtUbzV2UGhxcW0wZEJuT1hTRGt2aDZNVklaQ2NjN3hscUE3dWxCTDJnT0x4QzVQTG4yM2JmaUxKMjl1NHVLVENXdHpsX01rM0J2OWhzT2xURTY4S01tZHIzZ2FZaXFTb21xSw?oc=5",
+        "published_at": "2026-12-07T23:34:20.000Z",
+        "source": "산업통상부"
+      },
+      {
         "category": "산업",
-        "title": "산업부문 저탄소 전환정책 포럼(3차) 개최 - 국가기후위기대응위원회",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQkN2WGpDZ2QzWDZDWVFtUHZXc3dSeVRGQnNhWjN6TUFBTGFJcGtCU2hKb3hqUVFwMHdzR21MbUs4eXZrS3JkSndQREN1bUdyVmpwWC1SZXdWVnQyV2NEYU9wYjZtSVk5bkJjQnNHZjNOaExtbUgxcVBjMER1UlhzbVkzWUx2dXNkOFZiUDdWYUgxN2haal81bTl1YlVQU0VjT01UR3V5dWJKQVZXV3lqcWdYT0dWRVRoaTJWZHRDamhtUzFoeG4wOWZ1emktX1hxc29tRnNZSQ?oc=5",
-        "published_at": "2026-12-07T08:00:15.000Z",
-        "source": "국가기후위기대응위원회"
+        "title": "경상북도․안동시, 농식품 가공산업 발전 방안 모색 - 데일리대구경북뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hNDhuZlhMZ2NhXzhrTm43a3EwVkJxc19vcTlSdk4wenNGOWFEU1d2NVZsSi1ZZF9Ccld0S3U2U0pUT1dzTXNnRDQwS25vSGFrV291bC1CUWRtUm1oOWtaY240S2o5dw?oc=5",
+        "published_at": "2026-12-08T00:47:10.000Z",
+        "source": "데일리대구경북뉴스"
+      },
+      {
+        "category": "산업",
+        "title": "금산군, 공공임대형 지식산업센터 건립…2028년 7월 준공 - 뉴데일리 충청세종",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BTmpjdXJlcFlQUW53YWFWd2NnbHVQNzZSdW1YcHhhTmxHcDZwLS1fcmRQZmYyaGs3NEg4U2hDM2ZTUVp1c2N0aHpndUtyT1liR2dFWUJ5RDhLemlyNTQxYkhIMDZZUkNKcU5BWmNKZkNqSktNY0M3QTZR0gF_QVVfeXFMT2ZyMkRJRlVqOUszUm9aVVcyN3JhRWNNLXJBZEpoQmZkdzJuYmhMZ2tlZUc4N0xfZXpyb0laNUNObFcwQWdfc0xoTVVfaFdaeklWRDlkQXF2OS05ZkQxdXphOHNlaEhjWWFCSnhkajhYNExRNm0yVW5TVU1NWm9Wcw?oc=5",
+        "published_at": "2026-12-08T01:02:00.000Z",
+        "source": "뉴데일리 충청세종"
       },
       {
         "category": "글로벌",
-        "title": "신자유주의 부작용과 한국 외교 과제 : 네이버 블로그 - Naver Blog",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcGJPMVlibkJqMnR4RHh3Y3VsOXJONjhHblhzcjd5MnNxSGU0Ujc1N2VnTmplVlVIdDZNcTQ2dlNBS3hCUW1HOUF3TjNBWHF0dlA1NHg5WUVlTkg1M1BqR1ZzS0FfdDN2UDUxTm5zRGl3VmdKdUhGWkFOYzhWZXZtdnNEeFVya1laMTVZVDdB?oc=5",
-        "published_at": "2026-12-07T09:00:40.000Z",
-        "source": "Naver Blog"
+        "title": "중국, 세계 제조업 30% 차지…서방 공급망 흔들고 경제위기 경고 - 전남일보|진일보",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uTzJlM09YWFRQMkdEM1M5UFV0MVdKNGM4TEJsTGkzVGp1WFJ2WFY5R2Z1MDlKUUFlRkJBdjZXa0o2N285ZGZ0ZjJ4c1RvYk1acGZIT2pTTFN5NDRzaDFYTlhmN3VtRlhZNVJSTWx0dw?oc=5",
+        "published_at": "2026-12-08T00:35:44.000Z",
+        "source": "전남일보|진일보"
       },
       {
         "category": "글로벌",
-        "title": "\"美 AI 경제의 승자는 '베테랑'\"…시니어 구인공고 18% 급증 - 자유일보",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RZC00b0M0WVhLSHA4amNGS3FoeGc0aGp6TjFyR1lBcnVXU2ZaUGV1VXZJcjFKX0JtNlBMSXdKUEdNTXNkcVhSdTFhcEJmTmg0bHZ2YlJoa3Q0clFPR19hNWxWX09HanhPVjYw?oc=5",
-        "published_at": "2026-12-07T07:00:00.000Z",
-        "source": "자유일보"
+        "title": "\"중국, 세계 제조업 30% 장악\"…중국發 글로벌 경제위기 경고도 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00TTNqRzlraEhOX2N6bjBDb0FYZHZVdC11SVotRy1DUHBKV28wWnpiZWM2VVBId0wzRXNxdUJ1dGFqQXNFTmN5dlRnZnRPX3FWcU5HSE1Sa2luS1nSAWBBVV95cUxOZ0plWU9UaU45cS1Tc1JmYktUNzhqTGRKOFNWcjJxR1dydTJVYVhNcDF6eUlBWURFdGlXNFR3NmRhblM2NkpHSHlxRHFpN1FvVGR6SVhHbTFzOXRueTNlU2g?oc=5",
+        "published_at": "2026-12-07T21:25:18.000Z",
+        "source": "연합뉴스"
       }
     ],
-    "fetched_at": "2026-12-07T11:25:39.995Z",
+    "fetched_at": "2026-12-08T01:52:02.783Z",
     "stale": false
   }
 }
