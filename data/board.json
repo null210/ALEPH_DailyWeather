@@ -1,78 +1,78 @@
 {
-  "fetched_at": "2026-12-09T00:03:36.130Z",
+  "fetched_at": "2026-12-09T11:08:54.355Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1319.88,
+      "price": 1320.86,
       "previous_close": 1318.11,
-      "change_pct": 0.13,
+      "change_pct": 0.21,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-09T00:03:34.000Z",
+      "market_time": "2026-12-09T11:08:45.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-09T00:03:36.369Z",
+    "fetched_at": "2026-12-09T11:08:54.542Z",
     "stale": false
   },
   "stocks_kr": {
     "data": [
       {
-        "symbol": "373220.KS",
-        "price": 326000,
-        "previous_close": 302000,
-        "change_pct": 7.95,
-        "currency": "KRW",
-        "exchange": "KSE",
-        "market_time": "2026-12-08T06:30:11.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/373220.KS?range=1d&interval=1d",
-        "name": "LG에너지솔루션"
-      },
-      {
-        "symbol": "105560.KS",
-        "price": 154700,
-        "previous_close": 149300,
-        "change_pct": 3.62,
-        "currency": "KRW",
-        "exchange": "KSE",
-        "market_time": "2026-12-08T06:30:24.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/105560.KS?range=1d&interval=1d",
-        "name": "KB금융"
-      },
-      {
-        "symbol": "000660.KS",
-        "price": 1270000,
-        "previous_close": 1234000,
-        "change_pct": 2.92,
-        "currency": "KRW",
-        "exchange": "KSE",
-        "market_time": "2026-12-08T06:30:12.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?range=1d&interval=1d",
-        "name": "SK하이닉스"
-      },
-      {
         "symbol": "207940.KS",
-        "price": 1364000,
-        "previous_close": 1338000,
-        "change_pct": 1.94,
+        "price": 1430000,
+        "previous_close": 1364000,
+        "change_pct": 4.84,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-08T06:30:23.000Z",
+        "market_time": "2026-12-09T06:30:02.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/207940.KS?range=1d&interval=1d",
         "name": "삼성바이오로직스"
       },
       {
-        "symbol": "035720.KS",
-        "price": 31250,
-        "previous_close": 30850,
-        "change_pct": 1.3,
+        "symbol": "373220.KS",
+        "price": 332500,
+        "previous_close": 326000,
+        "change_pct": 1.99,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-08T06:30:02.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/035720.KS?range=1d&interval=1d",
-        "name": "카카오"
+        "market_time": "2026-12-09T06:30:11.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/373220.KS?range=1d&interval=1d",
+        "name": "LG에너지솔루션"
+      },
+      {
+        "symbol": "005380.KS",
+        "price": 274500,
+        "previous_close": 270500,
+        "change_pct": 1.48,
+        "currency": "KRW",
+        "exchange": "KSE",
+        "market_time": "2026-12-09T06:30:25.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/005380.KS?range=1d&interval=1d",
+        "name": "현대차"
+      },
+      {
+        "symbol": "068270.KS",
+        "price": 222000,
+        "previous_close": 219500,
+        "change_pct": 1.14,
+        "currency": "KRW",
+        "exchange": "KSE",
+        "market_time": "2026-12-09T06:30:28.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/068270.KS?range=1d&interval=1d",
+        "name": "셀트리온"
+      },
+      {
+        "symbol": "012450.KS",
+        "price": 716000,
+        "previous_close": 716000,
+        "change_pct": 0,
+        "currency": "KRW",
+        "exchange": "KSE",
+        "market_time": "2026-12-09T06:30:23.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/012450.KS?range=1d&interval=1d",
+        "name": "한화에어로스페이스"
       }
     ],
-    "fetched_at": "2026-12-09T00:03:36.536Z",
+    "fetched_at": "2026-12-09T11:08:54.689Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,69 +133,69 @@
         "name": "넷플릭스"
       }
     ],
-    "fetched_at": "2026-12-09T00:03:36.615Z",
+    "fetched_at": "2026-12-09T11:08:54.818Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "[AI MY 뉴스] 9일 중국증시 '정책 기대감·기술주 반등, 연말 랠리 시동걸까' - 뉴스핌",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tYzU0Y21SbkhUM0I2UWdvUF9ocWt5VnFQbnVaQkpFSmpPbHl5b0NYUzFpaFZFdDhPNEdVdmMtTVhtSl9jNEJjV3Y0elNNYkY3R3FhMUMyc1hXWkhS?oc=5",
-        "published_at": "2026-12-08T23:25:00.000Z",
+        "title": "[베트남 증시] \"美와 무역협정 발표 준비 중\"…투심 회복에 VN지수 1.77%↑ - 뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95VnZYSlNxYmlQNUljVHVXVjY4QXFldGJEWTMwTGl6WTBLaWZNVV9sLVFmUXlNeTJBX0lTek0xVmNtZjgwb1Y5c1NrTFM3TzBLbERfRzRIODBQOHIw?oc=5",
+        "published_at": "2026-12-09T09:58:00.000Z",
         "source": "뉴스핌"
       },
       {
         "category": "증시",
-        "title": "[3분증시] 뉴욕증시, 기술주 강세에 사흘만에 반등 마감 - 연합뉴스 한민족센터",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EUzJnb1ZWa0hlcXNmbmZDcmU1S0ltQndHbElZc3dpVnZiSEt6a3Y0UUF2OXZmQjA3eHRJdnVSM0tyRTAzaGtIV09ZR3JTVUFTeFlNcGVRdGxhRGs1NHJRVDJZNUZ4M2x5VHplMTVxMUdFTFps?oc=5",
-        "published_at": "2026-12-08T22:53:07.000Z",
-        "source": "연합뉴스 한민족센터"
+        "title": "[亞증시-종합] 일제히 하락…美 FOMC 결과 대기 - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83Q0xNYndZUld2V1BlYmF1VzlLbmxsTVFJZ2pBUVNITnJSVkVRemxiODFjc1lTbXZabzJoanFrMFRCN0VJMGh0SjhkMm5qYXdNN2pRY3RhVDRlc25DdFh2eXdQNWx0b1duSktOeFRYcmY?oc=5",
+        "published_at": "2026-12-09T10:19:29.000Z",
+        "source": "연합인포맥스"
       },
       {
         "category": "경제",
-        "title": "이 대통령 \"체감 민생경제 개선·초격차 성장 가속, 내년 양대 핵심 국정 목표\" - 정책브리핑",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVkY4NFdncTJ6WEltSXFBNFlRcC1EQllNNkNXdFd2TjFteWx4UTdlVWpVbUJJNkFOWE9fUXNTMlcwTndLbE1PbU44RUNodHN5a1NkNzBQam9kblhGdUJUZEpSQ1E5cjhVREFodWRvb2dTOW1IcW1DTFhpWmVMY3RXQ21xbTFiQXlqUmc?oc=5",
-        "published_at": "2026-12-08T18:48:00.000Z",
+        "title": "ADB, 올해 한국 경제성장률 3.8%·내년 3.2%로 상향 전망 - 정책브리핑",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5USWtxclp2TzhKX0ZNT2gtSFZmVTZLbGd2TnB3b0RtTFdURmk4ZzVSbF9pcFFoZUF5YzdvZ1BCYTM5dlRfaUdDM2ZkVjNMaFBjSkV3TE5wR29oS0pma21MbXM1UGM4TGJFTlRsTQ?oc=5",
+        "published_at": "2026-12-09T07:58:57.000Z",
         "source": "정책브리핑"
       },
       {
         "category": "경제",
-        "title": "‘경제적 고립’ 100일…“이란 경제 붕괴 ‘대공황’” - KBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BOG5SVHltcGNfblI1c2FXZE5vUXpZMXR5ZUZWQ0xEdE83YUN2cmEtQ2hiS1BObk01SHRwQlBwOGE4ZUlnWkkwUkoxZExwNFR2UUpVQ21jRVVFZE5yWVhmdVN6UVpEdw?oc=5",
-        "published_at": "2026-12-08T21:10:00.000Z",
-        "source": "KBS 뉴스"
+        "title": "강원창조경제혁신센터,‘2026 창업-BuS 인베스트 서밋’개최 - 강원일보",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zYlEwcEZtS2xrV0Yzcks5cWJwV0Q1T253X0hJM0tlU05zS2lUbmQ0U3BVb0JpbEdNV2FXWjZJRG84NU52M2N1cEpWbWFCZkFrc1dvMGRkSVpOZlk?oc=5",
+        "published_at": "2026-12-09T09:16:26.000Z",
+        "source": "강원일보"
       },
       {
         "category": "산업",
-        "title": "[지식산업센터 돋보기] 마곡 더그리드, 공실 경쟁에 쌓인 이자…분양가 딜레마 - 딜사이트",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OZm94Vk1EOG96eVgzVEZDcVlxZE9qOXpsTWVOaGlGS3M1U3JIRzUyNVdpLWxLbnJYMHh5UVhfNklEVk01SE80WEZIQllMejA?oc=5",
-        "published_at": "2026-12-08T22:00:00.000Z",
-        "source": "딜사이트"
+        "title": "풍력협회, 국회·정부와 풍력산업 활성화 머리 맞대 - 철강금속신문",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nVmI0Vy1GeGQ4M29ZZHEzX05sN0RXQktWT3FQdVMteVg0bDhGV0lIUUozOXRySVlOUVVWbTRORDBNeGJOdjVpam9VVFUyX0V2alJiZ1d6UFdtMGdZVGI4cnU2elluQkJXWnc?oc=5",
+        "published_at": "2026-12-09T08:42:32.000Z",
+        "source": "철강금속신문"
       },
       {
         "category": "산업",
-        "title": "김태선 의원 “산업 경쟁력과 도시 경쟁력 함께 높여야” - 한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5scmdoMmdrbmFGS0VtVHZuSElaWnZTSFRXdHdwNjUxaEdfeDk4UkM2WmZ2WGJwalhvanVhcDlCYzBZMXA0X29SUFhxcHZlT1N4SzdodXMzV3d4dw?oc=5",
-        "published_at": "2026-12-08T22:55:07.000Z",
-        "source": "한국경제"
+        "title": "내년 3월 독일 쾰른, AI 치과 산업 미래 조망 - 치의신보",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53LXlaT0w3QWZJNV9Sc0xURGFyRmE2eFVPTml3RFpiNno2ZV9CNTNLcnNvLWI0WU1oeTF5SFNoTktkLWxMdFBRZ21DdFBVam1XVmNPN3BFbDg5ekFjTi1mcVlReVpSUlkx?oc=5",
+        "published_at": "2026-12-09T10:13:52.000Z",
+        "source": "치의신보"
       },
       {
         "category": "글로벌",
-        "title": "대화하는 황종우 해양수산부 장관-문지성 재경부 국제경제관리관 - 뉴시스",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10NnBRZjQxakJXRG1DQ053X1ZoWnV1cjktVHdUQi1YTVNvTVc2NkxVZjdoejdtS3BHa2NXVXRIaDJGRWRnSzY1U3ZVNS14MVQzdGxsRUxOMHVnWXpxWmtNNVdDZ1hMZw?oc=5",
-        "published_at": "2026-12-08T23:49:37.000Z",
-        "source": "뉴시스"
+        "title": "﻿중국 지도부, 2027년 경제정책에 ‘내수 확대·고용 우선’ - 서울일보",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mOENySFFzRnNZYkFMeWNlNnlWT0tGWnBoUGVvYTFhUXZlbVJPSW0yd3R2REpZbGVnOFFGclowRzl4VEhLRE5WZUhseFM1R3psSG1sN3YyQ2ZpYVBYQnlyX1U5VXNUTGY5cDlv0gFvQVVfeXFMTjFZRnF2X2FJSVlTTjdqdW1UWXRyUnBXVXRONFluZmdMaDF1RXZSc0lVb2l4NlRHT01XZVMwME5tNndFWk5QX014VWdPOHBzRTVnWnlYWklLcmJkNVF5dGZYM29iS0JHSHNGMUNtRDVR?oc=5",
+        "published_at": "2026-12-09T07:58:36.000Z",
+        "source": "서울일보"
       },
       {
         "category": "글로벌",
-        "title": "[국제유가] 경제 둔화 우려에도 상승…중동발 공급 변수 부각 - 신아일보",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2a2l5WThaVmR5Wk40dmFWd2NJSmd6RDFMV0loMEwzTWFQR1FKS1lWTWwtcWFoTkR3UjNVaHZJRXJoTjMxTTFkRWYzdVJUcS1sYlFxTTlJeDBtLXpzWlB2VEtrdTlEQXdUS3g3aElET3k?oc=5",
-        "published_at": "2026-12-08T23:36:05.000Z",
-        "source": "신아일보"
+        "title": "美 연준, 인플레이션 억제 효과 놓고 의견 엇갈려 - 포춘코리아",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vQlBadHZKRjUtN3JOWTdnQ2o5cG9qLUxlUkdxVnJUYmlZLWNwa2JYZ01mSVFYVjdybWFZcmM0UjYyOEc2T3picnlqMVFOZHZlRkluQWxXbGFQNllPaWtrQ2lKMHhySUpMNGVNbmY3Nk9KUdIBdkFVX3lxTE5hZllEUmNRNGRuRkxEYWJtX0FzTGlCc3dfUkU4TDEzNEZUYjZHZEItYURfT2thTnRZNVFEZVhXWTA4anhYZGFqZFBzTnp0djFidTJvTW5GM1lBOGZFNS0tbFQ1aTJkRXhTYjhGX2E1d1RwZjM0Z0E?oc=5",
+        "published_at": "2026-12-09T03:53:56.000Z",
+        "source": "포춘코리아"
       }
     ],
-    "fetched_at": "2026-12-09T00:03:38.424Z",
+    "fetched_at": "2026-12-09T11:08:56.317Z",
     "stale": false
   }
 }
