@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-08T13:06:12.582Z",
+  "fetched_at": "2026-12-09T00:03:36.130Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1318.88,
-      "previous_close": 1312.5,
-      "change_pct": 0.49,
+      "price": 1319.88,
+      "previous_close": 1318.11,
+      "change_pct": 0.13,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-08T13:06:11.000Z",
+      "market_time": "2026-12-09T00:03:34.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-08T13:06:12.721Z",
+    "fetched_at": "2026-12-09T00:03:36.369Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,130 +72,130 @@
         "name": "카카오"
       }
     ],
-    "fetched_at": "2026-12-08T13:06:12.973Z",
+    "fetched_at": "2026-12-09T00:03:36.536Z",
     "stale": false
   },
   "stocks_us": {
     "data": [
       {
-        "symbol": "META",
-        "price": 650.6,
-        "previous_close": 625.7,
-        "change_pct": 3.98,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-07T21:00:00.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=1d&interval=1d",
-        "name": "메타"
-      },
-      {
         "symbol": "MSFT",
-        "price": 458.57,
-        "previous_close": 450,
-        "change_pct": 1.9,
+        "price": 476.88,
+        "previous_close": 458.57,
+        "change_pct": 3.99,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-07T21:00:01.000Z",
+        "market_time": "2026-12-08T21:00:01.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=1d&interval=1d",
         "name": "마이크로소프트"
       },
       {
-        "symbol": "NFLX",
-        "price": 58.98,
-        "previous_close": 57.98,
-        "change_pct": 1.72,
+        "symbol": "AMZN",
+        "price": 259.43,
+        "previous_close": 255.26,
+        "change_pct": 1.63,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-07T21:00:00.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX?range=1d&interval=1d",
-        "name": "넷플릭스"
+        "market_time": "2026-12-08T21:00:01.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1d&interval=1d",
+        "name": "아마존"
+      },
+      {
+        "symbol": "META",
+        "price": 660.62,
+        "previous_close": 650.6,
+        "change_pct": 1.54,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-08T21:00:01.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=1d&interval=1d",
+        "name": "메타"
       },
       {
         "symbol": "AAPL",
-        "price": 349.46,
-        "previous_close": 345.87,
-        "change_pct": 1.04,
+        "price": 354.05,
+        "previous_close": 349.46,
+        "change_pct": 1.31,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-07T21:00:01.000Z",
+        "market_time": "2026-12-08T21:00:01.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1d&interval=1d",
         "name": "애플"
       },
       {
-        "symbol": "GOOGL",
-        "price": 287.75,
-        "previous_close": 285.17,
-        "change_pct": 0.9,
+        "symbol": "NFLX",
+        "price": 59.46,
+        "previous_close": 58.98,
+        "change_pct": 0.81,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-07T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=1d&interval=1d",
-        "name": "알파벳"
+        "market_time": "2026-12-08T21:00:00.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX?range=1d&interval=1d",
+        "name": "넷플릭스"
       }
     ],
-    "fetched_at": "2026-12-08T13:06:13.286Z",
+    "fetched_at": "2026-12-09T00:03:36.615Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "[亞증시-종합] 일제히 상승…선전 2%↑·닛케이 6만선 회복 - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xdGJpNmF2UHhrOVYwMWdUcVdSUm1pSUxscTZiX25uMkJUR0JGeGJBWjR5aDk4ZXNlVkV4T29LQ1dnbXBWRmkyQVJBMmgxcHExOUM2c3VJVWZleEpmd0F1bXlEMHdlc0RLaHpfWXZ5SnM?oc=5",
-        "published_at": "2026-12-08T10:28:08.000Z",
-        "source": "연합인포맥스"
+        "title": "[AI MY 뉴스] 9일 중국증시 '정책 기대감·기술주 반등, 연말 랠리 시동걸까' - 뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tYzU0Y21SbkhUM0I2UWdvUF9ocWt5VnFQbnVaQkpFSmpPbHl5b0NYUzFpaFZFdDhPNEdVdmMtTVhtSl9jNEJjV3Y0elNNYkY3R3FhMUMyc1hXWkhS?oc=5",
+        "published_at": "2026-12-08T23:25:00.000Z",
+        "source": "뉴스핌"
       },
       {
         "category": "증시",
-        "title": "오늘의 증시 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GT3A2UDJ5Rkt2aF94RmFVbUdualRFdFk3d2xjMFJ2OTBQNEt5cWV1NmdPX0FTYnFhelJjRjYtbkFFMHVGY2QxbzRCbkU4alJWOVRUcUVtYTFSRUhFdDJoZWxUSmlnYlNudWFIQ3dNZVN6VUw2NFdhaNIBeEFVX3lxTE9ldFVRbDBta1Q3WlVVQ2VRdE83ZEpIR2lwVGxxNFJuWktVY09QMm5MNURmcEdvT25wdzRwdGNsZGlkMk5YS1o5TUhyWVB5aEQ2bFNlZ1FfTExhTmo3ZkZ1aUU4WDgyX3VHX3dwZ0tEQzlfUFNUVWZ3aw?oc=5",
-        "published_at": "2026-12-08T08:05:42.000Z",
-        "source": "MBC 뉴스"
+        "title": "[3분증시] 뉴욕증시, 기술주 강세에 사흘만에 반등 마감 - 연합뉴스 한민족센터",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EUzJnb1ZWa0hlcXNmbmZDcmU1S0ltQndHbElZc3dpVnZiSEt6a3Y0UUF2OXZmQjA3eHRJdnVSM0tyRTAzaGtIV09ZR3JTVUFTeFlNcGVRdGxhRGs1NHJRVDJZNUZ4M2x5VHplMTVxMUdFTFps?oc=5",
+        "published_at": "2026-12-08T22:53:07.000Z",
+        "source": "연합뉴스 한민족센터"
       },
       {
         "category": "경제",
         "title": "이 대통령 \"체감 민생경제 개선·초격차 성장 가속, 내년 양대 핵심 국정 목표\" - 정책브리핑",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdzQyWW10M0s3UnNoN0U3azd0NktrVE4yQnprUmlfVEc0VzBNem9xMzQtQ1kxR1FISG14TmlQNTVHTC1oN2EyX3lQUUJuMDdmb1ppVEwyNmtpUEJuYlpSR0lSOWU5RnhGZDlESW15X3hjUnZUNDRwdmN0YWZjTlBjemZYTXdUWXN6UUE?oc=5",
-        "published_at": "2026-12-08T07:10:28.000Z",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVkY4NFdncTJ6WEltSXFBNFlRcC1EQllNNkNXdFd2TjFteWx4UTdlVWpVbUJJNkFOWE9fUXNTMlcwTndLbE1PbU44RUNodHN5a1NkNzBQam9kblhGdUJUZEpSQ1E5cjhVREFodWRvb2dTOW1IcW1DTFhpWmVMY3RXQ21xbTFiQXlqUmc?oc=5",
+        "published_at": "2026-12-08T18:48:00.000Z",
         "source": "정책브리핑"
       },
       {
         "category": "경제",
-        "title": "주캄보디아 대한민국 대사관 - Mofa.go.kr",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0cVByRFpPX1VGRXBERDFkSWt4elotWDJQbktRYVB4dUwzT2g2TndzODFXVmhsNHI2VEMwTnhiN0lRT3hHM0VreHB5Y1B1cHNPTDItYWZvdHRhWk9OeVZEdzd2ejFNMWhJQ3Fj?oc=5",
-        "published_at": "2026-12-08T06:57:28.000Z",
-        "source": "Mofa.go.kr"
+        "title": "‘경제적 고립’ 100일…“이란 경제 붕괴 ‘대공황’” - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BOG5SVHltcGNfblI1c2FXZE5vUXpZMXR5ZUZWQ0xEdE83YUN2cmEtQ2hiS1BObk01SHRwQlBwOGE4ZUlnWkkwUkoxZExwNFR2UUpVQ21jRVVFZE5yWVhmdVN6UVpEdw?oc=5",
+        "published_at": "2026-12-08T21:10:00.000Z",
+        "source": "KBS 뉴스"
       },
       {
         "category": "산업",
-        "title": "“산업-청년 정착 연계 지원체계 마련” - 울산제일일보",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UODJ0SUNrYXdDak9SeVBDN0NNRUprdGw5aVJnZzBhRTRuekJ3SmRfbDAxTzJkU0JHQ0NjZV95UW10TEluNXhLaVRlbHlQRmx3djlnYUhxU0ZCb1FSd21STzNVY0cydw?oc=5",
-        "published_at": "2026-12-08T11:45:00.000Z",
-        "source": "울산제일일보"
+        "title": "[지식산업센터 돋보기] 마곡 더그리드, 공실 경쟁에 쌓인 이자…분양가 딜레마 - 딜사이트",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OZm94Vk1EOG96eVgzVEZDcVlxZE9qOXpsTWVOaGlGS3M1U3JIRzUyNVdpLWxLbnJYMHh5UVhfNklEVk01SE80WEZIQllMejA?oc=5",
+        "published_at": "2026-12-08T22:00:00.000Z",
+        "source": "딜사이트"
       },
       {
         "category": "산업",
-        "title": "보건산업진흥원, 심평원과 보건의료 데이터·AI 분야 협력 강화 - 의학신문",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LZG1tRXh0bVRZbzlpSTE4RXFUTHJPZGQzdzMxWEtaZ0NlSjlQeGVLN1ctOFRtY0c4YXdwWXplQmRyd2ptNGtOTUE0TFVwT3lxQzZEend4RGxDbkMtdVMzenptT2pjTGNNTXc?oc=5",
-        "published_at": "2026-12-08T10:09:25.000Z",
-        "source": "의학신문"
+        "title": "김태선 의원 “산업 경쟁력과 도시 경쟁력 함께 높여야” - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5scmdoMmdrbmFGS0VtVHZuSElaWnZTSFRXdHdwNjUxaEdfeDk4UkM2WmZ2WGJwalhvanVhcDlCYzBZMXA0X29SUFhxcHZlT1N4SzdodXMzV3d4dw?oc=5",
+        "published_at": "2026-12-08T22:55:07.000Z",
+        "source": "한국경제"
       },
       {
         "category": "글로벌",
-        "title": "\"중국, 세계 제조업 30% 장악\"…중국發 글로벌 경제위기 경고 - 자유일보",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tdVZsZnUzX2RtU3pDY2tvcUhRY0c5bEkxZ2tCSXpGbHBJQW1VX20tdkhjYW9fZjF2ZTB0NzItQzBXem1vSU1adFUzUlVLMGpaZGF1MGZ3b3JBNXBqZ09rNXBjUkRPUkRPLXln?oc=5",
-        "published_at": "2026-12-08T07:50:00.000Z",
-        "source": "자유일보"
+        "title": "대화하는 황종우 해양수산부 장관-문지성 재경부 국제경제관리관 - 뉴시스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10NnBRZjQxakJXRG1DQ053X1ZoWnV1cjktVHdUQi1YTVNvTVc2NkxVZjdoejdtS3BHa2NXVXRIaDJGRWRnSzY1U3ZVNS14MVQzdGxsRUxOMHVnWXpxWmtNNVdDZ1hMZw?oc=5",
+        "published_at": "2026-12-08T23:49:37.000Z",
+        "source": "뉴시스"
       },
       {
         "category": "글로벌",
-        "title": "제주국제관악제, 지역 경제 생산유발 효과 135억원 - 제주일보",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40X1d5V3hMbVlsUG9XNlV2UjR1OF9SOG5IM283MDN0TGs0WWJrU1JXbTY4MGUxczRzaHV4cW1mUk1kbzFrLW5qa0xUM3lDcUE0a3pERnRPYnNJLXJGbDVVcHdFVEhUUmhEejk0cw?oc=5",
-        "published_at": "2026-12-08T07:14:25.000Z",
-        "source": "제주일보"
+        "title": "[국제유가] 경제 둔화 우려에도 상승…중동발 공급 변수 부각 - 신아일보",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2a2l5WThaVmR5Wk40dmFWd2NJSmd6RDFMV0loMEwzTWFQR1FKS1lWTWwtcWFoTkR3UjNVaHZJRXJoTjMxTTFkRWYzdVJUcS1sYlFxTTlJeDBtLXpzWlB2VEtrdTlEQXdUS3g3aElET3k?oc=5",
+        "published_at": "2026-12-08T23:36:05.000Z",
+        "source": "신아일보"
       }
     ],
-    "fetched_at": "2026-12-08T13:06:14.820Z",
+    "fetched_at": "2026-12-09T00:03:38.424Z",
     "stale": false
   }
 }
