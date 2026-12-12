@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-12T03:15:56.123Z",
+  "fetched_at": "2026-12-12T19:30:25.769Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1324.97,
+      "price": 1323.7,
       "previous_close": 1330.24,
-      "change_pct": -0.4,
+      "change_pct": -0.49,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-11T22:21:25.000Z",
+      "market_time": "2026-12-12T03:30:50.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-12T03:15:56.241Z",
+    "fetched_at": "2026-12-12T19:30:25.873Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "LG에너지솔루션"
       }
     ],
-    "fetched_at": "2026-12-12T03:15:56.479Z",
+    "fetched_at": "2026-12-12T19:30:26.198Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,52 +133,52 @@
         "name": "엔비디아"
       }
     ],
-    "fetched_at": "2026-12-12T03:15:56.551Z",
+    "fetched_at": "2026-12-12T19:30:26.302Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "뉴욕증시, 기술주 반발 매수 속 혼조…나스닥 1.1%↑ - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGWE5FMG1BVmVDTWhJVlBXU2tZUlA2cWg1NzAtTXZJWUU5MDY5LUVyTFdSQUw0bXNWampoc2dLeW15dVJDRUdRY2VHMlRxNnlfY01tRmV5WmppVE3SAWBBVV95cUxNSjdPRE9QNThNaTZHdE5veHNLMFNmMEZlOXFsOWQxRjc2Qk5NcEQtcG4tZXQ3dFFmbEwycXEyLTVhTE5tZE9oWFowWXJObFd4OUpLcXpfZGVPdHRPS0V0d3I?oc=5",
-        "published_at": "2026-12-11T21:14:00.000Z",
-        "source": "연합뉴스"
+        "title": "AI 투자 회복 땐 2027년 유럽 증시, 미국 증시에 뒤처질 가능성 - Investing.com 한국어",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94LV9EbU5tUjNkNnhkSEFaQm1wa0tBU01nWnE2SFhsRmlUY0lGbDVPdlRrZXJzcFRWQ01HTnZ2aER4ZmRURmd0ODM5RkQ3QVdpUUo5NjFCOTBEbkw0cnh1VXMwSkptQ1ZnN0NWTm1NaFc?oc=5",
+        "published_at": "2026-12-12T11:04:00.000Z",
+        "source": "Investing.com 한국어"
       },
       {
         "category": "증시",
-        "title": "뉴욕증시, 기술주 반발 매수 속 혼조‥나스닥 1.1%↑ - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ncnpHX05SWDQ3R3NSWVRWQ0UxZHlpNHNUTTdzZmRwMloxRV9UTDY0a0JBNDRQWG5kMDlaRlJhRDVrcklRRVh6R0dFVjk1ekoza1A3eXlXcHZaaUpDaG8yVmprZHJydFdRYkpxa0ZGbFRwZG1sY2fSAXZBVV95cUxPNWRWVG9USWxSX0wyU0dIMzRPdWxIbzVMZTMzbTJobjhqeEF1WVowXzBCT1JfekNWa0VqbzBBVVlzMVZ2UU1reWluVVRPZHdBZHhPUHd0dGxEVEQzUG5EekdqVnVaMktHM3BRaGVZMmlkMHo0ZjJ3?oc=5",
-        "published_at": "2026-12-11T21:47:42.000Z",
-        "source": "MBC 뉴스"
+        "title": "\"마통 뚫어 물타기했다가 수억 날려\"…증시 조정에 '빚투족' 이중고 - 뉴시스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yNFQ5aV96UXN4cktERlFOeUZGc09fSkNxMzVMbzIzYzZsM2owRlZYYnNpZk13SVVJZkdOazAxV0dCM1BPT0h6NUkxSGtqMXl4X1dkUWdXVEFPT2x1TFpOWNIBeEFVX3lxTFBkaVVRcS1kWXNXb19ZSHpHMmFDTUF4aFdpSVZWRXNYekJiUXFlaWlyaWVMZFd3ZTE0XzhIZHR0N2ZqTlNqRUk5NVFSeU5XVUF3WF9pSGRhdW9HMGU0TldmaFI0UFVrVFVCMm11OEJLOEdRakZwcDFPXw?oc=5",
+        "published_at": "2026-12-12T15:00:00.000Z",
+        "source": "뉴시스"
       },
       {
         "category": "경제",
-        "title": "[경제한방] “자폭 드론까지 품었다”…천무, 미 해군도 도입? - KBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSdUcxQ1NHN2JWa1NLVFUyR2xnODFyVUlfSlN2Y2tPczk2MUdFT1dndUFYR2xTa09ZMkNRZ1k3eWd4QnFKVjBINWFoSnd5OVJLSmtFSjA0Z2hJZ0E2V3V5ZzhvbkVMQQ?oc=5",
-        "published_at": "2026-12-12T02:11:00.000Z",
+        "title": "주간 경제 동향(12.4.~12.10..) 상세보기|경제ㆍ시장동향 | 주도미니카공화국 대한민국 대사관 - Mofa.go.kr",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIS1RsUnBzd1lpSmQ0cXFTR0ZzMTMwWG4ycUQxdnp5S1lBcnB1Q0p4b2ZPWWVnaTBsV1czQ2t2WkRzNFBSUlRsTllHUnlobUduQ0FFNVd2WUR5WkxVcHNhd01KNWdmTnVnbmV3?oc=5",
+        "published_at": "2026-12-12T03:30:03.000Z",
+        "source": "Mofa.go.kr"
+      },
+      {
+        "category": "경제",
+        "title": "노후자금 5억원 어떻게 굴릴까?…경제 전문가가 제안한 '탈무드 전략' - 뉴시스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lODJxZlNsYVZycDVCeGZHV3RiNVBrUFZKbkR0UHkxX1BneWRNd0FMQkpXaDFrQmc3RWJETjdzTHBjSWY4elRPeFNaRXhlVnVmTjZYNGFpV0VEN3NTZVBPTNIBeEFVX3lxTE84NXJjZDJ0cTAtYjFfZkNJT3dvUS15UmpfMlVwbmV3RFBhWU9XeDF3OC1YNVhLcXVmdXJTVmN2S3RtYW9zZHI2SEg5dWp3VGlUZGRTNnV6a21RVTFrVERadEpJQ0hqVk5yZFNPSWUyOGM4amNZdTV2WQ?oc=5",
+        "published_at": "2026-12-12T15:00:00.000Z",
+        "source": "뉴시스"
+      },
+      {
+        "category": "산업",
+        "title": "원주시, 산업 재해 예방 실태 점검 - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBILVloQUhFNnJ5aVFqR25BY2tkeW10STlHWHI3QUxHRW01cGxwLXNpejNhWk9QUEd2cU1XR1hVSTUyd0o3b2pIem8ycHFvSXFtbklCR1lNRy1LQTZySHBXTElRM2d1QQ?oc=5",
+        "published_at": "2026-12-12T12:57:00.000Z",
         "source": "KBS 뉴스"
       },
       {
-        "category": "경제",
-        "title": "김정은, 올해 첫 지방공장 준공식…\"지역경제 자립발전 추동\" - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sSzNFRUk5RVhiOHpya2ZNTExfOHAtQlFzV2FFYlBRLURBd2wzRTJWRV9IM1Q1NnNleDY0c2NPZlBFX09wOXlDaXRWSjdKM0pVMENwM21JRGFRNTTSAWBBVV95cUxOOVprZkN4aU10bnFGTHZIZTlreGFPYWllS2Fwel8zRDFmSXRoUG8tb3FwRE9BYll1b2VmQjJqbDJia281eG94Z1BDTmhUcW5fanBEQVdQTFA4V3RUdDU1aEk?oc=5",
-        "published_at": "2026-12-11T22:50:07.000Z",
-        "source": "연합뉴스"
-      },
-      {
         "category": "산업",
-        "title": "케이조선 매각 또 암초…태광산업 인수 철회, 한국카본 홀로 남았다 - 해사신문",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sN0U4bFhRcWtRVVU5YTRSdFVkM1hULVhuVkplbHAwVlBSWnRmaUliY1l3dFZ3c2pXLTRQdXM2a2UzNWdDYXNQbGN5WWJ3Z1lYSTBiYnBLQmJOb0dhQjlyTnFJbDRwVkFOd2FF?oc=5",
-        "published_at": "2026-12-12T02:21:00.000Z",
-        "source": "해사신문"
-      },
-      {
-        "category": "산업",
-        "title": "원주문화재단, 산업단지 근로자 찾아가는 문화예술 공연 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pUzR4VUh2Vm1jLV8xZFZoNTloUi1FejFDV01UOFNrZFZ2dFFaWU1YaEN6QXNJZWg1aWxZc3VxbU1vdUx0alBsSnNydDh4RGJJQXZlLXhiSGtNeFXSAWBBVV95cUxNa3BsSHRsUW5iaVFFWVZUa3FQNDNBQjcxZG1vYkJyMGFTUElubi1EV2dNVjJsRkNkQ2Z0a3pBZjNrRENWSmpjUjhjenhsYzJoanZPUmNoNUJZT01RYllFUUs?oc=5",
-        "published_at": "2026-12-12T00:00:03.000Z",
-        "source": "연합뉴스"
+        "title": "은퇴 과학기술인 전문성, 제주 산업에 입힌다 - 제주매일",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5feDBrQ2lwQ2RvdUVsWHNtcW9KOVNDMmdiWXpnOEVRZUdPbmhZeTJkeEk2UXhEOTRsaDR4NkpON2pIQk5GSmdnYkpLVFpseUlHelZadGUyaFpNdG9lS09NZ0lyc2tpNWNJNE1nMQ?oc=5",
+        "published_at": "2026-12-12T15:37:17.000Z",
+        "source": "제주매일"
       },
       {
         "category": "글로벌",
@@ -189,13 +189,13 @@
       },
       {
         "category": "글로벌",
-        "title": "국제유가, 중동 군사적 긴장 완화 기대감 등 영향 급락⋯WTI 장중 4개월래 최저치 75달러대 - 포커스온경제",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnMHhtRUVwUzZrWGlXTUdlZlAzcmNDUk42akp4T1ExX1ZNYjJGZEFlbUQ1WDBxNjJ0SFFKMnhJdGxuWExRTmNEUXpYNHA5aWl5VXhSTnVqWVk1S014V0Ew?oc=5",
-        "published_at": "2026-12-11T22:05:27.000Z",
-        "source": "포커스온경제"
+        "title": "[김대호 진단] 금본위제 부활?...국제 금값의 비밀 - 글로벌이코노믹",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHBidXd4MTNWbEo0d21rRjBHM0V6M1hocTUyeDFYaHdlcXZzVE00dlNrRmJMOHp5RmNGOXJ0bV82WUlIRmpLdFdGOUNpYVE5U2s1R0d4NU1iMDAwYWpoOGc4QlhiamxFR2FQdGpUSGlzb1RpbndRdlpfV3V4V0hxMWlkWWI?oc=5",
+        "published_at": "2026-12-12T15:00:00.000Z",
+        "source": "글로벌이코노믹"
       }
     ],
-    "fetched_at": "2026-12-12T03:15:58.091Z",
+    "fetched_at": "2026-12-12T19:30:27.825Z",
     "stale": false
   }
 }
