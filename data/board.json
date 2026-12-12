@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-11T09:08:52.529Z",
+  "fetched_at": "2026-12-12T03:15:56.123Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1325.68,
+      "price": 1324.97,
       "previous_close": 1330.24,
-      "change_pct": -0.34,
+      "change_pct": -0.4,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-11T09:08:51.000Z",
+      "market_time": "2026-12-11T22:21:25.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-11T09:08:52.664Z",
+    "fetched_at": "2026-12-12T03:15:56.241Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,130 +72,130 @@
         "name": "LG에너지솔루션"
       }
     ],
-    "fetched_at": "2026-12-11T09:08:52.767Z",
+    "fetched_at": "2026-12-12T03:15:56.479Z",
     "stale": false
   },
   "stocks_us": {
     "data": [
       {
         "symbol": "AVGO",
-        "price": 322.66,
-        "previous_close": 316.37,
-        "change_pct": 1.99,
+        "price": 350.8,
+        "previous_close": 322.66,
+        "change_pct": 8.72,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-10T21:00:01.000Z",
+        "market_time": "2026-12-11T21:00:01.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?range=1d&interval=1d",
         "name": "브로드컴"
       },
       {
-        "symbol": "NFLX",
-        "price": 59.99,
-        "previous_close": 59.94,
-        "change_pct": 0.08,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-10T21:00:00.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX?range=1d&interval=1d",
-        "name": "넷플릭스"
-      },
-      {
         "symbol": "META",
-        "price": 649.34,
-        "previous_close": 651.17,
-        "change_pct": -0.28,
+        "price": 687.34,
+        "previous_close": 649.34,
+        "change_pct": 5.85,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-10T21:00:01.000Z",
+        "market_time": "2026-12-11T21:00:01.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=1d&interval=1d",
         "name": "메타"
       },
       {
-        "symbol": "TSLA",
-        "price": 347.87,
-        "previous_close": 349.02,
-        "change_pct": -0.33,
+        "symbol": "NFLX",
+        "price": 61.89,
+        "previous_close": 59.99,
+        "change_pct": 3.17,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-10T21:00:00.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=1d&interval=1d",
-        "name": "테슬라"
+        "market_time": "2026-12-11T21:00:00.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX?range=1d&interval=1d",
+        "name": "넷플릭스"
       },
       {
-        "symbol": "AMZN",
-        "price": 249.89,
-        "previous_close": 257.55,
-        "change_pct": -2.97,
+        "symbol": "AMD",
+        "price": 420.28,
+        "previous_close": 407.45,
+        "change_pct": 3.15,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-10T21:00:00.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1d&interval=1d",
-        "name": "아마존"
+        "market_time": "2026-12-11T21:00:01.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?range=1d&interval=1d",
+        "name": "AMD"
+      },
+      {
+        "symbol": "NVDA",
+        "price": 127.53,
+        "previous_close": 125.57,
+        "change_pct": 1.56,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-11T21:00:00.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1d&interval=1d",
+        "name": "엔비디아"
       }
     ],
-    "fetched_at": "2026-12-11T09:08:52.845Z",
+    "fetched_at": "2026-12-12T03:15:56.551Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "성공투자 오후증시 - 한국경제TV",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWEZXeExtc1l1c2ZpUzgzakVVZVNOUUhsZkZwWG12SUhvSkZXWDJWb1NJbm1fLUJTQ1pRRUFOM3BQS1dDdkFveGl0RzZNdjB3T0lKRjJaV0p4eDl6aDNzYzZ4XzRVYVRnQmRDdXlUdjhpa3hQZHdhWDF6MEpnTnZ2eTBmd0NRRDdQMnhGczF5MEZzUWNXZmFuUllDV3JhRzYtbFZn?oc=5",
-        "published_at": "2026-12-11T06:54:25.000Z",
-        "source": "한국경제TV"
+        "title": "뉴욕증시, 기술주 반발 매수 속 혼조…나스닥 1.1%↑ - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGWE5FMG1BVmVDTWhJVlBXU2tZUlA2cWg1NzAtTXZJWUU5MDY5LUVyTFdSQUw0bXNWampoc2dLeW15dVJDRUdRY2VHMlRxNnlfY01tRmV5WmppVE3SAWBBVV95cUxNSjdPRE9QNThNaTZHdE5veHNLMFNmMEZlOXFsOWQxRjc2Qk5NcEQtcG4tZXQ3dFFmbEwycXEyLTVhTE5tZE9oWFowWXJObFd4OUpLcXpfZGVPdHRPS0V0d3I?oc=5",
+        "published_at": "2026-12-11T21:14:00.000Z",
+        "source": "연합뉴스"
       },
       {
         "category": "증시",
-        "title": "오늘의 증시 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hNHBLQ3pQTm5ucm5PbmNROXN5NVRKb2lFYy12d0lRaWd4Nml4bmRpVkQ1WUdmemM0d0dYYktJc28wMWdSUzczVkhBcGdUSzE2MkQyejlHTUd5LTdjSmk5cjBUbVl6R0l1WkJGSHpqQjdfVWg2LVZsZtIBeEFVX3lxTE1vNVZnS0FDWEVZNU5lOUhLTVpHMUo4MWdJamxQY05jTWVHdWdIT0RwcjhVRVFtTUJidDIzRXpHZWJtTVpFVHB4SHBJU0lCYW41MVplTVdBNEVDZHVXY1g3Y1NqZ1EyNXVoVnIyelpZeG4zSUtENzEwRw?oc=5",
-        "published_at": "2026-12-11T03:21:01.000Z",
+        "title": "뉴욕증시, 기술주 반발 매수 속 혼조‥나스닥 1.1%↑ - MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ncnpHX05SWDQ3R3NSWVRWQ0UxZHlpNHNUTTdzZmRwMloxRV9UTDY0a0JBNDRQWG5kMDlaRlJhRDVrcklRRVh6R0dFVjk1ekoza1A3eXlXcHZaaUpDaG8yVmprZHJydFdRYkpxa0ZGbFRwZG1sY2fSAXZBVV95cUxPNWRWVG9USWxSX0wyU0dIMzRPdWxIbzVMZTMzbTJobjhqeEF1WVowXzBCT1JfekNWa0VqbzBBVVlzMVZ2UU1reWluVVRPZHdBZHhPUHd0dGxEVEQzUG5EekdqVnVaMktHM3BRaGVZMmlkMHo0ZjJ3?oc=5",
+        "published_at": "2026-12-11T21:47:42.000Z",
         "source": "MBC 뉴스"
       },
       {
         "category": "경제",
-        "title": "경기도사회적경제원, 3년 연속 지역사회공헌인정 기관 선정 - 경기도뉴스포털",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeTMxN0J0ZW9HTDBtSkFHYm9pWG5Eek1DRllyTlBNRmxHcndkSC1RVEF6VlpUZGt0X2NnWU16cmYwVEpISFBobDRGQkJTb0JIaFN0X1FaSWlDdlBTdHFmS3VIcXZwQmo1RV9tNFIwMkZST0ZuWmhKS2RGc0ZLdFBfUTRRbjA?oc=5",
-        "published_at": "2026-12-11T07:46:19.000Z",
-        "source": "경기도뉴스포털"
+        "title": "[경제한방] “자폭 드론까지 품었다”…천무, 미 해군도 도입? - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSdUcxQ1NHN2JWa1NLVFUyR2xnODFyVUlfSlN2Y2tPczk2MUdFT1dndUFYR2xTa09ZMkNRZ1k3eWd4QnFKVjBINWFoSnd5OVJLSmtFSjA0Z2hJZ0E2V3V5ZzhvbkVMQQ?oc=5",
+        "published_at": "2026-12-12T02:11:00.000Z",
+        "source": "KBS 뉴스"
       },
       {
         "category": "경제",
-        "title": "[경제쏙] 미국도 급락 한국도 급락‥'산타 랠리' 기대할 수 있을까? - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxNTVEcWlHWkU5N0Fzc202em9mTDlrREZUN2F1N2w3aVBVbGwyU2ZUeU4zTDZrRXhFNmEtMVRmemJlM0VkcUlKVTAxZzFYZU1EdUFSV1ZObGlzYnI3MWp5WnRMRl9oa2x0Nnl1Skxfb1l4RnJfTUJrRdIBeEFVX3lxTE9sSG9GdTNaUnZxeHdfV19DOU5iSzViYmdTVEtOSWlMZmlNYmptdmFVQUdwRkl4eXlOUTlkdGtGbnZsVHVHQjcyNWctbWd2Y0dScENZQjI0UGxHT2dTVU5wOXdhVUd3OVhCWEQ3SmlXVFFQdEVpT1VmXw?oc=5",
-        "published_at": "2026-12-11T06:44:34.000Z",
-        "source": "MBC 뉴스"
+        "title": "김정은, 올해 첫 지방공장 준공식…\"지역경제 자립발전 추동\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sSzNFRUk5RVhiOHpya2ZNTExfOHAtQlFzV2FFYlBRLURBd2wzRTJWRV9IM1Q1NnNleDY0c2NPZlBFX09wOXlDaXRWSjdKM0pVMENwM21JRGFRNTTSAWBBVV95cUxOOVprZkN4aU10bnFGTHZIZTlreGFPYWllS2Fwel8zRDFmSXRoUG8tb3FwRE9BYll1b2VmQjJqbDJia281eG94Z1BDTmhUcW5fanBEQVdQTFA4V3RUdDU1aEk?oc=5",
+        "published_at": "2026-12-11T22:50:07.000Z",
+        "source": "연합뉴스"
       },
       {
         "category": "산업",
-        "title": "김정관 산업장관, 한국자원경제학회 '에너지산업대상' 수상 - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aQXZISmRyV0RDVmRJWF92OThIREpCWVpuMUR6WGNRdWpseWRDbXBiVHlMbzNBZHVEcGt4S1BSdEwwVFV2eEZHNjhwTWJ1dDBNb0lCWVcxQUhXLThJYnc1V01FRXI1M2E4dVE0Zmttbkw?oc=5",
-        "published_at": "2026-12-11T08:51:18.000Z",
-        "source": "연합인포맥스"
+        "title": "케이조선 매각 또 암초…태광산업 인수 철회, 한국카본 홀로 남았다 - 해사신문",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sN0U4bFhRcWtRVVU5YTRSdFVkM1hULVhuVkplbHAwVlBSWnRmaUliY1l3dFZ3c2pXLTRQdXM2a2UzNWdDYXNQbGN5WWJ3Z1lYSTBiYnBLQmJOb0dhQjlyTnFJbDRwVkFOd2FF?oc=5",
+        "published_at": "2026-12-12T02:21:00.000Z",
+        "source": "해사신문"
       },
       {
         "category": "산업",
-        "title": "산업장관, 자원경제학회서 에너지산업대상 수상 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fZ2xjd3pEaGxFYnlPUWtTNG9yUmhidmdaTGQwNTY2TE0zYmhEOU42TmFsWktycERsdXVCWi13cHBEbEtHR2U2RndOTXAtR1pJNERxRGh4NU8wTXfSAWBBVV95cUxOZzM3cm1sVmVPekxhZG1xYTdQcmdBaFgxQk1fcHdhWE1LLTBWSTBHVnlKRDUta0JaNmRSX0FzWEU5bkkyZVVrR0Y5OUFvRV9CcGdwY2pHNGpKaVMzRncwZUg?oc=5",
-        "published_at": "2026-12-11T07:35:38.000Z",
+        "title": "원주문화재단, 산업단지 근로자 찾아가는 문화예술 공연 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pUzR4VUh2Vm1jLV8xZFZoNTloUi1FejFDV01UOFNrZFZ2dFFaWU1YaEN6QXNJZWg1aWxZc3VxbU1vdUx0alBsSnNydDh4RGJJQXZlLXhiSGtNeFXSAWBBVV95cUxNa3BsSHRsUW5iaVFFWVZUa3FQNDNBQjcxZG1vYkJyMGFTUElubi1EV2dNVjJsRkNkQ2Z0a3pBZjNrRENWSmpjUjhjenhsYzJoanZPUmNoNUJZT01RYllFUUs?oc=5",
+        "published_at": "2026-12-12T00:00:03.000Z",
         "source": "연합뉴스"
       },
       {
         "category": "글로벌",
-        "title": "경제대학, 한국국제경제학회 동계 국제학술대회 공동개최 - www.spressnews.com",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QemduZU5DdEdhQTlXUlFvVTBCTjlPa2NMaTFOUmMxZ3ljel9LV2RkbG5La3RNZktvSTY5WEpiVVdsOVZUOWJGc3RFUFRHMVQta00zdWFDVmJmLTdXTlVBUmZVRUtZRWk0SjVPVWZR?oc=5",
-        "published_at": "2026-12-11T04:49:47.000Z",
-        "source": "www.spressnews.com"
+        "title": "[12월 둘째 주 세계경제동향 브리핑] 코스피 5,000선 위협…美 증시 동반 하락·국제유가 7%대 급락 - 기호일보",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYY3NFMDVyWUpEckVUX056dDBYSG9kTHNZNTRxa1Z3bUEzRDA0ZU4xdE9zamVGM2ZTaXpxaEpva1IybW1CZW41NmM5Y2JhY2M5Ty1ESUExQzVQakdlYTh0bDZZTThESkIwbXpkeHBNNA?oc=5",
+        "published_at": "2026-12-12T02:51:27.000Z",
+        "source": "기호일보"
       },
       {
         "category": "글로벌",
-        "title": "[국제 경제 흐름 읽기] 휘발유값이 끌어내린 미국 소비자물가… 연준 추가 금리인상 영향 미미 - 포커스온경제",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfZmZHNWZlZUx2STBJOWpoSUcyTE5kMkZQMm1uMlduX0VEYXNIVVFCS2FBX3haVFJNT2pucml2YkNKbE5ObzJUbXdYOXlVZklYYTNrOVBEejNjNzVCZElN?oc=5",
-        "published_at": "2026-12-10T21:27:45.000Z",
+        "title": "국제유가, 중동 군사적 긴장 완화 기대감 등 영향 급락⋯WTI 장중 4개월래 최저치 75달러대 - 포커스온경제",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnMHhtRUVwUzZrWGlXTUdlZlAzcmNDUk42akp4T1ExX1ZNYjJGZEFlbUQ1WDBxNjJ0SFFKMnhJdGxuWExRTmNEUXpYNHA5aWl5VXhSTnVqWVk1S014V0Ew?oc=5",
+        "published_at": "2026-12-11T22:05:27.000Z",
         "source": "포커스온경제"
       }
     ],
-    "fetched_at": "2026-12-11T09:08:54.403Z",
+    "fetched_at": "2026-12-12T03:15:58.091Z",
     "stale": false
   }
 }
