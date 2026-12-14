@@ -1,78 +1,78 @@
 {
-  "fetched_at": "2026-12-13T08:31:25.402Z",
+  "fetched_at": "2026-12-14T00:47:12.528Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1323.7,
-      "previous_close": 1330.24,
-      "change_pct": -0.49,
+      "price": 1319.88,
+      "previous_close": 1324.97,
+      "change_pct": -0.38,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-13T03:30:35.000Z",
+      "market_time": "2026-12-14T00:47:11.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-13T08:31:25.503Z",
+    "fetched_at": "2026-12-14T00:47:12.659Z",
     "stale": false
   },
   "stocks_kr": {
     "data": [
       {
-        "symbol": "000270.KS",
-        "price": 97400,
-        "previous_close": 98200,
-        "change_pct": -0.81,
+        "symbol": "035720.KS",
+        "price": 31925,
+        "previous_close": 30350,
+        "change_pct": 5.19,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-11T06:30:12.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000270.KS?range=1d&interval=1d",
-        "name": "기아"
+        "market_time": "2026-12-14T00:27:11.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/035720.KS?range=1d&interval=1d",
+        "name": "카카오"
       },
       {
-        "symbol": "207940.KS",
-        "price": 1447000,
-        "previous_close": 1460000,
-        "change_pct": -0.89,
+        "symbol": "373220.KS",
+        "price": 341500,
+        "previous_close": 330000,
+        "change_pct": 3.48,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-11T06:30:16.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/207940.KS?range=1d&interval=1d",
-        "name": "삼성바이오로직스"
+        "market_time": "2026-12-14T00:27:05.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/373220.KS?range=1d&interval=1d",
+        "name": "LG에너지솔루션"
+      },
+      {
+        "symbol": "000660.KS",
+        "price": 1205000,
+        "previous_close": 1165000,
+        "change_pct": 3.43,
+        "currency": "KRW",
+        "exchange": "KSE",
+        "market_time": "2026-12-14T00:27:11.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?range=1d&interval=1d",
+        "name": "SK하이닉스"
       },
       {
         "symbol": "068270.KS",
-        "price": 217500,
-        "previous_close": 220500,
-        "change_pct": -1.36,
+        "price": 222000,
+        "previous_close": 217500,
+        "change_pct": 2.07,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-11T06:30:18.000Z",
+        "market_time": "2026-12-14T00:27:08.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/068270.KS?range=1d&interval=1d",
         "name": "셀트리온"
       },
       {
-        "symbol": "005380.KS",
-        "price": 271500,
-        "previous_close": 278000,
-        "change_pct": -2.34,
+        "symbol": "005930.KS",
+        "price": 177900,
+        "previous_close": 175900,
+        "change_pct": 1.14,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-11T06:30:06.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/005380.KS?range=1d&interval=1d",
-        "name": "현대차"
-      },
-      {
-        "symbol": "373220.KS",
-        "price": 330000,
-        "previous_close": 340000,
-        "change_pct": -2.94,
-        "currency": "KRW",
-        "exchange": "KSE",
-        "market_time": "2026-12-11T06:30:20.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/373220.KS?range=1d&interval=1d",
-        "name": "LG에너지솔루션"
+        "market_time": "2026-12-14T00:27:12.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/005930.KS?range=1d&interval=1d",
+        "name": "삼성전자"
       }
     ],
-    "fetched_at": "2026-12-13T08:31:25.624Z",
+    "fetched_at": "2026-12-14T00:47:12.783Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,69 +133,69 @@
         "name": "엔비디아"
       }
     ],
-    "fetched_at": "2026-12-13T08:31:25.676Z",
+    "fetched_at": "2026-12-14T00:47:12.884Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "금리 오르는데 은행주 20% 추락…“경기 침체·증시 하락 경고등” - 중앙일보",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xWDM3ZGFlSHJIYndMdEpZci1nUDVSdXZuV0c1bWdXWFVIV05La2FRUzlHVDdKenFUYVJGSHk2TVZUdm16Yy01cUlBUUVoc3ZmdE8tTlVR?oc=5",
-        "published_at": "2026-12-13T06:56:23.000Z",
-        "source": "중앙일보"
+        "title": "[광화문] 강남불패 대신 증시불패를 바란다면 - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxaUtOT3VqdXV6NnAwNkJwMDhtc0tZZ0JEN1RUQjFxQ3hSU2l4QVdlWERacjRDY1AyNVBNdzFpYTRWNzk3MzlQTWotcG01RUpSck52VFdocXFmdWJiUklZNVJraXNmMkNYcGfSAW9BVV95cUxPcEtLWm5BSGI5QmV3MEhXQlBXMDRpNlF5U2twQ3Fxd2pUQ19BcG5ROGx6ZUZrcHplYVV4WFFKOHVTTUlwVlp0eFd1el93bU1JUVE4eG0tSEFrWkcwbS1XRFctWXJlaWhaRVR5NEFxbWM?oc=5",
+        "published_at": "2026-12-13T19:00:00.000Z",
+        "source": "머니투데이"
       },
       {
         "category": "증시",
-        "title": "네덜란드서 바라본 아시아 증시…“내년 신고가 경신 어려워” [여의도란도란] - 매일경제 마켓",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZRTNBZkI1T2dIMENCQXBtNXgtcTRWSzFIeDBUVTFFc3h5U29IODdqVzBERGtQc01kZ2lZM3JHZURNUk9GSEpsY3Z1QzVwZHhrWHc?oc=5",
-        "published_at": "2026-12-12T23:52:49.000Z",
-        "source": "매일경제 마켓"
+        "title": "李대통령 \"지금이 韓증시 가장 싸\"…증안펀드 확대엔 \"시장안정 필요한 모든 조치\" - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqSVRrUTg0cVYxR21YUERWV3N6NlFPcnlxQlNBOThpM2NNSWEweExqeC1UMnI4dlJJR1NEeTlIT3VzRldaWWF4LVU3emNUREpySUh5b3oyQ1VCRzd0d1VNOTRXN3lyZzhFcGw0dU94Wjg?oc=5",
+        "published_at": "2026-12-13T23:38:00.000Z",
+        "source": "연합인포맥스"
       },
       {
         "category": "경제",
-        "title": "용산, 사회적경제기업과 지역 상생의 길 모색 - 서울일보",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4ZTJ4VU0tanpJTU1IUmFfV2lRTjU2N3ZJODJrY2pwVU5mTjlxUGNKTzRNc1poZFRTV1Z1V3hVY3lQR1hNRWg5dUJ1TWRURFVscVRzNlVfRzFKXzBPdERVdHkzQ3lYcF9UaWs00gFvQVVfeXFMTTFlMXRMUjVrQ3I2cmNjeFl4YTJPV2NOWlk2RkQtZ19RRmJEMTlKUkFFcEVhcExJWHhfMFNUZUNlS2lPaTBqRmdha0lSeC1XYjZ3M19TNGN4U0JWRlZBQ0lGSW41UVE1NHZIUlR2Tmtv?oc=5",
-        "published_at": "2026-12-13T07:35:34.000Z",
-        "source": "서울일보"
+        "title": "한국자원경제학회 시상식 개최 - 산업통상부",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHUVdnSTN1Z1hrbTdpWGcxbTl2TTJFemJZY2xUTFBJU2ZDd2owcTVwckdtbTJNVzFkUFd6TlQ2M0JEVlF6MkcyUWYyZHZQSUdYRWk5d1N3eWJCM1ZTR1dfY3pWcDdyOFplbkJuUw?oc=5",
+        "published_at": "2026-12-13T22:42:13.000Z",
+        "source": "산업통상부"
       },
       {
         "category": "경제",
-        "title": "[경제스냅] 재경부, 글로벌 핵심 투자자 협의체 화상회의 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11VmpkQUJEaWZWQjhHSlNaeWpEeXVOdmhMY3p4RnhhZmRDTEltZE5Kd3prZE4wRHZSOTFzUVB0S2c4MlZXYm9FdHBPY2l6Z2JPWFU1ZFYwX3Y3RFXSAWBBVV95cUxPcDJuczM2c2NUX05DTHRXU1hUV2RwZjQ5dGNlbUlEV0pxTzh5alBKa250eGJacVNwbnVLUlE2MzI1MmZPRzA4dHhpRnFGM196NWZoMnFZcUU0QnpxSWFNYUs?oc=5",
-        "published_at": "2026-12-13T03:00:02.000Z",
-        "source": "연합뉴스"
+        "title": "미국 경제 2027년 성장률 2.2% 전망…소비·AI 투자·연준 통화정책에 촉각 - 제민일보",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCSUxiVEQxNktZT1hWZE5keFN3dF9NU0VUTlFKRWlWSDh5Mmk2NVJQQ08teHlVWTJ0VmdzMXBsZXV0TnVDd1dVUGwxeFN0TXN0YVBibXZCcGFYTFRkUUtkcDZvZEdoaXM?oc=5",
+        "published_at": "2026-12-13T23:18:20.000Z",
+        "source": "제민일보"
       },
       {
         "category": "산업",
-        "title": "[기고]신뢰받는 자본시장이 미래 산업을 키운다 - 매일일보",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pT0NqTlR2YUY5QjBnNG45VS15RDVmWWR4RGlqUU1QOWdSbFYzdmRRS055bTh3MnJsTlp3QjJsbDh3TzAzbHVVZUx1U1RKMFFIUzE5bVFxUG45Vl9KZzlhWlBteWU?oc=5",
-        "published_at": "2026-12-13T05:19:29.000Z",
-        "source": "매일일보"
-      },
-      {
-        "category": "산업",
-        "title": "경북도, 지역 산업과 대학 역량 결집해 초광역 인재 양성 및 혁신 생태계 구축 - 데일리대구경북뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5WFlZdEFXTVJMdnM5ejRTSXZiTzhZWmVTcExhTWp4d29TZmRPekUyRG15bHR2Sm5zdVhzQkg2cnBRSVJaOWcyMDM5Ujl0cW5jSUIteEJoY0huTm1TYUNxN3BUQVNxQQ?oc=5",
-        "published_at": "2026-12-13T08:13:24.000Z",
+        "title": "영주시, 지역 산업현장을 미래인재의 배움터로 - 데일리대구경북뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HZ0lHVWt4Q09wVU1zRFFUYXZwbHlpVURGM05tMlF0NEZfQ18wVjJjVmxnMGlQdjZxaGRuQmZ2YkZWYUhIaGRLU3ZEYjVfUDV5V3drOFFqejRfSEtyYjhPYlNqSklqQQ?oc=5",
+        "published_at": "2026-12-14T00:25:17.000Z",
         "source": "데일리대구경북뉴스"
       },
       {
-        "category": "글로벌",
-        "title": "[경제스냅] 재경부, 글로벌 핵심 투자자 협의체 화상회의 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11VmpkQUJEaWZWQjhHSlNaeWpEeXVOdmhMY3p4RnhhZmRDTEltZE5Kd3prZE4wRHZSOTFzUVB0S2c4MlZXYm9FdHBPY2l6Z2JPWFU1ZFYwX3Y3RFXSAWBBVV95cUxPcDJuczM2c2NUX05DTHRXU1hUV2RwZjQ5dGNlbUlEV0pxTzh5alBKa250eGJacVNwbnVLUlE2MzI1MmZPRzA4dHhpRnFGM196NWZoMnFZcUU0QnpxSWFNYUs?oc=5",
-        "published_at": "2026-12-13T03:00:02.000Z",
-        "source": "연합뉴스"
+        "category": "산업",
+        "title": "경기도 노사민정협의회, 2027년 산업안전 지원방안 논의 - 경기신문",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TMTRFYnhtc3ozNTY4SnRVVURnOUI3X01ibnRxamdwd0pFaEF2QmxldVVQUHN1aFFibU1OUUVuZnY0eW9TM0NLbzR6YW9oZmFlcFhVXzBlUlh3YUxCU1BVZVh3?oc=5",
+        "published_at": "2026-12-14T00:28:57.000Z",
+        "source": "경기신문"
       },
       {
         "category": "글로벌",
-        "title": "이 대통령, G20서 경제협력 모색 - 브릿지경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tTDRVZUphM25oeUwwUWxHQ3Y4MEt4bHoxZS1QN1NmQzR2cUJZZTN5Y0c0aWVJd3Z2bWFmZ0NiNDIwQl9VelVNZnFEVndaZjJGdTltOHM2SWM3QQ?oc=5",
-        "published_at": "2026-12-13T05:48:00.000Z",
-        "source": "브릿지경제"
+        "title": "[국제 경제 흐름 읽기] 中, 美 '중국차 2042년까지 차단' 법안 반발…GM 등 불러 경고 - 포커스온경제",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nTWtEUHJfSVNBQ21kc2tyWE9LeHZ3dk53UGFqQlZYVjktVkt0dFlGUkw0cUdBTXNrMGFuUlg1bWtOWFV5WGFDUXV2VnozSUtGdTVBTDBDQS1jNGMxMnhj?oc=5",
+        "published_at": "2026-12-13T20:03:36.000Z",
+        "source": "포커스온경제"
+      },
+      {
+        "category": "글로벌",
+        "title": "저금리에서 고금리 시대로…30년 만에 패러다임 바뀐다 [한상춘의 국제경제 읽기] - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLVDJ3ZElWNkQzMUNnNHRXY3M0UDVRVC1pWlBONDZoVTI0OURub24yOXlwVU00ZFlqOUpOSjlxVzRxRUxlcGZyWDZuMExFUzJBMW5jTV9KX2c5dw?oc=5",
+        "published_at": "2026-12-13T22:53:00.000Z",
+        "source": "한국경제"
       }
     ],
-    "fetched_at": "2026-12-13T08:31:27.089Z",
+    "fetched_at": "2026-12-14T00:47:14.521Z",
     "stale": false
   }
 }
