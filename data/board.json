@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-16T17:54:28.163Z",
+  "fetched_at": "2026-12-16T23:58:01.560Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1356.82,
+      "price": 1354.29,
       "previous_close": 1340.02,
-      "change_pct": 1.25,
+      "change_pct": 1.06,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-16T17:54:19.000Z",
+      "market_time": "2026-12-16T23:58:00.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-16T17:54:28.291Z",
+    "fetched_at": "2026-12-16T23:58:01.749Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,130 +72,130 @@
         "name": "현대차"
       }
     ],
-    "fetched_at": "2026-12-16T17:54:28.520Z",
+    "fetched_at": "2026-12-16T23:58:01.918Z",
     "stale": false
   },
   "stocks_us": {
     "data": [
       {
         "symbol": "AMD",
-        "price": 439.28,
+        "price": 454.45,
         "previous_close": 415.79,
-        "change_pct": 5.65,
+        "change_pct": 9.3,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-16T17:54:26.000Z",
+        "market_time": "2026-12-16T21:00:01.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?range=1d&interval=1d",
         "name": "AMD"
       },
       {
-        "symbol": "AVGO",
-        "price": 358.31,
-        "previous_close": 349.95,
-        "change_pct": 2.39,
+        "symbol": "NVDA",
+        "price": 123.28,
+        "previous_close": 119.22,
+        "change_pct": 3.41,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-16T17:54:24.000Z",
+        "market_time": "2026-12-16T21:00:00.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1d&interval=1d",
+        "name": "엔비디아"
+      },
+      {
+        "symbol": "AVGO",
+        "price": 360.68,
+        "previous_close": 349.95,
+        "change_pct": 3.07,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-16T21:00:01.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?range=1d&interval=1d",
         "name": "브로드컴"
       },
       {
-        "symbol": "NFLX",
-        "price": 59.485,
-        "previous_close": 58.57,
-        "change_pct": 1.56,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-16T17:54:20.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX?range=1d&interval=1d",
-        "name": "넷플릭스"
-      },
-      {
         "symbol": "META",
-        "price": 667.38,
+        "price": 677.91,
         "previous_close": 657.72,
-        "change_pct": 1.47,
+        "change_pct": 3.07,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-16T17:54:21.000Z",
+        "market_time": "2026-12-16T21:00:01.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=1d&interval=1d",
         "name": "메타"
       },
       {
-        "symbol": "MSFT",
-        "price": 425.695,
-        "previous_close": 422.28,
-        "change_pct": 0.81,
+        "symbol": "NFLX",
+        "price": 59.6,
+        "previous_close": 58.57,
+        "change_pct": 1.76,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-16T17:54:26.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=1d&interval=1d",
-        "name": "마이크로소프트"
+        "market_time": "2026-12-16T21:00:01.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX?range=1d&interval=1d",
+        "name": "넷플릭스"
       }
     ],
-    "fetched_at": "2026-12-16T17:54:28.644Z",
+    "fetched_at": "2026-12-16T23:58:02.066Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "뉴욕증시, 기술주 저가매수 속 혼조 출발 - 매일경제 마켓",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yQmNQSWVaTVU2YUFreThzazhjdE55dm85LWNfeW5yX2xfZWw4dmFFT3Z5ZGhXQmFFQm9tRkM3YnRESWFBTEp6b1VDOU9PeHJCWnc?oc=5",
-        "published_at": "2026-12-16T15:03:09.000Z",
-        "source": "매일경제 마켓"
+        "title": "[2026결산] 천장 뚫은 증시, 롤러코스터 장세…환호와 공포의 한 해 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OZldrNDZtUjA1TkYzQVZ0M2twbUs5S2FVUGdkdjNMcDhrWWN1ZlpQY2Z2RTZtTHZpWGxOdUVwbktQRlRjbkdlSGZvUURyRDBRaVlxa1ZZSGNieVnSAWBBVV95cUxPeTh5THJxMjkwNDdfQmRsVTZvbVB0TlFIQzlWSzR3a1Z6ajFhVGlzSk81UkhJMUdiQW9HenFiZW9PU2FkU3QtVnAxZjVfdkMweFlaUnl5elFSX1p1b3Y2TjI?oc=5",
+        "published_at": "2026-12-16T22:11:22.000Z",
+        "source": "연합뉴스"
       },
       {
         "category": "증시",
-        "title": "오늘의 증시 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBTXJXV3FBYkQ2ZUc0aThzMlAzLU10Q3BHU25EZWRZLTFDWEEzTC1IbW5rS2FBUTl6cHNKMkxLUXV4c2p6NWtoWjZwaV94NkNELW8wOUYzZV9iV0JkVTZTMWFFOTMwVE9qaFJUWUlDdjdxUDRzWTNoN0Jn0gF6QVVfeXFMTzA0d2JXUWNUaC05RFJvTUctZHBnSUxuWkJvTS1WanhOd2lOWnZQbEtpT3pLSEo4ei1hZmpFUFBYVUVXWHFyN1hPVnFLTE05b0hfbFFMSWd5X0hxbmxYWFQtWjFqRjA4QkxCNDFfY0x3cDU0c29LNWVmQ0E?oc=5",
-        "published_at": "2026-12-16T08:06:17.000Z",
-        "source": "MBC 뉴스"
-      },
-      {
-        "category": "경제",
-        "title": "[강원창조경제혁신센터 입주기업]AI·IoT 기술 기반으로 플랜테리어 산업 디지털 전환 견인 - 강원일보",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IUGlDTVNPZzhFeXozazVUcjBTNEsxYm5vbjBqMmd4WHp1NHNNRzAyZVZhZWYzMDJJaFdManZLUHRYWi1UU1o5TUZVTmxIT1pLSzd3clRkRHNYOFk?oc=5",
-        "published_at": "2026-12-16T15:00:00.000Z",
-        "source": "강원일보"
-      },
-      {
-        "category": "경제",
-        "title": "2026년 중소기업 경제동향과 전망 - KDI 경제교육정보센터",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OM21SdmhZM0RKZUVaY2xrNXhjTGtjdkY4WWNaYl9WZWh6eFFrdHdkWUI0NmExd0dLTmQ5Tl9VS3hqeGdidW00SDN2bjBCeXRlYXlUbnozWEhJejlmcGdYV215ejNiQ2ZBXy1B?oc=5",
-        "published_at": "2026-12-16T13:50:24.000Z",
-        "source": "KDI 경제교육정보센터"
-      },
-      {
-        "category": "산업",
-        "title": "선수 몸값·산업 규모 성장한 프로야구…양극화는 숙제 - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UZ3M3ZDJjcEJpdllXRndQWFpza3psXy0xM3J3UlJnRDJJb2ZNN3VfamdCR3BCOUY0aF94cW1xNzJ1ejBXM3NZTlZaUXNId3ZHTG9wS2xzUW51Y2xzcEMwdmFORGctcWs?oc=5",
-        "published_at": "2026-12-16T14:30:00.000Z",
+        "title": "뉴욕증시, AI 반도체주 반등에 일제히 상승…나스닥 1.5%↑ - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jdGFPaTg5My1RbkhnLUNGc25EQUNrWW02WnlQTWM3aGhjVVM3dm5ueG5fSjBlSnEyMmNkV3k3VnZmSUxSU2I1TFItRTlTMC1MeVJmNnROZzRKcC0yUXNkTE5wWlpmbGc?oc=5",
+        "published_at": "2026-12-16T21:42:00.000Z",
         "source": "연합뉴스TV"
       },
       {
+        "category": "경제",
+        "title": "[내년 韓경제] 4%대 성장 가능할까…'반도체 가중치' 따라 시각차 - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01c29OWVBTSXNkY3hkcWFhTVNHWXVMbkpySGJPd0RhN0FXeVlJbHZ6Qi00d0V3V2xld0dXQ3dPczM0aFBnV3g2SzlBWmMzQ28xYnRUNnV6YnZOWnpvOUw3MzZpcXVtbkloTzZnS2NXbXA?oc=5",
+        "published_at": "2026-12-16T23:40:02.000Z",
+        "source": "연합인포맥스"
+      },
+      {
+        "category": "경제",
+        "title": "[경제인사이드] 사라지는 전세… 월세 시대가 바꾸는 가계경제 - 천지일보",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DZmNsQ0NHUFA0OWVFanBMR203UUlkaDdOODRWb1lVVkhvYjhKa1VyVFJUcDIyeGQtMmRPdGEzNGNvZU9rRTBDek85S015UFNydzhvWHdvWmFmdVVsc3lPNUlBOU0wa0pCbVE?oc=5",
+        "published_at": "2026-12-16T22:00:00.000Z",
+        "source": "천지일보"
+      },
+      {
         "category": "산업",
-        "title": "발전 노동자 직무전환 지원…폐지 지역엔 대체산업 육성 담아 - 경향신문",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yaVkxVktrZFBGYjdOXzZJUGxSaHg5V3JxckNRVENLQjRkcXVmU2RXU3plQ1VVUWx0RnBLdGI0WWZoZEtPNkVTUHY2c1hwajhZQ2NzMFdxcndIQdIBX0FVX3lxTFBSLXh4UUpqM09VUzBzWkJrc2s3bmtwYXdNUmItNkJVUVhhbHZ0TXJqclAzQ3hQWE1nUXhHbm9ZVW9VWE9VZWEySlZxbGIxNWZvenhUNFRPZ0RVLXdWcXlv?oc=5",
-        "published_at": "2026-12-16T11:57:00.000Z",
-        "source": "경향신문"
+        "title": "아시아나 품은 '통합 대한항공' 오늘 날갯짓…항공산업 새 시대 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zNWx3d2l0ZmYyT29fNThDQUtWcHNvdms0MmJ3cU82N3Z4VEZmRTY4LXZtWm5uZzNJd1ZwaW9yb2pfWWxiQ19IbVJFZDZfdzJGMDBVUWFXaEIyWUHSAWBBVV95cUxORkFMY3hINEsyTjlHMFcteWhCU1Bnai1OVDZwMXFQblg1ME9hRWNsNHV5aHFZeGtQSFpJRWZtdGxEY0EtNE9iTTJfT2VOSW9VaEotdGR3ZTJaZVdrWWZCWW8?oc=5",
+        "published_at": "2026-12-16T21:01:10.000Z",
+        "source": "연합뉴스"
+      },
+      {
+        "category": "산업",
+        "title": "충남대학교병원 정재욱 교수, 바이오산업 발전 공로 대전시장 표창 - 의학신문",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIQ3h3cEtlZnJCM3FkWWFIWmFEWk5Ya2FjeGt6ZFdZMFV1eEZLX3ppZUtSakthdXZtOE1xWERocjNTSnVOSjhtcXl6VmFtQkx1cFpBN3NqSkFjRFZMVURjQXcxQ2pFZVZ0Z1E?oc=5",
+        "published_at": "2026-12-16T21:47:37.000Z",
+        "source": "의학신문"
       },
       {
         "category": "글로벌",
-        "title": "이재명 대통령, 마이애미 G20 정상회의서 세계 경제 저성장 해법 제시 - 외교문화뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HTWNNeVBKUFNTQzNzRmdJdGdWbGNZcWxyMzlMWXI3OUl3Q1JIbHJaY0hHNE91UG5iaEJuZ3l3NXZ1U0RUWEpkTnhpV243dTdGcWt2NnV5UUhDUy1MQ280bDctMDY?oc=5",
-        "published_at": "2026-12-16T12:04:48.000Z",
-        "source": "외교문화뉴스"
+        "title": "[국제 이슈] 미·유럽, 중국 의존 줄인다지만…세계 경제는 오히려 '리스크 재확대' - 프리진경제",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4VmpMQng1VlJoQ3loT2tOWF91b250Zkw0a3d6QUtBS2JkQ0szT3ZWYlFaYXFZZE5IRzBwZkJaRUhrLUZPZTI4UFc2VXRVVHJPWmJ4RFBfb0VNckpxTGRyVW4tYk1EUVJvVE1Mbw?oc=5",
+        "published_at": "2026-12-16T22:05:30.000Z",
+        "source": "프리진경제"
       },
       {
         "category": "글로벌",
-        "title": "일본 찾은 한국인 1천만명 돌파… 소도시 여행 수요 확대 - 매일일보",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NYXExSk1mekNpWjNBU2x4OHJ0bUhTQ1o5WkpQZTlZUEx4bEtRZUZhM2NVSmFVYzRITjJ0cUdnUFRBV1Z0dXF1RmRtZHRad1ZkdTJkTG5KOFI0NHRaVEJ0UE9IZFQ?oc=5",
-        "published_at": "2026-12-16T10:25:21.000Z",
-        "source": "매일일보"
+        "title": "“중국도 탐내는 두뇌” 트럼프가 젠슨 황 감싸는 이유 - 포춘코리아",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE11R1BkNXMtSUJmWmUyaGdJc0ExYkVSdUFrdGRlTW1ib1I4dG5FMzR1RklsMUoxT1Y1clRsVlBSbEdSQ0U0TlJOMUx3Ui1XVlJqV21XMW9oTHNhNTZ0NHBFYVh5c0V1OFNHSU1UQkNQYVBlQdIBdkFVX3lxTFA0blN6RFBRY3NzdS1tMUlLQldCXzVCbU9WY183dkY3bXFtdGctNWM5bHhRYlJlRk0yVG9jbjJ2bzJsZFQwYW1qZHZmRU1WNDhqS1pXVU42ekh1TGw0WHA3V0djQ2hhSkJTTHg3djBjS2hGOG1Tb3c?oc=5",
+        "published_at": "2026-12-16T21:54:17.000Z",
+        "source": "포춘코리아"
       }
     ],
-    "fetched_at": "2026-12-16T17:54:30.265Z",
+    "fetched_at": "2026-12-16T23:58:03.688Z",
     "stale": false
   }
 }
