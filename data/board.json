@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-17T12:52:06.378Z",
+  "fetched_at": "2026-12-17T18:20:56.965Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1345.86,
+      "price": 1341.56,
       "previous_close": 1354.6,
-      "change_pct": -0.65,
+      "change_pct": -0.96,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-17T12:52:04.000Z",
+      "market_time": "2026-12-17T18:20:47.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-17T12:52:06.533Z",
+    "fetched_at": "2026-12-17T18:20:57.105Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,68 +72,68 @@
         "name": "삼성바이오로직스"
       }
     ],
-    "fetched_at": "2026-12-17T12:52:06.696Z",
+    "fetched_at": "2026-12-17T18:20:57.221Z",
     "stale": false
   },
   "stocks_us": {
     "data": [
       {
-        "symbol": "AMD",
-        "price": 454.45,
-        "previous_close": 415.79,
-        "change_pct": 9.3,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-16T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?range=1d&interval=1d",
-        "name": "AMD"
-      },
-      {
         "symbol": "NVDA",
-        "price": 123.28,
-        "previous_close": 119.22,
-        "change_pct": 3.41,
+        "price": 137.43,
+        "previous_close": 123.28,
+        "change_pct": 11.48,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-16T21:00:00.000Z",
+        "market_time": "2026-12-17T18:20:56.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1d&interval=1d",
         "name": "엔비디아"
       },
       {
-        "symbol": "AVGO",
-        "price": 360.68,
-        "previous_close": 349.95,
-        "change_pct": 3.07,
+        "symbol": "AMD",
+        "price": 499.225,
+        "previous_close": 454.45,
+        "change_pct": 9.85,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-16T21:00:01.000Z",
+        "market_time": "2026-12-17T18:20:55.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?range=1d&interval=1d",
+        "name": "AMD"
+      },
+      {
+        "symbol": "AVGO",
+        "price": 384.7,
+        "previous_close": 360.68,
+        "change_pct": 6.66,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-17T18:20:55.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?range=1d&interval=1d",
         "name": "브로드컴"
       },
       {
-        "symbol": "META",
-        "price": 677.91,
-        "previous_close": 657.72,
-        "change_pct": 3.07,
+        "symbol": "GOOGL",
+        "price": 278.39,
+        "previous_close": 266,
+        "change_pct": 4.66,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-16T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=1d&interval=1d",
-        "name": "메타"
+        "market_time": "2026-12-17T18:20:55.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=1d&interval=1d",
+        "name": "알파벳"
       },
       {
-        "symbol": "NFLX",
-        "price": 59.6,
-        "previous_close": 58.57,
-        "change_pct": 1.76,
+        "symbol": "MSFT",
+        "price": 441.21,
+        "previous_close": 422.29,
+        "change_pct": 4.48,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-16T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX?range=1d&interval=1d",
-        "name": "넷플릭스"
+        "market_time": "2026-12-17T18:20:55.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=1d&interval=1d",
+        "name": "마이크로소프트"
       }
     ],
-    "fetched_at": "2026-12-17T12:52:06.782Z",
+    "fetched_at": "2026-12-17T18:20:57.321Z",
     "stale": false
   },
   "news": {
@@ -196,6 +196,7 @@
       }
     ],
     "fetched_at": "2026-12-17T12:52:08.389Z",
-    "stale": false
+    "stale": true,
+    "error": "HTTP 429 https://news.google.com/rss/search?q=%EA%B2%BD%EC%A0%9C%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko"
   }
 }
