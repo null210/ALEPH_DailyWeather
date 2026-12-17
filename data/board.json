@@ -1,78 +1,78 @@
 {
-  "fetched_at": "2026-12-17T05:41:24.867Z",
+  "fetched_at": "2026-12-17T12:52:06.378Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1348.23,
+      "price": 1345.86,
       "previous_close": 1354.6,
-      "change_pct": -0.47,
+      "change_pct": -0.65,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-17T05:41:22.000Z",
+      "market_time": "2026-12-17T12:52:04.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-17T05:41:25.046Z",
+    "fetched_at": "2026-12-17T12:52:06.533Z",
     "stale": false
   },
   "stocks_kr": {
     "data": [
       {
         "symbol": "000660.KS",
-        "price": 1220000,
+        "price": 1224000,
         "previous_close": 1176000,
-        "change_pct": 3.74,
+        "change_pct": 4.08,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-17T05:21:24.000Z",
+        "market_time": "2026-12-17T06:30:16.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?range=1d&interval=1d",
         "name": "SK하이닉스"
       },
       {
         "symbol": "005930.KS",
-        "price": 178100,
+        "price": 179000,
         "previous_close": 174000,
-        "change_pct": 2.36,
+        "change_pct": 2.87,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-17T05:21:24.000Z",
+        "market_time": "2026-12-17T06:30:22.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/005930.KS?range=1d&interval=1d",
         "name": "삼성전자"
       },
       {
         "symbol": "105560.KS",
-        "price": 136900,
+        "price": 137300,
         "previous_close": 135700,
-        "change_pct": 0.88,
+        "change_pct": 1.18,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-17T05:21:23.000Z",
+        "market_time": "2026-12-17T06:30:21.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/105560.KS?range=1d&interval=1d",
         "name": "KB금융"
       },
       {
         "symbol": "068270.KS",
-        "price": 212500,
+        "price": 213500,
         "previous_close": 212500,
-        "change_pct": 0,
+        "change_pct": 0.47,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-17T05:21:22.000Z",
+        "market_time": "2026-12-17T06:30:29.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/068270.KS?range=1d&interval=1d",
         "name": "셀트리온"
       },
       {
         "symbol": "207940.KS",
-        "price": 1395000,
+        "price": 1405000,
         "previous_close": 1400000,
-        "change_pct": -0.36,
+        "change_pct": 0.36,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-17T05:21:23.000Z",
+        "market_time": "2026-12-17T06:30:07.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/207940.KS?range=1d&interval=1d",
         "name": "삼성바이오로직스"
       }
     ],
-    "fetched_at": "2026-12-17T05:41:25.256Z",
+    "fetched_at": "2026-12-17T12:52:06.696Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,7 +133,7 @@
         "name": "넷플릭스"
       }
     ],
-    "fetched_at": "2026-12-17T05:41:25.327Z",
+    "fetched_at": "2026-12-17T12:52:06.782Z",
     "stale": false
   },
   "news": {
@@ -147,55 +147,55 @@
       },
       {
         "category": "증시",
-        "title": "올해 증시 30일 폐장…내년 1월 4일 오전 10시 정규장 개장 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sY2h0Uk5jQlBtX1BHZ2MzYnVILXBYZE9JanhNMWFpNHRPd3c2WXdkUlJCT0lBWlZHd0tXYUQzal81azViRm5kNjNaMk1udHJkOTgzV3hGNXlGTEnSAWBBVV95cUxQUXFJdng1RXRfd2VMYlQxQ1hnd250QzFhVG51Wm5fTk9hSTMzSG1sdlR3TjVDY094M2gtUUpBeGhKazd6RzVmV2lEajc1S0RVbHpnMF9fSUpPRGo4QmZJa3o?oc=5",
-        "published_at": "2026-12-17T01:49:00.000Z",
-        "source": "연합뉴스"
+        "title": "미래기금 20조, 증시 투입 … '가뭄에 단비' - 매일경제 마켓",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOajRIR0ZFY2tiSzcxOVBhQ250aDc0WEtxeGZpZFU5REowNXJfaV84U0NLWnh6OHFmR1hVT3M0ckgtVFBINkFWU0JYekxFcDNCdmc?oc=5",
+        "published_at": "2026-12-17T08:33:25.000Z",
+        "source": "매일경제 마켓"
       },
       {
         "category": "경제",
-        "title": "제주도 사회연대경제 사업, 정부 평가 잇따라 '최우수' 선정 - 헤드라인제주",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1cFNEWGNYa284bnJndVR6RmpEM2w4Z1pmdGkzZlR5WkZtYXJ6RU5abU9CQnhuLW5tSkt3Q2lHYk9MOFExN1JkZDB5UlhFdXZUY2tQRVEzT2FKUFlyRkRUaFFTQ1pKb1Q0RzEwVnQ3MjNTcDQ?oc=5",
-        "published_at": "2026-12-17T05:13:16.000Z",
-        "source": "헤드라인제주"
+        "title": "[2027 한돈산업 전망①] '소비 없는 경제성장'…한돈산업의 복병 되나 - 돼지와사람",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HakNhRFVEb3FKOU1INUt1T0RmSjJJeTZxTExScHJjNHY3XzFfOHRuY0gwWTZXSnV3R3EyUThhamhBeUttOWpJRUhqc1F4alVsdmMwdllfVkNNVU5pWGRjYXBB?oc=5",
+        "published_at": "2026-12-17T12:06:32.000Z",
+        "source": "돼지와사람"
       },
       {
         "category": "경제",
-        "title": "[내년 韓경제] 반도체發 설비투자 호황 지속…건설도 기지개 - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80aGd6N1lKamhGOG1QcU8tMUkzSmJSNnVLU2xPZ2JaMkxCV2hOaW52QXlDM3Z1UlNuaWotUmF2VVBHRXRJTzRTRG15UlBDVWM4em1GT3I0UUhkZnFWQnJ0Q2h4Z2g2M1poTWdhMUZBMHY?oc=5",
-        "published_at": "2026-12-16T23:40:00.000Z",
-        "source": "연합인포맥스"
+        "title": "경제외교조정관, 한-이집트 정상회담 후속조치 논의 위해 이집트 방문 상세보기|보도자료 - Mofa.go.kr",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PeG5jQVpJWkxXS0w5ekVGYjJIOTE4SjBZVE1JUWk5LVQ0bFJBWThvWmdlejZGU2s1b2pPU25TeEdPN19zQ2ttNXJBQmNHRXotaDZEbnh2QTNxc1ZTbnNBXzM3Ni15ajA?oc=5",
+        "published_at": "2026-12-17T09:21:04.000Z",
+        "source": "Mofa.go.kr"
       },
       {
         "category": "산업",
-        "title": "부천시, 노사 협력으로 산업재해 예방…겨울철 안전대책 점검 - 매일일보",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oaGw0WGZGajJkWVFSV21oTzFlZTVrRklLZHNJWUE1aWhJYjlkRHM4c2Vra05zbTNSR0F3YWludE9mZHlkcXpkUnRzVG1tRGQtdUZ6WWNPSXBhdm1yd0t6aS1xVTY?oc=5",
-        "published_at": "2026-12-17T04:57:45.000Z",
-        "source": "매일일보"
+        "title": "[2027 한돈산업 전망①] '소비 없는 경제성장'…한돈산업의 복병 되나 - 돼지와사람",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HakNhRFVEb3FKOU1INUt1T0RmSjJJeTZxTExScHJjNHY3XzFfOHRuY0gwWTZXSnV3R3EyUThhamhBeUttOWpJRUhqc1F4alVsdmMwdllfVkNNVU5pWGRjYXBB?oc=5",
+        "published_at": "2026-12-17T12:06:32.000Z",
+        "source": "돼지와사람"
       },
       {
         "category": "산업",
-        "title": "[2026 AI·데이터인의 밤] AI 시대, 데이터 산업도 도약한다 - 전자신문",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SdmVGWThXUEdXOHlZQ29kOUFfRkYtX01ESnVVYzQ5aDhYdlU5Q2x6N1BLSTNrVURiMEZNX25BZGM1ZmRjOExWX01hd0NhUQ?oc=5",
-        "published_at": "2026-12-17T04:24:00.000Z",
-        "source": "전자신문"
+        "title": "태백시, 미래산업 교통망 확충 사활 - G1방송",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZQTZiTk4xVUNhWWtvalFvZnNiUThLWDBNNURTUy1uajh3N2s4dDUzSkpTbHJjWUtyY2hPSVJSdlhoNm5OYm1Xblh3VkNnclVpenlnSnF5M0o5cVJybnZPdkRYeXUtSlJQck1YR0tvcXNWUGlVeG5ZV3lR?oc=5",
+        "published_at": "2026-12-17T12:33:20.000Z",
+        "source": "G1방송"
       },
       {
         "category": "글로벌",
-        "title": "2028 G20 정상회의 유치전…인천시 세계 경제외교의 심장을 겨냥하다 - 브릿지경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lX2JPVWVwZTZoTzVralhLRFZXRVpJSFJwN29RaURhV09IS0NrTlZWUmk4a3FFU1FMaWM4LWZMak9rd1QzVUJ0Qk9TbUhxWWJRakRmclJtVzN5QQ?oc=5",
-        "published_at": "2026-12-17T01:10:00.000Z",
-        "source": "브릿지경제"
+        "title": "한·중·러·몽골, GTI 국제기구화 논의… \"동북아 경제협력 선도\" - 조세일보",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wM1FNU05hUWFWZkhYd08zYWVRUmdWZWVFcWw2akJnSEZITDUycDZGZ1htYXJ6eG5wMHVJRGl0TUFfMngwb0xmcE44MUdaZ3N0Q1lXc29Pa0hiYnAxZEdDRE04Z1hCOU8tRG5US0FzZVdHQjNR?oc=5",
+        "published_at": "2026-12-17T08:49:39.000Z",
+        "source": "조세일보"
       },
       {
         "category": "글로벌",
-        "title": "EU·인도, 역사적 FTA… 세계경제 25% 거대시장 탄생 - 문화일보",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11NFZXcE5xWVFJQWUtUkYwcWlrZEVUYk85Q2prZjBMYUczbnE3RE5Lc2twekJaUWdsaV9SOFNzMzZZTERHY0lYTk9hOEloWGJ4?oc=5",
-        "published_at": "2026-12-17T02:49:43.000Z",
-        "source": "문화일보"
+        "title": "﻿수출입 20.8% 늘었는데 소비는 2.5%…중국 경제의 두 얼굴 - 서울일보",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Nb0tzZ2NGSTVhd25vaUdERVhCTDFhdGdDVVdHeWF1UWVEV1BoYV9idk1QdDFpLU1QcnJmRkxIWmpuamhUM1Y4UzlaazA2dEJMUHRadExKazRYc3UzNGplcWNqdUY1WmhmVTZF0gFvQVVfeXFMT0g5Qjhoc21OOU1NM2ZFU3BWYmpDcW1aakVzTTBSdWFwLWdTdnpmeU9na2dFSEVVRDU2MG9rZGl5dnQ0QzktRXFzR3FZekxWQVNYbW9MRGp0Q25uMEZFMnhMUFR5WmQxTUZRZ2hIdWFV?oc=5",
+        "published_at": "2026-12-17T08:41:36.000Z",
+        "source": "서울일보"
       }
     ],
-    "fetched_at": "2026-12-17T05:41:26.787Z",
+    "fetched_at": "2026-12-17T12:52:08.389Z",
     "stale": false
   }
 }
