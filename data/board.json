@@ -1,78 +1,78 @@
 {
-  "fetched_at": "2026-12-18T02:09:51.597Z",
+  "fetched_at": "2026-12-18T09:26:42.142Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1338.94,
+      "price": 1346.93,
       "previous_close": 1339.86,
-      "change_pct": -0.07,
+      "change_pct": 0.53,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-18T02:09:45.000Z",
+      "market_time": "2026-12-18T09:26:38.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-18T02:09:51.730Z",
+    "fetched_at": "2026-12-18T09:26:42.427Z",
     "stale": false
   },
   "stocks_kr": {
     "data": [
       {
         "symbol": "005380.KS",
-        "price": 274500,
+        "price": 272500,
         "previous_close": 265000,
-        "change_pct": 3.58,
+        "change_pct": 2.83,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-18T01:49:48.000Z",
+        "market_time": "2026-12-18T06:30:03.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/005380.KS?range=1d&interval=1d",
         "name": "현대차"
       },
       {
         "symbol": "000270.KS",
-        "price": 96900,
+        "price": 96300,
         "previous_close": 95200,
-        "change_pct": 1.79,
+        "change_pct": 1.16,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-18T01:49:35.000Z",
+        "market_time": "2026-12-18T06:30:23.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000270.KS?range=1d&interval=1d",
         "name": "기아"
       },
       {
         "symbol": "035720.KS",
-        "price": 29350,
+        "price": 29250,
         "previous_close": 28950,
-        "change_pct": 1.38,
+        "change_pct": 1.04,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-18T01:49:50.000Z",
+        "market_time": "2026-12-18T06:30:16.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/035720.KS?range=1d&interval=1d",
         "name": "카카오"
       },
       {
-        "symbol": "012450.KS",
-        "price": 640000,
-        "previous_close": 634000,
-        "change_pct": 0.95,
+        "symbol": "105560.KS",
+        "price": 137500,
+        "previous_close": 137300,
+        "change_pct": 0.15,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-18T01:49:49.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/012450.KS?range=1d&interval=1d",
-        "name": "한화에어로스페이스"
+        "market_time": "2026-12-18T06:30:25.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/105560.KS?range=1d&interval=1d",
+        "name": "KB금융"
       },
       {
         "symbol": "000660.KS",
-        "price": 1232000,
+        "price": 1225000,
         "previous_close": 1224000,
-        "change_pct": 0.65,
+        "change_pct": 0.08,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-18T01:49:50.000Z",
+        "market_time": "2026-12-18T06:30:29.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?range=1d&interval=1d",
         "name": "SK하이닉스"
       }
     ],
-    "fetched_at": "2026-12-18T02:09:51.871Z",
+    "fetched_at": "2026-12-18T09:26:42.624Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,52 +133,52 @@
         "name": "마이크로소프트"
       }
     ],
-    "fetched_at": "2026-12-18T02:09:51.959Z",
+    "fetched_at": "2026-12-18T09:26:42.794Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "오늘의 증시 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qYzVkSG0yUXFZNGhsejB1Qjg4M2N4UTVDS3B3NWRlMEJDTm9GQW5fQmRRWUF2U09xZTRCNmZaZFNKYm1jNXJWUmtuMDU3VWpPVzA4aXBYcXVuNGV2RFJROFZ2MnJFQ1F5dnpzbjlEWXdiQXhuUFI1X9IBeEFVX3lxTFBPZkpQZzJlRnRQempXbjA5YWNnR3pNa3dLYmZseHg2a2gyZXhUSk5aWWZZYmRrR0tNa2V4Y3pRa19QU2NKOHJtUERhdGFtc3k2NjFSa2l2VFk1ZXc1WmE2dWtpMWdjQkZHaTFoTXU0VjgwQ193cUZDRQ?oc=5",
-        "published_at": "2026-12-18T00:40:26.000Z",
-        "source": "MBC 뉴스"
+        "title": "출발증시 2부 - 한국경제TV",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRHVScHk0ZXYtZGdjS09KZmVWTldTb05WUUpBamJlVGd5UVM5bFVkdmtQWWI1RFl1SWdRNzZpY0ZIdk9IcG5WM01wSHB4ejZQUTBDcFBaT2lWXzRFdnBfWWtlZjVtVlZBZDg4MW0tX1lEZjk1eURUU0IyNGVVdEZYUGEwcG9oTGp6MUswRnJvZ212Y2taWGdnOVB4Y1g3c1pvYzV3?oc=5",
+        "published_at": "2026-12-18T07:26:14.000Z",
+        "source": "한국경제TV"
       },
       {
         "category": "증시",
-        "title": "[3분증시] 뉴욕증시, 반도체 급등 속 이틀 연속 상승 - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GaDFIU0pNTU1kb2xzUEgwT0RPT1dEMmJ6M3F2dEhUUUVrWDRZMkVQcVd6LVRNVDFackNHYnQ0ZmRyYnA1cDhBZnE1RE9MamFDeTFhXzRzWHkzS1hHY2pCekZtNGpaVDA?oc=5",
-        "published_at": "2026-12-17T22:48:00.000Z",
-        "source": "연합뉴스TV"
+        "title": "(보도설명) 미래대응기금 주식투자가 국내증시 부양용이라는 주장은 사실과 다릅니다 - 대한민국 정책브리핑",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GTHBHRHJDM0tqaHY4Rkl4X1l1SE1YZGUwVl9rT2UtSnlIMHprRW9vcl9wSmpPNFNoZmd6bW9GaWlSbzA2UmRHNkM3Nk8wdVhrZUV2ZktQMFA4ZldfSmxaWTlBa1IyYzVpOWxJbWJaYw?oc=5",
+        "published_at": "2026-12-18T06:38:37.000Z",
+        "source": "대한민국 정책브리핑"
       },
       {
         "category": "경제",
-        "title": "안동시, 사회적경제기업 상품 팝업 홍보전시관 운영 - 데일리대구경북뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvczQ1VXgxM3NGUWtNYzRWTlpzdTgtbnpzX1ZBSWlZODNxYk1PUEJMS2psbjYzTjloMGN2bkZNVmN0Q29DREwxRDZCOGhZNER2LTk2cG82cy1sclQwSDFkWHpwOThJdw?oc=5",
-        "published_at": "2026-12-18T00:18:39.000Z",
+        "title": "[인사] 한국경제신문 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0MUJ5U25oTi0wUjdvcExsVDRJSnVvMlF0cGFjNzRWWEN2WmR4LVhLeDhpaWJDMW5qcDVmempJMmlNVEJqcW12YTNkVEJjUVRuS2xib2FtSFNiMjDSAWBBVV95cUxNWV9tb2F2VlVzVktXRklEeFBTS2ltS3p4ZVkwSlhySjVNeWRyYnR5WXhyQ0VsMGFneU5YeDJsMDQ5U2ZldzVrYnVvRW9weTNOY0RUTFdyTld2d0JKTG40eVo?oc=5",
+        "published_at": "2026-12-18T09:00:17.000Z",
+        "source": "연합뉴스"
+      },
+      {
+        "category": "경제",
+        "title": "경산시, 중국 장쑤성 경제대표단과 경제 협력 나서 - 데일리대구경북뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoVFVWZmFyMXZ5NmZwWGRsUWRsOTJTbndZdU9Gd1daU3ZxMHVjODU2X1o1LWVNMjc0Z3hiemZ5ekNmZ2MxbGJGeW5PbVFCOEJaOGxsa1hKRTVkUVJVYnVzXzVVeTFodw?oc=5",
+        "published_at": "2026-12-18T06:20:42.000Z",
         "source": "데일리대구경북뉴스"
       },
       {
-        "category": "경제",
-        "title": "경기 악화 전망 60.4%… 경제 비관론 확대 한준호 장관, 경찰·중수청 중립성 부정 전망 우세 - 리얼미터",
-        "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOdDdYdFdUb25zQWVBMzRaeExZdl9hMTFmcUhwa29CcWlIYXFnZUtiU3MyeVdqak9Ga0x2QTE5V1ZFbm1lQ0ZmNVlXUjVOTExGR19yTDhkLUd1Ukh2RmVnVUx5TUNtdXJYandqazh6c193bVAyLVZnRVhfVkR6UkNtYzc1WXdhbUYwZWN1UUNTTF9oaFlQNUJ5SzRqV1JGOWwxRFVwRkR5VThtSXRsbElncFFIR2Q3TTM4UlI4LWNyTXJ2TzBUV19rYWRMR09TNnJEeWpPQllBVWY4aDZwMXB3QkFqNjdvTU16eDFvb1JnSlNZLVpMem9OeFp0Z1psdUVBZVRRWmxESVMwa1h1QXBsT2RtcnZNUFhCaVNuWjc0Y1JNVldqN015S2JjM2N1cXhEenQxRlFHaWJfOHlSUjBaQw?oc=5",
-        "published_at": "2026-12-18T00:00:30.000Z",
-        "source": "리얼미터"
-      },
-      {
         "category": "산업",
-        "title": "이 대통령 \"한-페루 방산 협력, 조선 등 전략산업 전반으로 확대\" - 대한민국 정책브리핑",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYnhGZGVwaHBGRVlkTmdBV0tHal9xYlJsVmxtaW13dURXMWFidzNNWkhvTWk0VTVDTGpMaVFTZkh0TmVyOGlNZ3R4N25jUmJhOExnQkpyVVF6TV82bjl2SFdHbXVDZDVQYTlYTVlrWFhKdUlkbDMzRmh3dUdZcUZQUU5jS0JSeHZLeXc?oc=5",
-        "published_at": "2026-12-17T23:34:02.000Z",
+        "title": "한국, 중남미 5대 핵심 시장 페루와 조선산업 협력 강화 - 대한민국 정책브리핑",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VdmdNSkpXcTlLMVgxb1NxUWtnT295RU0tQUNUM1JGTWtuM29peDJneUZrNF84blJuUlFhcTRCM3JYUmE5UlZnMllwMUFEeDdVWVU1UjQ3MWV0TUJDXy1YOVk1bG1tZVdCQjY3Zg?oc=5",
+        "published_at": "2026-12-18T06:10:38.000Z",
         "source": "대한민국 정책브리핑"
       },
       {
         "category": "산업",
-        "title": "한국·페루, 조선산업 전략적 협력 강화…HD현대, 현지 상선 건조사업 진출 추진 - 해사신문",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MQ1MzZG5aMUtXRS1aYjdOalhIc2psaWEwUldZWmtCTFJTNUJqaW8xUjZMTndaUWhVd295OGcyNjB1cnVXbkhfMExiazRnRDdyQzRGa1FmY1BaWV9OLXBjSzNMZDBaOFNMZnAw?oc=5",
-        "published_at": "2026-12-18T01:29:00.000Z",
-        "source": "해사신문"
+        "title": "부산 경제 떠받치는 산업단지… 정작 노동자 삶은 ‘뒷전’ - 부산일보",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IUV9PTU5ZSjdYTkFWWnAxOEU4Q3UzaHlET2FzMzF4RS01RndIY0tyODJPMENEZ1U4N29Vd3ZGX21YSXVGTGZsaHhwNDFkN1VpcWNKYXlId2s0TWxuSF9mYWF2RnBjTnZWby1jTERpWVRNZVFmQjNiQQ?oc=5",
+        "published_at": "2026-12-18T08:48:04.000Z",
+        "source": "부산일보"
       },
       {
         "category": "글로벌",
@@ -189,13 +189,13 @@
       },
       {
         "category": "글로벌",
-        "title": "[사설] 2028 G20 인천 유치 성원한다 - 경기신문",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0N2hnLWFBcUF6N1lOTEs3V19Idlp0ZDdUXzRlcktWWW1BWjNXaXRYZDJES3pNaGlkd2VZWmxQeTRvbmRrWjJ1akZIUVB5b19BZ0F1X3Y2TEZ5elRwU1RQelV3?oc=5",
-        "published_at": "2026-12-17T21:00:00.000Z",
-        "source": "경기신문"
+        "title": "2027년 세계경제, 회복 기대 속 ‘5대 복병’ 주목…AI·전쟁·고금리 변수 - 뉴시안",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QUWhHVUk0WXNKNC1nd3hJNzZVbG5JVjBiQzNGNW8xTEdoT0ZFMkdVVXhpT1VaemRVRmczV2FFdjZIaTl3Z2FqUzR6Q3dTekl3OGI1OGsxZkxUb01IRFo0b3c0R2hwcFBWdTRMQQ?oc=5",
+        "published_at": "2026-12-18T00:47:43.000Z",
+        "source": "뉴시안"
       }
     ],
-    "fetched_at": "2026-12-18T02:09:53.602Z",
+    "fetched_at": "2026-12-18T09:26:44.297Z",
     "stale": false
   }
 }
