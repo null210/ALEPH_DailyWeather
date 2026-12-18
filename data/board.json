@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-18T09:26:42.142Z",
+  "fetched_at": "2026-12-18T16:11:51.556Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1346.93,
+      "price": 1341.92,
       "previous_close": 1339.86,
-      "change_pct": 0.53,
+      "change_pct": 0.15,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-18T09:26:38.000Z",
+      "market_time": "2026-12-18T16:11:44.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-18T09:26:42.427Z",
+    "fetched_at": "2026-12-18T16:11:51.679Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,77 +72,77 @@
         "name": "SK하이닉스"
       }
     ],
-    "fetched_at": "2026-12-18T09:26:42.624Z",
+    "fetched_at": "2026-12-18T16:11:51.849Z",
     "stale": false
   },
   "stocks_us": {
     "data": [
       {
-        "symbol": "NVDA",
-        "price": 137.77,
-        "previous_close": 123.28,
-        "change_pct": 11.75,
+        "symbol": "TSLA",
+        "price": 392.12,
+        "previous_close": 376.03,
+        "change_pct": 4.28,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-17T21:00:00.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1d&interval=1d",
-        "name": "엔비디아"
+        "market_time": "2026-12-18T16:11:51.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=1d&interval=1d",
+        "name": "테슬라"
       },
       {
-        "symbol": "AMD",
-        "price": 507.18,
-        "previous_close": 454.45,
-        "change_pct": 11.6,
+        "symbol": "NFLX",
+        "price": 62.12,
+        "previous_close": 60.48,
+        "change_pct": 2.71,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-17T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?range=1d&interval=1d",
-        "name": "AMD"
-      },
-      {
-        "symbol": "AVGO",
-        "price": 389.05,
-        "previous_close": 360.68,
-        "change_pct": 7.87,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-17T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?range=1d&interval=1d",
-        "name": "브로드컴"
-      },
-      {
-        "symbol": "GOOGL",
-        "price": 279.92,
-        "previous_close": 266,
-        "change_pct": 5.23,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-17T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=1d&interval=1d",
-        "name": "알파벳"
+        "market_time": "2026-12-18T16:11:50.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX?range=1d&interval=1d",
+        "name": "넷플릭스"
       },
       {
         "symbol": "MSFT",
-        "price": 439.2,
-        "previous_close": 422.29,
-        "change_pct": 4,
+        "price": 450.88,
+        "previous_close": 439.2,
+        "change_pct": 2.66,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-17T21:00:01.000Z",
+        "market_time": "2026-12-18T16:11:50.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=1d&interval=1d",
         "name": "마이크로소프트"
+      },
+      {
+        "symbol": "AMZN",
+        "price": 265.702,
+        "previous_close": 259.43,
+        "change_pct": 2.42,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-18T16:11:49.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1d&interval=1d",
+        "name": "아마존"
+      },
+      {
+        "symbol": "AAPL",
+        "price": 336.34,
+        "previous_close": 328.73,
+        "change_pct": 2.31,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-18T16:11:50.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1d&interval=1d",
+        "name": "애플"
       }
     ],
-    "fetched_at": "2026-12-18T09:26:42.794Z",
+    "fetched_at": "2026-12-18T16:11:51.933Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "출발증시 2부 - 한국경제TV",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRHVScHk0ZXYtZGdjS09KZmVWTldTb05WUUpBamJlVGd5UVM5bFVkdmtQWWI1RFl1SWdRNzZpY0ZIdk9IcG5WM01wSHB4ejZQUTBDcFBaT2lWXzRFdnBfWWtlZjVtVlZBZDg4MW0tX1lEZjk1eURUU0IyNGVVdEZYUGEwcG9oTGp6MUswRnJvZ212Y2taWGdnOVB4Y1g3c1pvYzV3?oc=5",
-        "published_at": "2026-12-18T07:26:14.000Z",
+        "title": "출발증시 1부 - 한국경제TV",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdzhGM0hZUm9Jdk1kaVZpZGhlQi1MbUtTWkxYNEFvRUN1RVFTZWNtMFUzYlUxR3NEa0RKUlB1VUgzaUFXXzM0aWlXNDlUZzllU0JvYUVJX3RDXzZjT0ZObmhyeVBOanlSaEE3MVNncnpJeG9sYV9ZOUF0MlBRQjJHVWpOVExQNVN0RDhsWmRNMzQyWTQ4NUdYRHJtOGxNb0NNb0dR?oc=5",
+        "published_at": "2026-12-18T11:00:48.000Z",
         "source": "한국경제TV"
       },
       {
@@ -154,48 +154,48 @@
       },
       {
         "category": "경제",
+        "title": "경제전쟁 꾼 시즌3 - 한국경제TV",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPamhjX1UySEx6RFFwMWJ4emRDWGVYNWFWTUV2bHR1a2JhMXBaNVRaWGJEVGZucy12YjNwQ1B2LTR0emMxZzJ4UkxsZ1kyNUhNMnJFSXVyY2R2czRJbE9QYUxKWUlxV1JWRjNmcnRkNlBDNHptWExma3d4WHhmclc3dVBMZHl6b0J6c3lBbmxGRGhQVGtxRGVpOFJsRXo5RGdwTlpJ?oc=5",
+        "published_at": "2026-12-18T10:55:48.000Z",
+        "source": "한국경제TV"
+      },
+      {
+        "category": "경제",
         "title": "[인사] 한국경제신문 - 연합뉴스",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0MUJ5U25oTi0wUjdvcExsVDRJSnVvMlF0cGFjNzRWWEN2WmR4LVhLeDhpaWJDMW5qcDVmempJMmlNVEJqcW12YTNkVEJjUVRuS2xib2FtSFNiMjDSAWBBVV95cUxNWV9tb2F2VlVzVktXRklEeFBTS2ltS3p4ZVkwSlhySjVNeWRyYnR5WXhyQ0VsMGFneU5YeDJsMDQ5U2ZldzVrYnVvRW9weTNOY0RUTFdyTld2d0JKTG40eVo?oc=5",
         "published_at": "2026-12-18T09:00:17.000Z",
         "source": "연합뉴스"
       },
       {
-        "category": "경제",
-        "title": "경산시, 중국 장쑤성 경제대표단과 경제 협력 나서 - 데일리대구경북뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoVFVWZmFyMXZ5NmZwWGRsUWRsOTJTbndZdU9Gd1daU3ZxMHVjODU2X1o1LWVNMjc0Z3hiemZ5ekNmZ2MxbGJGeW5PbVFCOEJaOGxsa1hKRTVkUVJVYnVzXzVVeTFodw?oc=5",
-        "published_at": "2026-12-18T06:20:42.000Z",
-        "source": "데일리대구경북뉴스"
+        "category": "산업",
+        "title": "VIP운용 \"법원, 대원산업 장부 열람 가처분 일부 인용\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TQ3JKNVNsZEtCbk5hb3FBSlBBWkllNzFEUm5jVFlSYkJVenVsdWU3YUtzd29hNDFFZEo3UC1HWHhiWElWLXA2emRiZG1WdWpZUER6TUZEc2FqUjjSAWBBVV95cUxQdDdWVFFFY05PR2dUTS1GUm5OMmgwbm9ZMnAtWGVGTlpJaUktLTJ1bWpKeUFSdjZselVEcHBXM1FtYkhKWWxWOHdOa3ZJam1fM29ocW9iR0o1dHBmYU1UVmo?oc=5",
+        "published_at": "2026-12-18T10:54:28.000Z",
+        "source": "연합뉴스"
       },
       {
         "category": "산업",
-        "title": "한국, 중남미 5대 핵심 시장 페루와 조선산업 협력 강화 - 대한민국 정책브리핑",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VdmdNSkpXcTlLMVgxb1NxUWtnT295RU0tQUNUM1JGTWtuM29peDJneUZrNF84blJuUlFhcTRCM3JYUmE5UlZnMllwMUFEeDdVWVU1UjQ3MWV0TUJDXy1YOVk1bG1tZVdCQjY3Zg?oc=5",
-        "published_at": "2026-12-18T06:10:38.000Z",
-        "source": "대한민국 정책브리핑"
-      },
-      {
-        "category": "산업",
-        "title": "부산 경제 떠받치는 산업단지… 정작 노동자 삶은 ‘뒷전’ - 부산일보",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IUV9PTU5ZSjdYTkFWWnAxOEU4Q3UzaHlET2FzMzF4RS01RndIY0tyODJPMENEZ1U4N29Vd3ZGX21YSXVGTGZsaHhwNDFkN1VpcWNKYXlId2s0TWxuSF9mYWF2RnBjTnZWby1jTERpWVRNZVFmQjNiQQ?oc=5",
-        "published_at": "2026-12-18T08:48:04.000Z",
-        "source": "부산일보"
+        "title": "산업부, 겨울철 기후재해 대비 산업·자원시설 안전점검 - 매일일보",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15VzVTN181alB5dDNrV21QSlVtZnYwVVo2WmxCR0JocGRrVDhFaDZTeS1SQ2pyWTVoWUk3V0QzOUFXZGR2MW5ram5QTmhLUy1aR3QwbmNuemswaVExeGh6a1B0dm0?oc=5",
+        "published_at": "2026-12-18T14:29:05.000Z",
+        "source": "매일일보"
       },
       {
         "category": "글로벌",
-        "title": "\"AI는 축복이자 저주\"…2027년 세계 경제의 위험은 - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yUlN1RWtrdWdIelRLWXVJeTlBSlg1bkJqTjJsbDNCOElGR0UzZ19TbkkwY3BYQnhjSDdjd3ZnNXdfd0QzWmZuSG5aVWVRVUYtWnhYelhCSnpMNDl0R2l6WkhmU0FRSlhMbmdTRzQ1RWw?oc=5",
-        "published_at": "2026-12-18T01:17:10.000Z",
-        "source": "연합인포맥스"
+        "title": "[정경영의 국제정치경제] 브레턴우즈 붕괴 반세기…마이애미 G20이 드러낸 세계화의 딜레마 - kor.theasian.asia",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kVG1mT1ZYSDladVhuMmVKSGRsak9UNU85ZjE0UVlUM1ZpNGJSZmlybDVycl8wNldRMFV1TmQ1RlAyRTZnYjZBRXFVUjBDd25ibUI0?oc=5",
+        "published_at": "2026-12-18T10:09:15.000Z",
+        "source": "kor.theasian.asia"
       },
       {
         "category": "글로벌",
-        "title": "2027년 세계경제, 회복 기대 속 ‘5대 복병’ 주목…AI·전쟁·고금리 변수 - 뉴시안",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QUWhHVUk0WXNKNC1nd3hJNzZVbG5JVjBiQzNGNW8xTEdoT0ZFMkdVVXhpT1VaemRVRmczV2FFdjZIaTl3Z2FqUzR6Q3dTekl3OGI1OGsxZkxUb01IRFo0b3c0R2hwcFBWdTRMQQ?oc=5",
-        "published_at": "2026-12-18T00:47:43.000Z",
-        "source": "뉴시안"
+        "title": "수십조 경제효과 G20…부산이 가져올까 - 부산경남대표방송 KNN 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QNUNuZWxGQmZtNVJwN2w2Tmp4aXlZalJ2OFhpME1yYWUtcUFRanJEdjEyOGNQRDB3eVlXWTgzVGY2OEF6bWZ1QW1scmJ2QlBfOGpIZw?oc=5",
+        "published_at": "2026-12-18T10:52:00.000Z",
+        "source": "부산경남대표방송 KNN 뉴스"
       }
     ],
-    "fetched_at": "2026-12-18T09:26:44.297Z",
+    "fetched_at": "2026-12-18T16:11:53.546Z",
     "stale": false
   }
 }
