@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-18T21:05:31.496Z",
+  "fetched_at": "2026-12-19T00:25:01.777Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1341.89,
+      "price": 1344.02,
       "previous_close": 1339.86,
-      "change_pct": 0.15,
+      "change_pct": 0.31,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-18T21:05:19.000Z",
+      "market_time": "2026-12-18T23:49:44.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-18T21:05:31.648Z",
+    "fetched_at": "2026-12-19T00:25:01.897Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "SK하이닉스"
       }
     ],
-    "fetched_at": "2026-12-18T21:05:31.776Z",
+    "fetched_at": "2026-12-19T00:25:02.111Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,7 +133,7 @@
         "name": "아마존"
       }
     ],
-    "fetched_at": "2026-12-18T21:05:31.889Z",
+    "fetched_at": "2026-12-19T00:25:02.226Z",
     "stale": false
   },
   "news": {
@@ -196,6 +196,7 @@
       }
     ],
     "fetched_at": "2026-12-18T21:05:33.515Z",
-    "stale": false
+    "stale": true,
+    "error": "HTTP 429 https://news.google.com/rss/search?q=%EA%B2%BD%EC%A0%9C%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko"
   }
 }
