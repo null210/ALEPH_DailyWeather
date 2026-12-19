@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T06:06:38.212Z",
+  "fetched_at": "2026-12-19T11:57:12.651Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
@@ -11,7 +11,7 @@
       "market_time": "2026-12-19T03:30:55.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-19T06:06:38.335Z",
+    "fetched_at": "2026-12-19T11:57:12.756Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "SK하이닉스"
       }
     ],
-    "fetched_at": "2026-12-19T06:06:38.499Z",
+    "fetched_at": "2026-12-19T11:57:12.851Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,69 +133,69 @@
         "name": "아마존"
       }
     ],
-    "fetched_at": "2026-12-19T06:06:38.560Z",
+    "fetched_at": "2026-12-19T11:57:12.920Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "뉴욕증시, AI 불안 완화에 사흘째 상승…나스닥 1.9%↑(종합) - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MQkxpQ0d2cTAyNC02al9PS2tMcnZma0t0TXd4Rzc5ZU5VNG1ia01uOXByeTZFMlB1c3FSUVlFcXE3c1dnM0RnaWNrWFduc3F0S2tRX1VZMTVyaDTSAWBBVV95cUxOV2d0MFBXbHFXU0t3Z2NfUnpMRnhkTUo2aEpWSHhDRXp1bGNsMFZjei1wYWFVY2gtdUU3WE4ySDBuRVREbEF5X3J0SGhLOGFpVmlMejdnVVljSGRUMTdwLXo?oc=5",
-        "published_at": "2026-12-18T22:25:09.000Z",
-        "source": "연합뉴스"
+        "title": "[이슈+] 美·日 증시 반등하는데 코스피 ‘롤러코스터’…연말 ‘산타랠리’ 올까 - 에너지경제신문",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKM0w2OTlTZXQtZ2NkSnR2NGNHUnJMWmc3Q2VZN3hETlBmTnBCbnBrLWUyaTFmY2w3RE9ZeVNyUVBEZm1JcGFsdU9GZWZRNTQzdFdXQVlpbjNJUXdqSllYMXZ3?oc=5",
+        "published_at": "2026-12-19T06:38:34.000Z",
+        "source": "에너지경제신문"
       },
       {
         "category": "증시",
-        "title": "산타 랠리 불투명···K증시 수급 회복 관건 ‘금리·환원·제도’ - 시사저널e",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JLXRhMGJoSlQyeUF4dlBZeW15OGNkU1kzMXpIaHNHbG02Z2VIUTUxLVd6U2FSRzFlbHQ0QmlRTjZ4cnpsY2ZmNWpzNE1HQmlZNzRIdW9CaXBoZ1RRYk5EY0NOZnFVX21PZVpFWFY2WlppZ9IBdkFVX3lxTE51eEFGNGNZZy1SeVkybkFDTE1qSFhwNFNVS3VIRGd4TGk5TzFPYUcxNy1GZzRJM25jcUtIQTZGX09TQVEtRFBZUnZ5YVExeDY0UmUxaWNQRVBnNVZ2MUJwd2RBdk5aUTBDWS05YkExY2h1N21rdWc?oc=5",
-        "published_at": "2026-12-18T22:10:00.000Z",
-        "source": "시사저널e"
+        "title": "기술주 반등에 환호한 亞 증시…日 0.98% 상승 [Asia오전] - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuQ3VrSEZCYklCbDktSmdLN0g4UVNnMklnY1V4TGIwZG0xSFpOZ3RuRDVjWHI5R1l4T0NnMk1qeGFxdjJTUm8zNU5OOGJIWjNUckY4VjgwQ3hFQzh1bldYUGpSTmY2VEE30gFuQVVfeXFMTjNSd0swY1dPQWJza0xhd3ZGOGItUEx2V2RzcHhQMVBPdFhqUklQTGxCUWd4Rm9zSUtteERoZkdLTExlSmlrNmVSSkU4TEpnbFJkbWlXY2ExMl9RTk12NHJHWm1LYm9BNTYwVlVONXc?oc=5",
+        "published_at": "2026-12-19T10:40:12.000Z",
+        "source": "머니투데이"
       },
       {
         "category": "경제",
-        "title": "李대통령 \"美협조에 韓 경제·안보 안정…트럼프 위대한 리더십\" - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZYm1Wa3RjUUpzN0RsbUdhYjRKVzE4bHVTYmNSa25kTE5jOWVUbEFvcFEzc1VyOGJPX0Q0alFPd21pVU1wb0c2TUdFWFBFSzhRNVNUWFJpOXJGb3PSAWBBVV95cUxNTC1oZWE4M3IwZnE0Uk9JSHhLWERiZXVMcnVfV2lPTjhWYUFBU0pMRDA0VmpJWDlHQ212WVcxeHdvN1BISVEyc1hXd3BPODJ1WWxOQWdkUjBBVEZBMTU4UnE?oc=5",
-        "published_at": "2026-12-18T21:37:11.000Z",
+        "title": "[한미정상회담] 與 \"핵잠·원자력·조선 등 경제·안보 협력 구체화\"(종합) - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxeGVxblJac3ozYzB0cUZLSzA0RW8xMEFyc0VJSEFrWjBRc3RjTFRzeHl3R2NIOXlZV09SZFNQN2dwd0RVX2dic0dkbHVQZW84V1FCdEI2NlB3UzDSAWBBVV95cUxNazlaZXJuQ0trV29zYnB6NHo4VEpBdE9nS2hJS1ViQmZka0diNnNQbUtldUNnbU5abWdmUjVyVWdodlJQMXNIbXVPZF9yUWxZSG5hcFcwcFZGT19lcXYwVy0?oc=5",
+        "published_at": "2026-12-19T11:43:05.000Z",
         "source": "연합뉴스"
       },
       {
         "category": "경제",
-        "title": "\"북극항로 경제효과 부산 전역으로 확산해야\"…부산진구의회 결의안 채택 - 해사신문",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GaUJXZzRqTTRpQi1TSUpzbzNfcjhDNU9BcG5sRnlkbzBTU0NGRVlNMDYzOHBfYXVoZDd5N3FWbHJNcG16dzFjSFltV0ZoVnVzWURtVXRMSmNYWE5QQzVaOXlXUjhwS195eEM0?oc=5",
-        "published_at": "2026-12-18T23:55:00.000Z",
-        "source": "해사신문"
+        "title": "한미 정상회담 성과 놓고 여야 공방...“동맹 내실 강화” vs “경제·안보 부담만 키워” - M이코노미뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Lb09DZFFBd3FIUy1tMms2RTBySldUanVwRVY1QWU3ODZtV19EUHVCRnVJS3pvRnZUellncEZQUkd4d09Fblk5UG5ETmpyRmpvUVFIREFsWFlaRzlISmRLcUE2WXVUYXc?oc=5",
+        "published_at": "2026-12-19T11:13:45.000Z",
+        "source": "M이코노미뉴스"
+      },
+      {
+        "category": "산업",
+        "title": "[ET시선]6G, 기술 넘어 산업 주도권 확보할 때 - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sYUdncENVTEI4OVdKTXYydzVITnQ3TndWai1sNFV1dmZ3aUdsWlpRMVRoZ1daVWh2Rk5JQktZbXRaWmotYndCVk9OWjRoZw?oc=5",
+        "published_at": "2026-12-19T06:00:00.000Z",
+        "source": "전자신문"
       },
       {
         "category": "산업",
         "title": "단순 보호 넘어 산업으로...일본의 산림 활용법 - YTN",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qaWZmd1Z3MXctbUg3THRRNlNjcFQtSVVwc3kxX0hiRmpJdmpvVjJzenphVDFvVEEybHRiTzZUWmVyYUU2QldzTEJFVlI1WF94bDNJY2txc0k0eXZQeGc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0UllNeXlIcjBDaFB4Y0Vtdk8yUmh3aEstMmtYOUxCYXc3V1lSOW1fRlJLcWNqQlZYdkZFSVF4TVRvXzhvNHE0WW16cmNHclc4NjlqRGl4SmRRWjhzY0RtX2tyWndNYy1Jbnd3Rm1ubw?oc=5",
         "published_at": "2026-12-19T04:14:00.000Z",
         "source": "YTN"
       },
       {
-        "category": "산업",
-        "title": "강원정보문화산업진흥원 ‘2026 춘천 레저드론 인재양성교육’ - 강원도민일보",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80ZXN3TUNfNXZMbi1PazBIUzJ0czdDT3c2QXlXUTRJXzY3YkpZMm5hMlZONnRBSk9fdWJENWpqem5oVTZxZnZHTEFla2twSlZrU0VJTmpnc01IUVY4Yl9YRzB5bmJOdlU?oc=5",
-        "published_at": "2026-12-19T05:33:32.000Z",
-        "source": "강원도민일보"
-      },
-      {
         "category": "글로벌",
-        "title": "美 연준 고위 인사, ‘인플레이션 심리’ 고착화 경고 - 포춘코리아",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xNm1JNGJaSWFwNHZfMUR3d3FLZkl0RVFRcXV3MlhncUZmZzFaX3VnWG5CRUdWUlQ5cHAyUE01cXl3WDFiNTV3VWwySGp4Z0dMd2ZPN1hkYzRENEowTkZicncwbHFqMmV1YnAtX3JUM2tqUdIBdkFVX3lxTFBpOFNVNi1ZM01TTEpOQjNZeWtPMEZrYldJLUZUNkpDQzl1MVJTbXBrZk5QLWN6YmZtbTB3dW5CS0NUNGVlQ2RKRUNrZmpmSDd2MGctb2lBUEgzYTFJNEtMMG03cU1FUmI5XzZIaVAxeWdiaERTSnc?oc=5",
-        "published_at": "2026-12-19T05:21:32.000Z",
+        "title": "미국도 피하지 못한 인구 감소 - 포춘코리아",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mQm1TR1I5LTBpUDRRUEhjY0xYeXctY0RvU2FsbVhqZFpQNFk2Y2I4VE5CREZzSmtFRjJ6TzRHVmpWSkFVcTlzci1IMHN2RTZHTm82Qmw1ZWVJWnpZU3JJU3pqbllNS1JSSEg4NjQ0UFJwZ9IBdkFVX3lxTE5xaENvN0JwXzhmVXNSeHFQSmtRS0w5d3RtYlg1WWhqVl9aZVdtNG9VblVrTUVfZ2ZfbWlBTFNyX0pILUphWExNWkVhWHNkYVcteUM0NlJSbm10a0ZoQnN2UENJYnpaSVNOTmZuQ3BWbnQxUmRTSVE?oc=5",
+        "published_at": "2026-12-19T06:00:00.000Z",
         "source": "포춘코리아"
       },
       {
         "category": "글로벌",
-        "title": "[숏폼뉴스] 세계경제지표 2026년 12월 셋쨰 주 - 기호일보",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFbW1aY0tjUTFQSkRDTzFtU0lIZW9TUEJSbTRpNkh3VUdYNzcwZmkwUVI4ZXk4aHBuMmYtc1VORlU4RGowMk5HbkxwM1BtQzNxRUl2TXEwZlBETkdVNUVlVUwtRGZHd3gyTTZ3OGRZRQ?oc=5",
-        "published_at": "2026-12-19T01:06:51.000Z",
-        "source": "기호일보"
+        "title": "[주간 국제 심층] 세계질서 뒤흔든 격동의 일주일…미·중 패권경쟁부터 전쟁·군사위기까지 - https://www.sisaworld.kr/",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2NEdjdEdrTzRkT2plenRBZ1JRWTZNOUpHX3NPeWdobDBRYUpaQlFsRldjQWhJamcyWWhQSzFOVGM5cHhpMlhLMWZ1OFEwNmFLNEJVdV9yZmJKV1VsYXA0RkRaN3RxRVNlcWc?oc=5",
+        "published_at": "2026-12-19T06:33:15.000Z",
+        "source": "https://www.sisaworld.kr/"
       }
     ],
-    "fetched_at": "2026-12-19T06:06:40.151Z",
+    "fetched_at": "2026-12-19T11:57:14.377Z",
     "stale": false
   }
 }
