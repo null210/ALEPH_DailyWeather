@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-19T00:25:01.777Z",
+  "fetched_at": "2026-12-19T06:06:38.212Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1344.02,
+      "price": 1347,
       "previous_close": 1339.86,
-      "change_pct": 0.31,
+      "change_pct": 0.53,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-18T23:49:44.000Z",
+      "market_time": "2026-12-19T03:30:55.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-19T00:25:01.897Z",
+    "fetched_at": "2026-12-19T06:06:38.335Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "SK하이닉스"
       }
     ],
-    "fetched_at": "2026-12-19T00:25:02.111Z",
+    "fetched_at": "2026-12-19T06:06:38.499Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,70 +133,69 @@
         "name": "아마존"
       }
     ],
-    "fetched_at": "2026-12-19T00:25:02.226Z",
+    "fetched_at": "2026-12-19T06:06:38.560Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "출발증시 1부 - 한국경제TV",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdzhGM0hZUm9Jdk1kaVZpZGhlQi1MbUtTWkxYNEFvRUN1RVFTZWNtMFUzYlUxR3NEa0RKUlB1VUgzaUFXXzM0aWlXNDlUZzllU0JvYUVJX3RDXzZjT0ZObmhyeVBOanlSaEE3MVNncnpJeG9sYV9ZOUF0MlBRQjJHVWpOVExQNVN0RDhsWmRNMzQyWTQ4NUdYRHJtOGxNb0NNb0dR?oc=5",
-        "published_at": "2026-12-18T11:00:48.000Z",
-        "source": "한국경제TV"
+        "title": "뉴욕증시, AI 불안 완화에 사흘째 상승…나스닥 1.9%↑(종합) - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MQkxpQ0d2cTAyNC02al9PS2tMcnZma0t0TXd4Rzc5ZU5VNG1ia01uOXByeTZFMlB1c3FSUVlFcXE3c1dnM0RnaWNrWFduc3F0S2tRX1VZMTVyaDTSAWBBVV95cUxOV2d0MFBXbHFXU0t3Z2NfUnpMRnhkTUo2aEpWSHhDRXp1bGNsMFZjei1wYWFVY2gtdUU3WE4ySDBuRVREbEF5X3J0SGhLOGFpVmlMejdnVVljSGRUMTdwLXo?oc=5",
+        "published_at": "2026-12-18T22:25:09.000Z",
+        "source": "연합뉴스"
       },
       {
         "category": "증시",
-        "title": "미 국채가 약보합권 등락…AI 우려 재부각 증시 살피기 - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wTVpMLU5LOHpfNUpody0zZXc3QTBoR0txb215UnVhMlVqZHpIZXdvNlZ0eG1WMlpMNm1LVWRDQnp0RVRJZkRTUEhFU2MycjN6S2xRa0tLVS1WemRnNXhhVXI5TGZTZFNhSzVMS1lkWkc?oc=5",
-        "published_at": "2026-12-18T15:59:24.000Z",
-        "source": "연합인포맥스"
+        "title": "산타 랠리 불투명···K증시 수급 회복 관건 ‘금리·환원·제도’ - 시사저널e",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JLXRhMGJoSlQyeUF4dlBZeW15OGNkU1kzMXpIaHNHbG02Z2VIUTUxLVd6U2FSRzFlbHQ0QmlRTjZ4cnpsY2ZmNWpzNE1HQmlZNzRIdW9CaXBoZ1RRYk5EY0NOZnFVX21PZVpFWFY2WlppZ9IBdkFVX3lxTE51eEFGNGNZZy1SeVkybkFDTE1qSFhwNFNVS3VIRGd4TGk5TzFPYUcxNy1GZzRJM25jcUtIQTZGX09TQVEtRFBZUnZ5YVExeDY0UmUxaWNQRVBnNVZ2MUJwd2RBdk5aUTBDWS05YkExY2h1N21rdWc?oc=5",
+        "published_at": "2026-12-18T22:10:00.000Z",
+        "source": "시사저널e"
       },
       {
         "category": "경제",
-        "title": "쿠바, 美 경제 봉쇄 직격탄…\"올해 GDP 12% 역성장\" - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VQWxtRkdzc2sxT3RVTmJyMGgwNDY4NUE5VHFLU1V3T0oxNlRXRnlBazNIRktoZW94SFZZRU1fejFzUURRMnpRVGRXbDcyZnNuUnZrbWE0SzJQLTTSAWBBVV95cUxQd0N2dk1VY0ZrMXplWEJsVVd6RFc4cmNDc1A5eEZHMmxqTmF1ZFJkZjBQOXpyVXpDVGZVRUZhdGZuUlBxazlpd2pVVkluTHktTWFwTXZ5XzlyVlE1NUxDUkk?oc=5",
-        "published_at": "2026-12-18T19:10:38.000Z",
+        "title": "李대통령 \"美협조에 韓 경제·안보 안정…트럼프 위대한 리더십\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZYm1Wa3RjUUpzN0RsbUdhYjRKVzE4bHVTYmNSa25kTE5jOWVUbEFvcFEzc1VyOGJPX0Q0alFPd21pVU1wb0c2TUdFWFBFSzhRNVNUWFJpOXJGb3PSAWBBVV95cUxNTC1oZWE4M3IwZnE0Uk9JSHhLWERiZXVMcnVfV2lPTjhWYUFBU0pMRDA0VmpJWDlHQ212WVcxeHdvN1BISVEyc1hXd3BPODJ1WWxOQWdkUjBBVEZBMTU4UnE?oc=5",
+        "published_at": "2026-12-18T21:37:11.000Z",
         "source": "연합뉴스"
       },
       {
         "category": "경제",
-        "title": "글로벌 미래전략산업 현황분석: 반도체 - KDI 경제교육정보센터",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10S0ttQjhSbDIzQWxrYXFfSUNTQy05WG9hSjRUT3FjRjZLNnJwemVUSUlsbm9CTUEyT24zSU8zSjZObDlqcDZzY3JCVjh5a2lZaFlLbks1RDZibDlqTjRlSFNzcFNJR1lva2VN?oc=5",
-        "published_at": "2026-12-18T18:15:35.000Z",
-        "source": "KDI 경제교육정보센터"
+        "title": "\"북극항로 경제효과 부산 전역으로 확산해야\"…부산진구의회 결의안 채택 - 해사신문",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GaUJXZzRqTTRpQi1TSUpzbzNfcjhDNU9BcG5sRnlkbzBTU0NGRVlNMDYzOHBfYXVoZDd5N3FWbHJNcG16dzFjSFltV0ZoVnVzWURtVXRMSmNYWE5QQzVaOXlXUjhwS195eEM0?oc=5",
+        "published_at": "2026-12-18T23:55:00.000Z",
+        "source": "해사신문"
       },
       {
         "category": "산업",
-        "title": "제물포구, 산업위기선제대응지역 지정…2년간 철강산업 지원 - 미디어생활",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vc29EdVAtbWJLeXhCNWVsem5mb1pDcnA0TTlCSFpWbmhCQmx5VmFBMkxDRmdUYnJWM0czNnFJcThEZENUMDBPM210Z1lCQWJVS3FlYTNEUndnUHRrSXByZ01wbWFCR2YyWWdVa3JoSQ?oc=5",
-        "published_at": "2026-12-18T20:08:23.000Z",
-        "source": "미디어생활"
+        "title": "단순 보호 넘어 산업으로...일본의 산림 활용법 - YTN",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qaWZmd1Z3MXctbUg3THRRNlNjcFQtSVVwc3kxX0hiRmpJdmpvVjJzenphVDFvVEEybHRiTzZUWmVyYUU2QldzTEJFVlI1WF94bDNJY2txc0k0eXZQeGc?oc=5",
+        "published_at": "2026-12-19T04:14:00.000Z",
+        "source": "YTN"
       },
       {
         "category": "산업",
-        "title": "글로벌 미래전략산업 현황분석: 반도체 - KDI 경제교육정보센터",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10S0ttQjhSbDIzQWxrYXFfSUNTQy05WG9hSjRUT3FjRjZLNnJwemVUSUlsbm9CTUEyT24zSU8zSjZObDlqcDZzY3JCVjh5a2lZaFlLbks1RDZibDlqTjRlSFNzcFNJR1lva2VN?oc=5",
-        "published_at": "2026-12-18T18:15:35.000Z",
-        "source": "KDI 경제교육정보센터"
+        "title": "강원정보문화산업진흥원 ‘2026 춘천 레저드론 인재양성교육’ - 강원도민일보",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80ZXN3TUNfNXZMbi1PazBIUzJ0czdDT3c2QXlXUTRJXzY3YkpZMm5hMlZONnRBSk9fdWJENWpqem5oVTZxZnZHTEFla2twSlZrU0VJTmpnc01IUVY4Yl9YRzB5bmJOdlU?oc=5",
+        "published_at": "2026-12-19T05:33:32.000Z",
+        "source": "강원도민일보"
       },
       {
         "category": "글로벌",
-        "title": "수십조 경제효과 G20…부산이 가져올까 - 부산경남대표방송 KNN 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QNUNuZWxGQmZtNVJwN2w2Tmp4aXlZalJ2OFhpME1yYWUtcUFRanJEdjEyOGNQRDB3eVlXWTgzVGY2OEF6bWZ1QW1scmJ2QlBfOGpIZw?oc=5",
-        "published_at": "2026-12-18T10:52:00.000Z",
-        "source": "부산경남대표방송 KNN 뉴스"
+        "title": "美 연준 고위 인사, ‘인플레이션 심리’ 고착화 경고 - 포춘코리아",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xNm1JNGJaSWFwNHZfMUR3d3FLZkl0RVFRcXV3MlhncUZmZzFaX3VnWG5CRUdWUlQ5cHAyUE01cXl3WDFiNTV3VWwySGp4Z0dMd2ZPN1hkYzRENEowTkZicncwbHFqMmV1YnAtX3JUM2tqUdIBdkFVX3lxTFBpOFNVNi1ZM01TTEpOQjNZeWtPMEZrYldJLUZUNkpDQzl1MVJTbXBrZk5QLWN6YmZtbTB3dW5CS0NUNGVlQ2RKRUNrZmpmSDd2MGctb2lBUEgzYTFJNEtMMG03cU1FUmI5XzZIaVAxeWdiaERTSnc?oc=5",
+        "published_at": "2026-12-19T05:21:32.000Z",
+        "source": "포춘코리아"
       },
       {
         "category": "글로벌",
-        "title": "[정경영의 국제정치경제] 브레턴우즈 붕괴 반세기…마이애미 G20이 드러낸 세계화의 딜레마 - kor.theasian.asia",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kVG1mT1ZYSDladVhuMmVKSGRsak9UNU85ZjE0UVlUM1ZpNGJSZmlybDVycl8wNldRMFV1TmQ1RlAyRTZnYjZBRXFVUjBDd25ibUI0?oc=5",
-        "published_at": "2026-12-18T10:09:15.000Z",
-        "source": "kor.theasian.asia"
+        "title": "[숏폼뉴스] 세계경제지표 2026년 12월 셋쨰 주 - 기호일보",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFbW1aY0tjUTFQSkRDTzFtU0lIZW9TUEJSbTRpNkh3VUdYNzcwZmkwUVI4ZXk4aHBuMmYtc1VORlU4RGowMk5HbkxwM1BtQzNxRUl2TXEwZlBETkdVNUVlVUwtRGZHd3gyTTZ3OGRZRQ?oc=5",
+        "published_at": "2026-12-19T01:06:51.000Z",
+        "source": "기호일보"
       }
     ],
-    "fetched_at": "2026-12-18T21:05:33.515Z",
-    "stale": true,
-    "error": "HTTP 429 https://news.google.com/rss/search?q=%EA%B2%BD%EC%A0%9C%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko"
+    "fetched_at": "2026-12-19T06:06:40.151Z",
+    "stale": false
   }
 }
