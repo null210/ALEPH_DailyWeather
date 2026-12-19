@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T16:56:28.445Z",
+  "fetched_at": "2026-12-19T20:13:09.988Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
@@ -8,10 +8,10 @@
       "change_pct": 0.53,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-19T03:30:55.000Z",
+      "market_time": "2026-12-19T03:30:51.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-19T16:56:28.556Z",
+    "fetched_at": "2026-12-19T20:13:10.131Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "SK하이닉스"
       }
     ],
-    "fetched_at": "2026-12-19T16:56:28.653Z",
+    "fetched_at": "2026-12-19T20:13:10.251Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,52 +133,59 @@
         "name": "아마존"
       }
     ],
-    "fetched_at": "2026-12-19T16:56:28.716Z",
+    "fetched_at": "2026-12-19T20:13:10.326Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
+        "title": "뉴욕증시 급반등에 '산타랠리' 기대…코스피도 연말 상승장 열릴까 - 전남일보|진일보",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15UWE4YlRBU3h6YVF4aVl3U2oyWlAtSHdYWWZxc2JSOW9BbG9GQWtKUERpYk9GbDJWQkFHQ3U3RkVlcWQ0UElzaVBGU3pNUzdtRGdFOTZNaGdfQl9yOHgwZTRlU21aTHY1aUpYbE5QYw?oc=5",
+        "published_at": "2026-12-19T15:00:00.000Z",
+        "source": "전남일보|진일보"
+      },
+      {
+        "category": "증시",
         "title": "[이슈+] 美·日 증시 반등하는데 코스피 ‘롤러코스터’…연말 ‘산타랠리’ 올까 - 에너지경제신문",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKM0w2OTlTZXQtZ2NkSnR2NGNHUnJMWmc3Q2VZN3hETlBmTnBCbnBrLWUyaTFmY2w3RE9ZeVNyUVBEZm1JcGFsdU9GZWZRNTQzdFdXQVlpbjNJUXdqSllYMXZ3?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EcWpoTk9LUUE1bkZnQVFwMEwtdVA3UlMteDI4WFEwS0J1SUVaLWt6Tm1oZzYxMURoTXZ3dUN1c1BJTTQ4emV3NkxFVC1lU3k0Zm8zRmNMbFBFak0?oc=5",
         "published_at": "2026-12-19T06:38:34.000Z",
         "source": "에너지경제신문"
       },
       {
-        "category": "증시",
-        "title": "기술주 반등에 환호한 亞 증시…日 0.98% 상승 [Asia오전] - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuQ3VrSEZCYklCbDktSmdLN0g4UVNnMklnY1V4TGIwZG0xSFpOZ3RuRDVjWHI5R1l4T0NnMk1qeGFxdjJTUm8zNU5OOGJIWjNUckY4VjgwQ3hFQzh1bldYUGpSTmY2VEE30gFuQVVfeXFMTjNSd0swY1dPQWJza0xhd3ZGOGItUEx2V2RzcHhQMVBPdFhqUklQTGxCUWd4Rm9zSUtteERoZkdLTExlSmlrNmVSSkU4TEpnbFJkbWlXY2ExMl9RTk12NHJHWm1LYm9BNTYwVlVONXc?oc=5",
-        "published_at": "2026-12-19T10:40:12.000Z",
-        "source": "머니투데이"
+        "category": "경제",
+        "title": "2027 세계경제통상전망 세미나 - 한국무역협회-KITA.NET",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLUxKVXF4QWlNczREM2lFcTVTcEYybVVMVVBPUEcwel8xemJmNWhQekVxUXFkU2lpRVVSbEZJVmJKX2NLLTlrR1M4NEJWWjRQVy0xNlV0ZWxpUlZFU2ttMmduNk9xbnNydDhZeFVlWWhReUgwWlFGakNBQVpoWENFT19mQjI5OUNmNEEzcWJPaHJFWWk0VFF1YUFWSjRNWURXQVgtWWZLMWdYTU0tdGJyN2VaeWpnVkFVMHBz?oc=5",
+        "published_at": "2026-12-19T16:49:46.000Z",
+        "source": "한국무역협회-KITA.NET"
       },
       {
         "category": "경제",
-        "title": "[한미정상회담] 與 \"핵잠·원자력·조선 등 경제·안보 협력 구체화\"(종합) - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxeGVxblJac3ozYzB0cUZLSzA0RW8xMEFyc0VJSEFrWjBRc3RjTFRzeHl3R2NIOXlZV09SZFNQN2dwd0RVX2dic0dkbHVQZW84V1FCdEI2NlB3UzDSAWBBVV95cUxNazlaZXJuQ0trV29zYnB6NHo4VEpBdE9nS2hJS1ViQmZka0diNnNQbUtldUNnbU5abWdmUjVyVWdodlJQMXNIbXVPZF9yUWxZSG5hcFcwcFZGT19lcXYwVy0?oc=5",
-        "published_at": "2026-12-19T11:43:05.000Z",
+        "title": "민주당, 한·미 정상회담에 “핵잠·원자력·조선 등 경제·안보 협력 구체화” 평가 - 경향신문",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mSDVpRTZReVowc201VDBILWNOS2tCVDQxTTl6S043cUtudVVQQW9lN21oOFBXTXFEQ1ZtUDBXald1MVdZWjdoejlhLS1EeE4xQ2xTbW9jaXdwd9IBX0FVX3lxTFBLUzlNVHZ2YUMzWEt6SGxNM1pCYWg4OW5FalY3TFBuaERXdWpGVUFZMlhEQlRocFFWaUZlUHdoVjNtU1RJaFhFdlJVNm10eVlHU2JIRzJHNDFoeXpSeHAw?oc=5",
+        "published_at": "2026-12-19T11:52:00.000Z",
+        "source": "경향신문"
+      },
+      {
+        "category": "산업",
+        "title": "[제21회 유망특허기술대상] “지식재산을 산업 경쟁력으로, 기술혁신을 국가 성장동력으로”... 전은수 국회의원, 공로패 수상 - 특허뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBseGF3LUdrZ3NHT2c4RUNiemNCS2tHSTYzZllOV1BuMFVkN1hBanAxWEJzSjVXUTNLdUE5eFRxM1BWQ1FVajlPUA?oc=5",
+        "published_at": "2026-12-19T16:20:00.000Z",
+        "source": "특허뉴스"
+      },
+      {
+        "category": "산업",
+        "title": "아르헨 실업률 8.3%…밀레이 긴축정책에 산업·기업 붕괴 가속 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Jek5SbG1BMWs0cVAzMVloUUZ6RURPNndZTkF6cmpXYzg2NndST1VXWVJqUVZOZEFvYk1KeFR6WnFacHlZdmwyOTlsbW1BWlg4RGJob2tsbkRyVXfSAWBBVV95cUxPajljclZjQ0JnQVhyZWVKM3diMHQxMjMwQmx1am15RE90T3QxYUk4WURKc0lMOTBMdHZwVWFfRFp4YngtTGYyeHYwVmx5MTdSc3hfVldPN2dLQ2JIcFlMRnc?oc=5",
+        "published_at": "2026-12-19T14:36:46.000Z",
         "source": "연합뉴스"
       },
       {
-        "category": "경제",
-        "title": "한미 정상회담 성과 놓고 여야 공방...“동맹 내실 강화” vs “경제·안보 부담만 키워” - M이코노미뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Lb09DZFFBd3FIUy1tMms2RTBySldUanVwRVY1QWU3ODZtV19EUHVCRnVJS3pvRnZUellncEZQUkd4d09Fblk5UG5ETmpyRmpvUVFIREFsWFlaRzlISmRLcUE2WXVUYXc?oc=5",
-        "published_at": "2026-12-19T11:13:45.000Z",
-        "source": "M이코노미뉴스"
-      },
-      {
-        "category": "산업",
-        "title": "[ET시선]6G, 기술 넘어 산업 주도권 확보할 때 - 전자신문",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sYUdncENVTEI4OVdKTXYydzVITnQ3TndWai1sNFV1dmZ3aUdsWlpRMVRoZ1daVWh2Rk5JQktZbXRaWmotYndCVk9OWjRoZw?oc=5",
-        "published_at": "2026-12-19T06:00:00.000Z",
-        "source": "전자신문"
-      },
-      {
-        "category": "산업",
-        "title": "단순 보호 넘어 산업으로...일본의 산림 활용법 - YTN",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0UllNeXlIcjBDaFB4Y0Vtdk8yUmh3aEstMmtYOUxCYXc3V1lSOW1fRlJLcWNqQlZYdkZFSVF4TVRvXzhvNHE0WW16cmNHclc4NjlqRGl4SmRRWjhzY0RtX2tyWndNYy1Jbnd3Rm1ubw?oc=5",
-        "published_at": "2026-12-19T04:14:00.000Z",
-        "source": "YTN"
+        "category": "글로벌",
+        "title": "2027 세계경제통상전망 세미나 - 한국무역협회-KITA.NET",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLUxKVXF4QWlNczREM2lFcTVTcEYybVVMVVBPUEcwel8xemJmNWhQekVxUXFkU2lpRVVSbEZJVmJKX2NLLTlrR1M4NEJWWjRQVy0xNlV0ZWxpUlZFU2ttMmduNk9xbnNydDhZeFVlWWhReUgwWlFGakNBQVpoWENFT19mQjI5OUNmNEEzcWJPaHJFWWk0VFF1YUFWSjRNWURXQVgtWWZLMWdYTU0tdGJyN2VaeWpnVkFVMHBz?oc=5",
+        "published_at": "2026-12-19T16:49:46.000Z",
+        "source": "한국무역협회-KITA.NET"
       },
       {
         "category": "글로벌",
@@ -186,17 +193,9 @@
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mQm1TR1I5LTBpUDRRUEhjY0xYeXctY0RvU2FsbVhqZFpQNFk2Y2I4VE5CREZzSmtFRjJ6TzRHVmpWSkFVcTlzci1IMHN2RTZHTm82Qmw1ZWVJWnpZU3JJU3pqbllNS1JSSEg4NjQ0UFJwZ9IBdkFVX3lxTE5xaENvN0JwXzhmVXNSeHFQSmtRS0w5d3RtYlg1WWhqVl9aZVdtNG9VblVrTUVfZ2ZfbWlBTFNyX0pILUphWExNWkVhWHNkYVcteUM0NlJSbm10a0ZoQnN2UENJYnpaSVNOTmZuQ3BWbnQxUmRTSVE?oc=5",
         "published_at": "2026-12-19T06:00:00.000Z",
         "source": "포춘코리아"
-      },
-      {
-        "category": "글로벌",
-        "title": "[주간 국제 심층] 세계질서 뒤흔든 격동의 일주일…미·중 패권경쟁부터 전쟁·군사위기까지 - https://www.sisaworld.kr/",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2NEdjdEdrTzRkT2plenRBZ1JRWTZNOUpHX3NPeWdobDBRYUpaQlFsRldjQWhJamcyWWhQSzFOVGM5cHhpMlhLMWZ1OFEwNmFLNEJVdV9yZmJKV1VsYXA0RkRaN3RxRVNlcWc?oc=5",
-        "published_at": "2026-12-19T06:33:15.000Z",
-        "source": "https://www.sisaworld.kr/"
       }
     ],
-    "fetched_at": "2026-12-19T11:57:14.377Z",
-    "stale": true,
-    "error": "HTTP 503 https://news.google.com/rss/search?q=%EC%A6%9D%EC%8B%9C%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko"
+    "fetched_at": "2026-12-19T20:13:11.899Z",
+    "stale": false
   }
 }
