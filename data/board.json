@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T11:57:12.651Z",
+  "fetched_at": "2026-12-19T16:56:28.445Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
@@ -11,7 +11,7 @@
       "market_time": "2026-12-19T03:30:55.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-19T11:57:12.756Z",
+    "fetched_at": "2026-12-19T16:56:28.556Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "SK하이닉스"
       }
     ],
-    "fetched_at": "2026-12-19T11:57:12.851Z",
+    "fetched_at": "2026-12-19T16:56:28.653Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,7 +133,7 @@
         "name": "아마존"
       }
     ],
-    "fetched_at": "2026-12-19T11:57:12.920Z",
+    "fetched_at": "2026-12-19T16:56:28.716Z",
     "stale": false
   },
   "news": {
@@ -196,6 +196,7 @@
       }
     ],
     "fetched_at": "2026-12-19T11:57:14.377Z",
-    "stale": false
+    "stale": true,
+    "error": "HTTP 503 https://news.google.com/rss/search?q=%EC%A6%9D%EC%8B%9C%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko"
   }
 }
