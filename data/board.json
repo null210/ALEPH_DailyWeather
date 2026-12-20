@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-20T19:58:49.569Z",
+  "fetched_at": "2026-12-20T23:26:28.246Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1344.36,
+      "price": 1342.3,
       "previous_close": 1339.86,
-      "change_pct": 0.34,
+      "change_pct": 0.18,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-20T17:45:39.000Z",
+      "market_time": "2026-12-20T23:26:25.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-20T19:58:49.698Z",
+    "fetched_at": "2026-12-20T23:26:28.466Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "SK하이닉스"
       }
     ],
-    "fetched_at": "2026-12-20T19:58:49.860Z",
+    "fetched_at": "2026-12-20T23:26:28.718Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,69 +133,69 @@
         "name": "아마존"
       }
     ],
-    "fetched_at": "2026-12-20T19:58:49.954Z",
+    "fetched_at": "2026-12-20T23:26:28.860Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "코스피 '산타랠리' 이어갈까…뉴욕증시 훈풍에도 외국인 매도·반도체 변수 - 전남일보|진일보",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2TkxJYzRfcjA3TUdzYjRRNXlyay1Fdm9wVlkybkdwZVF2NS03VHBGdk9sSlR6c2VsODd1MUUzMVhVMGlGSnNnUkU1VENUdGlDZ2txMWs5a0diZjlYVTZsMlNKWVp0WkQ2THk1cTd5QQ?oc=5",
-        "published_at": "2026-12-20T17:00:00.000Z",
-        "source": "전남일보|진일보"
+        "title": "[미리보는 증시재료] 산타랠리 불씨 살릴까…韓 수출·美 물가 관건 - 뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RbzYzSWNMcnBPbFJOci1YZTlVVVNRQl9LaFk3SG5OMXRzdjJQSmNpcG9zMkNjdkpob1EzeVhBOExKR3V5SFZCM3Nibl9lTHFOek9RUkk3N2IxM2l5?oc=5",
+        "published_at": "2026-12-20T21:00:00.000Z",
+        "source": "뉴스핌"
       },
       {
         "category": "증시",
-        "title": "[중국증시 주간 포인트] 美 물가지수 발표, 美 반도체 수출통제 법안, 中 12월 LPR, 앤스로픽 나스닥100 편입, 스페이스X 스타십 16차 비행, 텐센트 AI 서비스 종료 등 - 네이버 프리미엄콘텐츠",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50dFBQNV9YTmpoSTFwVVJaTUEzMlVrVDBkWUpjbmhFZ0VZeTltN2dqNkkzcTZNUUF3TnpXaUlVUWM2dE5IY2swUDBjOGxzVFVsR25uS3U0UC1qb1JHVy1FZkxkZHRxTmZ5VTkySF9McU1iVW1TMVVublBhMA?oc=5",
-        "published_at": "2026-12-20T13:47:00.000Z",
-        "source": "네이버 프리미엄콘텐츠"
-      },
-      {
-        "category": "경제",
-        "title": "中사회과학원 부원장 \"내년 경제성장률 4.5∼4.6% 전망\" - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BcjN0Znd2eWpDNzZlTDFvSlVFT0R3X3dORExuU1JQZFdBeGhsNmxsMHFHUkdvRlg5bm9KWEF1TjF2ZGNWTUIzRVpoRk5ZRjNrMlVlMlVkRWYxYjhsS0xxUdIBYEFVX3lxTE5BcjN0Znd2eWpDNzZlTDFvSlVFT0R3X3dORExuU1JQZFdBeGhsNmxsMHFHUkdvRlg5bm9KWEF1TjF2ZGNWTUIzRVpoRk5ZRjNrMlVlMlVkRWYxYjhsS0xxUQ?oc=5",
-        "published_at": "2026-12-20T12:11:16.000Z",
-        "source": "연합뉴스"
-      },
-      {
-        "category": "경제",
-        "title": "내년 中 경제성장률 4.5∼4.6% 전망 - 아시아투데이",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZR3Z4VWI2b19KaGxtaE9OMGlaSDY3enNyTURmb0dwdERRNGoyZWdBUFJhdXZhRTR2c2RoM3ZsU0x3V0p0NzhsTklvMER1NEtMNUpQMWNKUlRlOWlRU3Rld3F3UWFHLVI0eEJPSkFB?oc=5",
-        "published_at": "2026-12-20T14:35:11.000Z",
+        "title": "[굿모닝 美 증시] 뉴욕증시, 산타랠리 시동 걸까…23일 PCE 물가가 최대 변수 - 아시아투데이",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ob01Cc0o3b21EaHZ4OWNDZnVfTkNTQzQyVmJPZmEycWJXb1B5YVNnaktwVFJJMTljZllpbFhEWXZmdGlpaThiZjBHZF9HNEdCZ0l3RkZTam1zRTlPcmtIbHc1TVZmRUN4Q1E4aUlB?oc=5",
+        "published_at": "2026-12-20T21:41:37.000Z",
         "source": "아시아투데이"
       },
       {
-        "category": "산업",
-        "title": "AI·로봇산업협회·산업기술시험원, 로봇 인증체계 간소화 추진 - 물류신문",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSdE40UndBdG1yUjBHblUzY2FsVUNQejAxQk9TZjh6bS15Z0NUaE5iSXBWSk5WbHBvQ015b0V2ZDdmbnBUUzRHSVpwRDJYV2E0ckdaQTFuRlVQMVBTdllVOHAxVzNreEVOb3U4?oc=5",
-        "published_at": "2026-12-20T15:46:51.000Z",
-        "source": "물류신문"
+        "category": "경제",
+        "title": "李대통령, G20·한미 정상회담 마치고 귀국…연말 민생·경제 현안 집중 - 이투데이",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91cWtIcEJ6SVhOTDFXMkNjLXNHcmlCZGtzWmdDVy1VRGVtU3ZMU214ZDhqUkZpZE9GMUJkc2d3VXJ2czhwU1hVLXQ4bG9wR1BNTHRzdg?oc=5",
+        "published_at": "2026-12-20T22:29:00.000Z",
+        "source": "이투데이"
+      },
+      {
+        "category": "경제",
+        "title": "[김근동 박사의 경제칼럼] AI가 몰고 온 최근의 한국경제를 어떻게 봐야 할까 - 아웃소싱타임스",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZZWR2UGw5bXBpMHpFTDdxZmloVDNEZUdORGxNLVRJRElZVUF0ODdsV3p5VWthYTR6YkZZNGRCRTJmUXlXZVFxbkdvclJqblV4NHY0VlRxUFZla2J1NU9KOXo2ODVuYlZyQjdrNEFWZ1lkZw?oc=5",
+        "published_at": "2026-12-20T21:35:04.000Z",
+        "source": "아웃소싱타임스"
       },
       {
         "category": "산업",
-        "title": "한국뷰티산업무역협회, 화장품산업 네트워크 확대·차세대 경영인 육성 본격화 - 코스인코리아닷컴",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41ZHZEWmIzR2ZIcVRqYmo4dzUxLWU0c0Jmd2d2Z19nWHNlZ3ZXZjZIQTZMLU5uazZJUlo4dzJvZU40YzVyNFU3YUdaX2dFN3phbHhwRkxIWU5rWVY1c29TMjZPZw?oc=5",
-        "published_at": "2026-12-20T19:08:56.000Z",
-        "source": "코스인코리아닷컴"
+        "title": "이철우 \"경북을 식품산업 대전환 국가 실증 거점으로\" - 안동MBC",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvR1pBT3hCU1E2S2w0T3RvTnVIQ25Makd4ZVBzVXNMUU10OHpoREp4cW9LMjlCLUt0ZFZUX2RIdXhWRWpiV2J4aWFkY0hObWhnQW5RLVhZUXdPeFlmcWlvYmU4QUdPN1FK?oc=5",
+        "published_at": "2026-12-20T20:57:39.000Z",
+        "source": "안동MBC"
+      },
+      {
+        "category": "산업",
+        "title": "공간정보산업 성장 지속…데이터·소프트웨어로 중심 이동 - 매일경제 마켓",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82UmUtTlpmMU1DZm0tdlVjWlJ4SFpyMzY2eHdkQ2hKZU8wZHNtaXdPN3E2RTRyZ2F0MGJCZ1VfTnZHSFVpUGt0bkM4SzRyNElGdUE?oc=5",
+        "published_at": "2026-12-20T21:00:06.000Z",
+        "source": "매일경제 마켓"
       },
       {
         "category": "글로벌",
-        "title": "글로벌 통상질서 재편 속 한·중 경제협력 모색… 정진욱·김승원 의원 CCTV 인터뷰 - 서울포커스",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fTDBYbnRrbDluRG4zelIyVHIwRmFQRjc4eGtnZ3BpNExqa1NWTDI5RHlWT0hFREhsQTdNOFlYczdBN0pKNHNjeXEzZmJIR2MtYkVDZEVYYnNZeXp2STFJQlRJd05jeDY5RXJHNA?oc=5",
-        "published_at": "2026-12-20T12:15:49.000Z",
-        "source": "서울포커스"
+        "title": "[국제 경제 흐름 읽기] 英 국고 26억파운드 vs 삼성물산 참여 SGE 민간 14기⋯소형원전 '자금 조달' 3국 3색 - 포커스온경제",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YUVZBQnhPOExfQ1pSMkdiZWUzYV9wNGRXTlJYTzdaTktzUko5OUdrTkJkS1dFNzN1SU5kQnNjM0pWVXNVdTBpS0tXc3lKT25tMDVuaEFWRkdhTzdjeEJ3?oc=5",
+        "published_at": "2026-12-20T20:14:52.000Z",
+        "source": "포커스온경제"
       },
       {
         "category": "글로벌",
-        "title": "장·단기 금리차로 증시 예측 한계…관건은 '정책 공조' [한상춘의 국제경제 읽기] - 한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95OWdNcTFQdjJHYzczNkFyM1cyb3V2YmpINFVtNlBIaEJJWjU0cDdoUGlaQkhuUXZVaV83Nm1qWnNFR1Zlc1JxLUE3RENYakZOd3UwX2t0VUxPdw?oc=5",
-        "published_at": "2026-12-20T09:04:35.000Z",
-        "source": "한국경제"
+        "title": "\"中, 경제·안보·국제규범 재편 통해 새로운 국제질서 구축 시도\" - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3M2U5VFdmWmRTaGxyU2JqdzZYSDMxRjNmSmVTSk5NNjJ3T05paXIwRE85dmQ3S2FGd2FoaldfQzJ5eUMyNFdMRlIzSWZ2V2xmTXgwcHQxWTh1UmVxSzFyNXFyU19kOUFK0gFuQVVfeXFMUHlkY2podlBtSXRkTnFlUUNXRUZsNXlqWkl3ZzMtdG43cW00R1l4Q2dKUHFpYnoyd1k3Wl9GS3Iyal9hbGZzbzQtUmozN0Jjc3NST2l4X3dGd3pmd1pubEFrOGpOckNOVWxfbG9sdWc?oc=5",
+        "published_at": "2026-12-20T20:35:07.000Z",
+        "source": "머니투데이"
       }
     ],
-    "fetched_at": "2026-12-20T19:58:51.426Z",
+    "fetched_at": "2026-12-20T23:26:30.366Z",
     "stale": false
   }
 }
