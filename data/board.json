@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-20T16:04:43.834Z",
+  "fetched_at": "2026-12-20T19:58:49.569Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1347,
+      "price": 1344.36,
       "previous_close": 1339.86,
-      "change_pct": 0.53,
+      "change_pct": 0.34,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-20T03:30:32.000Z",
+      "market_time": "2026-12-20T17:45:39.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-20T16:04:44.094Z",
+    "fetched_at": "2026-12-20T19:58:49.698Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "SK하이닉스"
       }
     ],
-    "fetched_at": "2026-12-20T16:04:44.324Z",
+    "fetched_at": "2026-12-20T19:58:49.860Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,24 +133,24 @@
         "name": "아마존"
       }
     ],
-    "fetched_at": "2026-12-20T16:04:44.466Z",
+    "fetched_at": "2026-12-20T19:58:49.954Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "中증시 반등 외친 월가 ‘머쓱’⋯올해 23% 급락에도 내년 낙관 - 이투데이",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaUHZYd1pzVnBWcE5hRkhLbGdna1ZxRS0yNjF6X1p4b1U3WlFISTFCN0xKb3JnNEczZXQ4V2tfMHY1blNVZ2tsRGE4NGJXV3d4ZTZyLQ?oc=5",
-        "published_at": "2026-12-20T08:01:00.000Z",
-        "source": "이투데이"
+        "title": "코스피 '산타랠리' 이어갈까…뉴욕증시 훈풍에도 외국인 매도·반도체 변수 - 전남일보|진일보",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2TkxJYzRfcjA3TUdzYjRRNXlyay1Fdm9wVlkybkdwZVF2NS03VHBGdk9sSlR6c2VsODd1MUUzMVhVMGlGSnNnUkU1VENUdGlDZ2txMWs5a0diZjlYVTZsMlNKWVp0WkQ2THk1cTd5QQ?oc=5",
+        "published_at": "2026-12-20T17:00:00.000Z",
+        "source": "전남일보|진일보"
       },
       {
         "category": "증시",
-        "title": "미국 증시, 4년 만에 산타랠리 올까? - 데일리바이트",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QVzc0ZFpaQ1hidldWME5INHZPRVNwZmszNFE5LVIxaTNRN0dHMk84SWwzM2hDbzFDZ1Q0OUlXNEVtX0QyUXZyeVZ4WS00cFdER3ZPQmE5OUlfVFNJRHdnT2pWcHNwUkFLU1gxcFEzV2tIVWotRThwdlM0b2tLcWc?oc=5",
-        "published_at": "2026-12-20T15:01:17.000Z",
-        "source": "데일리바이트"
+        "title": "[중국증시 주간 포인트] 美 물가지수 발표, 美 반도체 수출통제 법안, 中 12월 LPR, 앤스로픽 나스닥100 편입, 스페이스X 스타십 16차 비행, 텐센트 AI 서비스 종료 등 - 네이버 프리미엄콘텐츠",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50dFBQNV9YTmpoSTFwVVJaTUEzMlVrVDBkWUpjbmhFZ0VZeTltN2dqNkkzcTZNUUF3TnpXaUlVUWM2dE5IY2swUDBjOGxzVFVsR25uS3U0UC1qb1JHVy1FZkxkZHRxTmZ5VTkySF9McU1iVW1TMVVublBhMA?oc=5",
+        "published_at": "2026-12-20T13:47:00.000Z",
+        "source": "네이버 프리미엄콘텐츠"
       },
       {
         "category": "경제",
@@ -168,17 +168,17 @@
       },
       {
         "category": "산업",
-        "title": "고종안 원주미래산업진흥원 제2대 원장 취임 - 강원일보",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTTTB0X3AwcTg0OHBaWTFZc0xidkp4eWNaSDJ1b1g2aGRRaS1IcHdLMGtyYTRFTWxXRnpiY3E5aF94Zzh6S1NkRGJIOWpmb1lfdzc4TkxJbXozQkE?oc=5",
-        "published_at": "2026-12-20T15:05:00.000Z",
-        "source": "강원일보"
+        "title": "AI·로봇산업협회·산업기술시험원, 로봇 인증체계 간소화 추진 - 물류신문",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSdE40UndBdG1yUjBHblUzY2FsVUNQejAxQk9TZjh6bS15Z0NUaE5iSXBWSk5WbHBvQ015b0V2ZDdmbnBUUzRHSVpwRDJYV2E0ckdaQTFuRlVQMVBTdllVOHAxVzNreEVOb3U4?oc=5",
+        "published_at": "2026-12-20T15:46:51.000Z",
+        "source": "물류신문"
       },
       {
         "category": "산업",
-        "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XeFFDM2Y5QnV1c3hROUxLdE5tZ2VWME1WZDlHT0kxSFVTU3V3U0xwa1dtZ3dhYXk2dlEtTWZ5cm1TaEs1dW9JdDFvMURqeUVyQXZ6MW9DZ1Y3OFXSAWBBVV95cUxON0U5SWJNWmdwdnpSSkxEWDNuZGs3cUk1SEhqZWE2dTdKenAwdnhfUHdpT1RFLU5zcTVUZWF5bVdoUHdLUlo5MTNDVDZEbkEwY3NiVkxSVzYyV3NyR2E2ZEc?oc=5",
-        "published_at": "2026-12-20T12:13:14.000Z",
-        "source": "연합뉴스"
+        "title": "한국뷰티산업무역협회, 화장품산업 네트워크 확대·차세대 경영인 육성 본격화 - 코스인코리아닷컴",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41ZHZEWmIzR2ZIcVRqYmo4dzUxLWU0c0Jmd2d2Z19nWHNlZ3ZXZjZIQTZMLU5uazZJUlo4dzJvZU40YzVyNFU3YUdaX2dFN3phbHhwRkxIWU5rWVY1c29TMjZPZw?oc=5",
+        "published_at": "2026-12-20T19:08:56.000Z",
+        "source": "코스인코리아닷컴"
       },
       {
         "category": "글로벌",
@@ -195,7 +195,7 @@
         "source": "한국경제"
       }
     ],
-    "fetched_at": "2026-12-20T16:04:46.078Z",
+    "fetched_at": "2026-12-20T19:58:51.426Z",
     "stale": false
   }
 }
