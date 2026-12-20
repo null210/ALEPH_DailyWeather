@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T10:44:57.298Z",
+  "fetched_at": "2026-12-20T16:04:43.834Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
@@ -11,7 +11,7 @@
       "market_time": "2026-12-20T03:30:32.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-20T10:44:57.401Z",
+    "fetched_at": "2026-12-20T16:04:44.094Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "SK하이닉스"
       }
     ],
-    "fetched_at": "2026-12-20T10:44:57.487Z",
+    "fetched_at": "2026-12-20T16:04:44.324Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,70 +133,69 @@
         "name": "아마존"
       }
     ],
-    "fetched_at": "2026-12-20T10:44:57.556Z",
+    "fetched_at": "2026-12-20T16:04:44.466Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "AI 투자붐 지속이 '돈줄죄기' 근거…딜레마 직면한 증시 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UdDNLX1phSV93bGdJSjM3bWV3NThfNWt1OHZnQlhWNzRJb2J4MjU4ZTBpUzFRZ1lnOGplZWlrMjJaX3VpZUdTcFF0a3kyLS03Y0VuSzVDWkF1VmfSAWBBVV95cUxNdVpDQmY2Tjd0cWhLdTVlNHctVFFnYUxFeXU5NXdGbmNlYjZqS3BKeDJ2ellacGJNdG5mYnJlR0tOekpiT0tpRnFqa3FoWG9uM1I0SlNFUk4zQ1VHVHhDdHU?oc=5",
-        "published_at": "2026-12-19T21:35:01.000Z",
-        "source": "연합뉴스"
+        "title": "中증시 반등 외친 월가 ‘머쓱’⋯올해 23% 급락에도 내년 낙관 - 이투데이",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaUHZYd1pzVnBWcE5hRkhLbGdna1ZxRS0yNjF6X1p4b1U3WlFISTFCN0xKb3JnNEczZXQ4V2tfMHY1blNVZ2tsRGE4NGJXV3d4ZTZyLQ?oc=5",
+        "published_at": "2026-12-20T08:01:00.000Z",
+        "source": "이투데이"
       },
       {
         "category": "증시",
-        "title": "유가 상승에 증시 충격…코스피·코스닥 5%대 하락 마감 - KBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43LXJSODYzcXN2Tjd4QUVqM0hXWWRMSk1Ec0I4OWl1NFZYLTdFandCSW1PQUtyalF5X1phVG96aGwxeGdGdDZuUFpYaUpBblg1djU4NzhEbWRIOVlxUGVBVnM4cm9TbFdvVHBfanJn?oc=5",
-        "published_at": "2026-12-20T00:13:16.000Z",
-        "source": "KBS 뉴스"
+        "title": "미국 증시, 4년 만에 산타랠리 올까? - 데일리바이트",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QVzc0ZFpaQ1hidldWME5INHZPRVNwZmszNFE5LVIxaTNRN0dHMk84SWwzM2hDbzFDZ1Q0OUlXNEVtX0QyUXZyeVZ4WS00cFdER3ZPQmE5OUlfVFNJRHdnT2pWcHNwUkFLU1gxcFEzV2tIVWotRThwdlM0b2tLcWc?oc=5",
+        "published_at": "2026-12-20T15:01:17.000Z",
+        "source": "데일리바이트"
       },
       {
         "category": "경제",
-        "title": "서울 야장 소음·민원 AI로 잡는다…청년들 야간경제 해법 제안 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vZENJclZhcFVGQ1hlRTc1dGdWalh3U0xwU0J1VWxDSl9hWlBWMHdTT09hX01Cbmt3SG1nWEFPa1JjWndWZk9vUWxKM3E5TUUweV94dl9oOVd3TVlILTVVetIBYEFVX3lxTE9vZENJclZhcFVGQ1hlRTc1dGdWalh3U0xwU0J1VWxDSl9hWlBWMHdTT09hX01Cbmt3SG1nWEFPa1JjWndWZk9vUWxKM3E5TUUweV94dl9oOVd3TVlILTVVeg?oc=5",
-        "published_at": "2026-12-20T02:15:05.000Z",
+        "title": "中사회과학원 부원장 \"내년 경제성장률 4.5∼4.6% 전망\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BcjN0Znd2eWpDNzZlTDFvSlVFT0R3X3dORExuU1JQZFdBeGhsNmxsMHFHUkdvRlg5bm9KWEF1TjF2ZGNWTUIzRVpoRk5ZRjNrMlVlMlVkRWYxYjhsS0xxUdIBYEFVX3lxTE5BcjN0Znd2eWpDNzZlTDFvSlVFT0R3X3dORExuU1JQZFdBeGhsNmxsMHFHUkdvRlg5bm9KWEF1TjF2ZGNWTUIzRVpoRk5ZRjNrMlVlMlVkRWYxYjhsS0xxUQ?oc=5",
+        "published_at": "2026-12-20T12:11:16.000Z",
         "source": "연합뉴스"
       },
       {
         "category": "경제",
-        "title": "강릉시, 남창태 경제진흥과장 등 4급 승진 - 강원일보",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lQUw4N0p3b2ZHRld5eGM3VGQxSEJKNXd5b0liV1kwczNIb0U3NlpHRVFZQVZzRUEybXZ3aW9KVmF1eFM3WlpnZEVkZ1hSX05ZU3BOZWxjN2gtSFU?oc=5",
-        "published_at": "2026-12-20T01:54:24.000Z",
+        "title": "내년 中 경제성장률 4.5∼4.6% 전망 - 아시아투데이",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZR3Z4VWI2b19KaGxtaE9OMGlaSDY3enNyTURmb0dwdERRNGoyZWdBUFJhdXZhRTR2c2RoM3ZsU0x3V0p0NzhsTklvMER1NEtMNUpQMWNKUlRlOWlRU3Rld3F3UWFHLVI0eEJPSkFB?oc=5",
+        "published_at": "2026-12-20T14:35:11.000Z",
+        "source": "아시아투데이"
+      },
+      {
+        "category": "산업",
+        "title": "고종안 원주미래산업진흥원 제2대 원장 취임 - 강원일보",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTTTB0X3AwcTg0OHBaWTFZc0xidkp4eWNaSDJ1b1g2aGRRaS1IcHdLMGtyYTRFTWxXRnpiY3E5aF94Zzh6S1NkRGJIOWpmb1lfdzc4TkxJbXozQkE?oc=5",
+        "published_at": "2026-12-20T15:05:00.000Z",
         "source": "강원일보"
       },
       {
         "category": "산업",
-        "title": "해외로 가는 국민성장펀드…첨단산업생태계 영토 넓힌다 - 매일경제 마켓",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tTERLN2JCRXZuMlk5X0N1OU12SEJPQzZGZ0hSa0FZS0RVWXl3VUdwekJUU2VwZkxwbkdRWF9ZUHlMOGhVZXlpbmkxVkpoT0E5ZWc?oc=5",
-        "published_at": "2026-12-20T04:27:48.000Z",
-        "source": "매일경제 마켓"
-      },
-      {
-        "category": "산업",
-        "title": "철강산업, 공급과잉 속 항공우주·방산 소재는 공급부족 - 산업일보",
-        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5xUXdGSFd4bkdtMjJHWE43N2ZkUUUwT2hLM0V1ZXgyZ3JXM0VJNjdFbEUxZzdWc3oyTENINTY4Y1V6R0hh?oc=5",
-        "published_at": "2026-12-20T02:15:51.000Z",
-        "source": "산업일보"
+        "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XeFFDM2Y5QnV1c3hROUxLdE5tZ2VWME1WZDlHT0kxSFVTU3V3U0xwa1dtZ3dhYXk2dlEtTWZ5cm1TaEs1dW9JdDFvMURqeUVyQXZ6MW9DZ1Y3OFXSAWBBVV95cUxON0U5SWJNWmdwdnpSSkxEWDNuZGs3cUk1SEhqZWE2dTdKenAwdnhfUHdpT1RFLU5zcTVUZWF5bVdoUHdLUlo5MTNDVDZEbkEwY3NiVkxSVzYyV3NyR2E2ZEc?oc=5",
+        "published_at": "2026-12-20T12:13:14.000Z",
+        "source": "연합뉴스"
       },
       {
         "category": "글로벌",
-        "title": "美 실업수당 청구 건수, 곧이곧대로 믿기 어려워 - 포춘코리아",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HN3lzMWVGREJOZ25ma3pfOXRSdlhxRVU1RXpfbGgyQlJCc2xXY1NmWmR0eHNaY0hLNlR6d1ZRRjhNV25JOXlFOEpQOC1FNExOS0QyaXRNUEsxaTFkWFctUG5CZkRTekttWVZPems5QU5PUQ?oc=5",
-        "published_at": "2026-12-19T23:40:04.000Z",
-        "source": "포춘코리아"
+        "title": "글로벌 통상질서 재편 속 한·중 경제협력 모색… 정진욱·김승원 의원 CCTV 인터뷰 - 서울포커스",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fTDBYbnRrbDluRG4zelIyVHIwRmFQRjc4eGtnZ3BpNExqa1NWTDI5RHlWT0hFREhsQTdNOFlYczdBN0pKNHNjeXEzZmJIR2MtYkVDZEVYYnNZeXp2STFJQlRJd05jeDY5RXJHNA?oc=5",
+        "published_at": "2026-12-20T12:15:49.000Z",
+        "source": "서울포커스"
       },
       {
         "category": "글로벌",
-        "title": "\"美·中 양강 중심의 세계경제질서, 분화 가속\" - 초이스경제",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ESFhhUUV3dEx2X0tNSWJ3ZnZhN09CUE0xQW80Nl9rbFJ2WVBNMzYtT3IzcnF4UWt1aGtfNkJBZm84YjZXWTYwbmI0NVhuSDBaZ00tVlJORWZ1ZHJhMHFwNlJLOUo5SU44ZzF5OW5VWXo?oc=5",
-        "published_at": "2026-12-19T23:41:01.000Z",
-        "source": "초이스경제"
+        "title": "장·단기 금리차로 증시 예측 한계…관건은 '정책 공조' [한상춘의 국제경제 읽기] - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95OWdNcTFQdjJHYzczNkFyM1cyb3V2YmpINFVtNlBIaEJJWjU0cDdoUGlaQkhuUXZVaV83Nm1qWnNFR1Zlc1JxLUE3RENYakZOd3UwX2t0VUxPdw?oc=5",
+        "published_at": "2026-12-20T09:04:35.000Z",
+        "source": "한국경제"
       }
     ],
-    "fetched_at": "2026-12-20T04:48:25.737Z",
-    "stale": true,
-    "error": "HTTP 429 https://news.google.com/rss/search?q=%EC%82%B0%EC%97%85%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko"
+    "fetched_at": "2026-12-20T16:04:46.078Z",
+    "stale": false
   }
 }
