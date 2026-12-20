@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T23:50:27.078Z",
+  "fetched_at": "2026-12-20T04:48:24.030Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
@@ -8,10 +8,10 @@
       "change_pct": 0.53,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-19T03:30:51.000Z",
+      "market_time": "2026-12-20T03:30:32.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-19T23:50:27.203Z",
+    "fetched_at": "2026-12-20T04:48:24.132Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "SK하이닉스"
       }
     ],
-    "fetched_at": "2026-12-19T23:50:27.392Z",
+    "fetched_at": "2026-12-20T04:48:24.221Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,7 +133,7 @@
         "name": "아마존"
       }
     ],
-    "fetched_at": "2026-12-19T23:50:27.458Z",
+    "fetched_at": "2026-12-20T04:48:24.282Z",
     "stale": false
   },
   "news": {
@@ -147,55 +147,55 @@
       },
       {
         "category": "증시",
-        "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까 - 매일경제 마켓",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYT2xjeVJmMzZ5Y0ticzAwOG1DM0dWZVpWV05pQmc1cTZOQkVxTUxKcHRnb1VBUU03VHd3dmVoLXdGYXozb2pVR2RHMTAzUjVlSkE?oc=5",
-        "published_at": "2026-12-19T21:00:02.000Z",
+        "title": "유가 상승에 증시 충격…코스피·코스닥 5%대 하락 마감 - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43LXJSODYzcXN2Tjd4QUVqM0hXWWRMSk1Ec0I4OWl1NFZYLTdFandCSW1PQUtyalF5X1phVG96aGwxeGdGdDZuUFpYaUpBblg1djU4NzhEbWRIOVlxUGVBVnM4cm9TbFdvVHBfanJn?oc=5",
+        "published_at": "2026-12-20T00:13:16.000Z",
+        "source": "KBS 뉴스"
+      },
+      {
+        "category": "경제",
+        "title": "서울 야장 소음·민원 AI로 잡는다…청년들 야간경제 해법 제안 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vZENJclZhcFVGQ1hlRTc1dGdWalh3U0xwU0J1VWxDSl9hWlBWMHdTT09hX01Cbmt3SG1nWEFPa1JjWndWZk9vUWxKM3E5TUUweV94dl9oOVd3TVlILTVVetIBYEFVX3lxTE9vZENJclZhcFVGQ1hlRTc1dGdWalh3U0xwU0J1VWxDSl9hWlBWMHdTT09hX01Cbmt3SG1nWEFPa1JjWndWZk9vUWxKM3E5TUUweV94dl9oOVd3TVlILTVVeg?oc=5",
+        "published_at": "2026-12-20T02:15:05.000Z",
+        "source": "연합뉴스"
+      },
+      {
+        "category": "경제",
+        "title": "강릉시, 남창태 경제진흥과장 등 4급 승진 - 강원일보",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lQUw4N0p3b2ZHRld5eGM3VGQxSEJKNXd5b0liV1kwczNIb0U3NlpHRVFZQVZzRUEybXZ3aW9KVmF1eFM3WlpnZEVkZ1hSX05ZU3BOZWxjN2gtSFU?oc=5",
+        "published_at": "2026-12-20T01:54:24.000Z",
+        "source": "강원일보"
+      },
+      {
+        "category": "산업",
+        "title": "해외로 가는 국민성장펀드…첨단산업생태계 영토 넓힌다 - 매일경제 마켓",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tTERLN2JCRXZuMlk5X0N1OU12SEJPQzZGZ0hSa0FZS0RVWXl3VUdwekJUU2VwZkxwbkdRWF9ZUHlMOGhVZXlpbmkxVkpoT0E5ZWc?oc=5",
+        "published_at": "2026-12-20T04:27:48.000Z",
         "source": "매일경제 마켓"
       },
       {
-        "category": "경제",
-        "title": "[경제뭔데]한국은행은 서울에 남아야 할까? - 경향신문",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mNEhsdTVCZlZYUGY0OXBDR3g2eHNfTERxWVBjenNKeW15VWZLUmJWRk8xVkV4MlQ3STVVVjFUemxjazQ2ZEZHb1NHYU9Sdlp3dEJVdW1zNk9QUGZVX1Jn0gFfQVVfeXFMT2Y0SGx1NUJmVlhQZjQ5cENHeDZ4c19MRHFZUGN6c0p5bXlVZktSYlZGTzFWRXgyVDdJNVVWMVR6bGNrNDZkRkdvU0dhT1J2Wnd0QlV1bXM2T1BQZlVfUmc?oc=5",
-        "published_at": "2026-12-19T23:00:00.000Z",
-        "source": "경향신문"
-      },
-      {
-        "category": "경제",
-        "title": "[AI 프리즘] 과잉 투자·수익성 악화 덫에 걸린 중국 AI…경제 논리 삼킨 미중 기술 경쟁의 위험 - 위키리크스한국",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrT2dEYUdwV1RPVlBLZ3VBMEdtR1QwaFRQMGJXcnloOUl6OFFuT2M2RlhpZVN2OUpzd3JyTG90MWR6QUoxOWdnVG9jVkpNMVljN0VCdkxxLW9za2dORjRYQzMyWVFxWjhvaG1xZnpJekM?oc=5",
-        "published_at": "2026-12-19T20:55:30.000Z",
-        "source": "위키리크스한국"
-      },
-      {
         "category": "산업",
-        "title": "산업이 외교가 되고, 수출이 협상이 됐다…'K산업' 앞세운 경제외교 명암 - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LZjZ6UFZFZERyZEJqMl91OTlfaDQyRFJyZ2M4cC1oRjVvcWVUUlVVV0dLUmVWT1pIRGFKT29KZGgyUGxIdHg3WTNPNVlHZlAzaFRCQ2h6eTZrNUdTMzRJbHhobjZNUGprdkNKMllIejQ?oc=5",
-        "published_at": "2026-12-19T22:51:11.000Z",
-        "source": "연합인포맥스"
-      },
-      {
-        "category": "산업",
-        "title": "[제21회 유망특허기술대상] “지식재산을 산업 경쟁력으로, 기술혁신을 국가 성장동력으로”... 전은수 국회의원, 공로패 수상 - 특허뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBseGF3LUdrZ3NHT2c4RUNiemNCS2tHSTYzZllOV1BuMFVkN1hBanAxWEJzSjVXUTNLdUE5eFRxM1BWQ1FVajlPUA?oc=5",
-        "published_at": "2026-12-19T16:20:00.000Z",
-        "source": "특허뉴스"
+        "title": "철강산업, 공급과잉 속 항공우주·방산 소재는 공급부족 - 산업일보",
+        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5xUXdGSFd4bkdtMjJHWE43N2ZkUUUwT2hLM0V1ZXgyZ3JXM0VJNjdFbEUxZzdWc3oyTENINTY4Y1V6R0hh?oc=5",
+        "published_at": "2026-12-20T02:15:51.000Z",
+        "source": "산업일보"
       },
       {
         "category": "글로벌",
-        "title": "2027 세계경제통상전망 세미나 - 한국무역협회-KITA.NET",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLUxKVXF4QWlNczREM2lFcTVTcEYybVVMVVBPUEcwel8xemJmNWhQekVxUXFkU2lpRVVSbEZJVmJKX2NLLTlrR1M4NEJWWjRQVy0xNlV0ZWxpUlZFU2ttMmduNk9xbnNydDhZeFVlWWhReUgwWlFGakNBQVpoWENFT19mQjI5OUNmNEEzcWJPaHJFWWk0VFF1YUFWSjRNWURXQVgtWWZLMWdYTU0tdGJyN2VaeWpnVkFVMHBz?oc=5",
-        "published_at": "2026-12-19T16:49:46.000Z",
-        "source": "한국무역협회-KITA.NET"
+        "title": "美 실업수당 청구 건수, 곧이곧대로 믿기 어려워 - 포춘코리아",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HN3lzMWVGREJOZ25ma3pfOXRSdlhxRVU1RXpfbGgyQlJCc2xXY1NmWmR0eHNaY0hLNlR6d1ZRRjhNV25JOXlFOEpQOC1FNExOS0QyaXRNUEsxaTFkWFctUG5CZkRTekttWVZPems5QU5PUQ?oc=5",
+        "published_at": "2026-12-19T23:40:04.000Z",
+        "source": "포춘코리아"
       },
       {
         "category": "글로벌",
-        "title": "\"中, 경제·안보·국제규범 재편 통해 새로운 국제질서 구축 시도\" - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3M2U5VFdmWmRTaGxyU2JqdzZYSDMxRjNmSmVTSk5NNjJ3T05paXIwRE85dmQ3S2FGd2FoaldfQzJ5eUMyNFdMRlIzSWZ2V2xmTXgwcHQxWTh1UmVxSzFyNXFyU19kOUFK0gFuQVVfeXFMUHlkY2podlBtSXRkTnFlUUNXRUZsNXlqWkl3ZzMtdG43cW00R1l4Q2dKUHFpYnoyd1k3Wl9GS3Iyal9hbGZzbzQtUmozN0Jjc3NST2l4X3dGd3pmd1pubEFrOGpOckNOVWxfbG9sdWc?oc=5",
-        "published_at": "2026-12-19T21:00:00.000Z",
-        "source": "머니투데이"
+        "title": "\"美·中 양강 중심의 세계경제질서, 분화 가속\" - 초이스경제",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ESFhhUUV3dEx2X0tNSWJ3ZnZhN09CUE0xQW80Nl9rbFJ2WVBNMzYtT3IzcnF4UWt1aGtfNkJBZm84YjZXWTYwbmI0NVhuSDBaZ00tVlJORWZ1ZHJhMHFwNlJLOUo5SU44ZzF5OW5VWXo?oc=5",
+        "published_at": "2026-12-19T23:41:01.000Z",
+        "source": "초이스경제"
       }
     ],
-    "fetched_at": "2026-12-19T23:50:28.739Z",
+    "fetched_at": "2026-12-20T04:48:25.737Z",
     "stale": false
   }
 }
