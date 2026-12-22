@@ -1,78 +1,78 @@
 {
-  "fetched_at": "2026-12-22T03:51:36.815Z",
+  "fetched_at": "2026-12-22T11:25:31.742Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1339.46,
+      "price": 1339.06,
       "previous_close": 1332.29,
-      "change_pct": 0.54,
+      "change_pct": 0.51,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-22T03:51:31.000Z",
+      "market_time": "2026-12-22T11:25:28.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-22T03:51:36.954Z",
+    "fetched_at": "2026-12-22T11:25:31.976Z",
     "stale": false
   },
   "stocks_kr": {
     "data": [
       {
         "symbol": "012450.KS",
-        "price": 730000,
+        "price": 726000,
         "previous_close": 699000,
-        "change_pct": 4.43,
+        "change_pct": 3.86,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-22T03:31:36.000Z",
+        "market_time": "2026-12-22T06:30:28.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/012450.KS?range=1d&interval=1d",
         "name": "한화에어로스페이스"
       },
       {
         "symbol": "000270.KS",
-        "price": 107500,
+        "price": 107000,
         "previous_close": 103200,
-        "change_pct": 4.17,
+        "change_pct": 3.68,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-22T03:31:36.000Z",
+        "market_time": "2026-12-22T06:30:10.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000270.KS?range=1d&interval=1d",
         "name": "기아"
       },
       {
         "symbol": "207940.KS",
-        "price": 1408000,
+        "price": 1405000,
         "previous_close": 1365000,
-        "change_pct": 3.15,
+        "change_pct": 2.93,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-22T03:31:33.000Z",
+        "market_time": "2026-12-22T06:30:14.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/207940.KS?range=1d&interval=1d",
         "name": "삼성바이오로직스"
       },
       {
         "symbol": "068270.KS",
-        "price": 211500,
+        "price": 213500,
         "previous_close": 207500,
-        "change_pct": 1.93,
+        "change_pct": 2.89,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-22T03:31:36.000Z",
+        "market_time": "2026-12-22T06:30:17.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/068270.KS?range=1d&interval=1d",
         "name": "셀트리온"
       },
       {
-        "symbol": "035720.KS",
-        "price": 30800,
-        "previous_close": 30350,
-        "change_pct": 1.48,
+        "symbol": "005380.KS",
+        "price": 316000,
+        "previous_close": 314000,
+        "change_pct": 0.64,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-22T03:31:19.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/035720.KS?range=1d&interval=1d",
-        "name": "카카오"
+        "market_time": "2026-12-22T06:30:07.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/005380.KS?range=1d&interval=1d",
+        "name": "현대차"
       }
     ],
-    "fetched_at": "2026-12-22T03:51:37.064Z",
+    "fetched_at": "2026-12-22T11:25:32.155Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,7 +133,7 @@
         "name": "마이크로소프트"
       }
     ],
-    "fetched_at": "2026-12-22T03:51:37.182Z",
+    "fetched_at": "2026-12-22T11:25:32.269Z",
     "stale": false
   },
   "news": {
@@ -141,61 +141,61 @@
       {
         "category": "증시",
         "title": "오늘의 증시 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wMjU3S01RTzRtWENkYUFxcVBkbVpRWFhMdjZhMVZ4eWhWdGNzMjVaQVBfSTI5YlJacWhCZnA1VlRrM1p3VENrOEpiVGdYYXhBaXRJOC03U0dqY0ZkdkR2TVZONUNqd0lLdE5OMjJfckk2R3BiTmcyTXpR0gF6QVVfeXFMTXRFSlpVSzVpcXRmZWg0clhuZ1dsZTFNMjlKNmhYRXN2YlJMcnhnODE1c3QxTDJibjhUZ1VMeGNWMGh5YjdQMW00MmJacXB4aXJ3NFI2TGxHNHBFcmUwcm00V1JlQW5pRXpvY2dUN2hMa2hqb1dLQ0RVSWc?oc=5",
-        "published_at": "2026-12-22T03:38:16.000Z",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tUFpVSk10ZjBYT3dzZHR0TkZaOUhTR1FrQmMtN0YtYUlwbk9VY3F1Z3UwMFhDRkJ5dndmQ0dWZ3JOUzlSYzM4OHZWNl9NbDdCWFBxMWd1bF90QWlLRFp3cmpoV2FYTWx6TXhsTndpZFV2cGFsdUxWMDRR0gF6QVVfeXFMUEh0TU16NVJVY0pzVzZiSGo3RE5SbXE2VVNkRjdETVJZSWc5end6bl9QWlBYM01KLUM2S0YwdnhCZnJ2Sy1UcnNXU1RqZUVRb1U0LVB1ZU41Z3pkV0FRcGpZcW1ab1NlcVNPdlJFMjFIdnZVd1FqM0FfUkE?oc=5",
+        "published_at": "2026-12-22T08:05:51.000Z",
         "source": "MBC 뉴스"
       },
       {
         "category": "증시",
-        "title": "뉴욕증시, 기술주 강세에 나흘 연속 상승…'산타 랠리' 기대(종합) - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5obzZ5azdqSGh0bjd0aGZLUUJsUThYWG1Gb1MzN0w4N1ZLelFMNTBLeXNoeWZ6RWRtSk5DYy10TnBoYTZQQmQ2VXh4dUVTMmxKWEpYdGJNQjRObjDSAWBBVV95cUxQaXdfRTFxdVVoLUZyMlVYRHpUQWVTNzEwNTl1NjhqbDZxQUF2S1BuQ21Pald0U3luQTJhMDhkZ1N3T1BRenNvMEUwNjA4UGZDYWEtcmdmNHM1OFpMdWMyb2Q?oc=5",
-        "published_at": "2026-12-21T22:02:36.000Z",
+        "title": "증시 약세에 국고채 금리 일제히 하락…3년물 연 3.475%(종합) - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NNDg1UU81cThIVVNDQlplQXJhY2NrYWFxYl81ZWtTM1o4a2JoTWpoSUp4R2hvRHlVVE5BbXdRc0Vpd2ZCMFh5MGhyeHFvVWVqcXRteFliMDhpa0k?oc=5",
+        "published_at": "2026-12-22T07:48:33.000Z",
         "source": "연합뉴스"
       },
       {
         "category": "경제",
-        "title": "[2027 경제정책] 중동전 교훈삼아 공급망 확보…미국 통상압력 대응 관건 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hMjNpeXlSZWRlT1JZTmg5eklSdklObU1DcHJSWHBhMEt0UUNCZFR3MzE1TUFWRUQ1NXBjaWhmRWtCby02a05iSTlmQVc2WnBxN3lXU3IzLUx6c3fSAWBBVV95cUxPY3hyYURoTmFGWTFZRWg5VGp5MF9vdE9xRTMzNzlTNC1iR1gycGttWGFqQkxiTlZIUDZ5TjdoNFJiWi0teml4Vm9FdE5vb0dHSlJGMC1mdjg4LW9FamxCeHg?oc=5",
-        "published_at": "2026-12-22T01:33:59.000Z",
-        "source": "연합뉴스"
+        "title": "‘성장→민생’, 경제정책 무게추 옮긴다…“국민 삶 나아졌나 돌아봐야” - 한겨레",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QdmxsSTJfZ25BSC1mZ1FxQ2VoV3U1YmNtdGVzTzVvRVVHemtmN1c2YXQ4NjZzSkZlQV9iaExNTjJpSDRwb1llN2g0NUZjQVF2RVUtSTFnRVVpSENxSzVFckVVNnRUejVyZWpMVEtuM1hwdw?oc=5",
+        "published_at": "2026-12-22T10:26:00.000Z",
+        "source": "한겨레"
       },
       {
         "category": "경제",
-        "title": "李 \"경제 대전환, 국민 체감되도록…정책 운영 나설 것\" - 매일일보",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14WHdvcWo4SWE3azZYbjE2MlNhMUlEdUZOdGc0Qmh1NUZGVl9qZDN1c2xpRm05aGY5eF9WS3lJSWw0T2tvckxfQ3VEQ1V0UlI1ZllHeGNWdzBmeWRQT3dodXhwaVQ?oc=5",
-        "published_at": "2026-12-22T01:41:46.000Z",
+        "title": "[정준호의 부동산과 사회경제]자가점유율이 가린 주거 위기, 스페인의 교훈 - 경향신문",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSS2NhOVpSd2F3YjVvUGZxTkZ2S0pwWUE0OHFfTVdZcXV6cXQtOHFEVVozMEc4LUZiZ3E0STl2TnlGalNqUV8tZWFwbVJYd1VxMmNTc2Q4eUE4QQ?oc=5",
+        "published_at": "2026-12-22T11:05:00.000Z",
+        "source": "경향신문"
+      },
+      {
+        "category": "산업",
+        "title": "대구·경북, AI 로봇에 보안을 입히다…정보보호 산업 신성장 거점으로 도약 - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyVEdyc1dWMmtQV3otbHVNSjdvVUJBMEVkNGs2d04tZERvS3pEdG9HcnhtOTJXQUZQMUd5NFRZcUN1eVpENG5vMTNhWnFmQQ?oc=5",
+        "published_at": "2026-12-22T11:00:00.000Z",
+        "source": "전자신문"
+      },
+      {
+        "category": "산업",
+        "title": "산업은행, '생산적 금융 백서' 발간…금융 대전환 이정표 남겨 - 스트레이트뉴스",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95MTJoU3AwYktVRjZxSW83eXgxd29OSExGNGt2MEFNRlpkd05SM1JleXJJcHhreVB2UnZqQUhtMG1zelBjdVdJdEZZNjNNRV9rQkpEMUVMOWtCd1UtOVZCYjNsbkIwbzZiNjF3djJhWTJ6NDDSAXdBVV95cUxQZjJ0UjNqb29DS015eG1wTWpPVTNFN2ZyYWhfQ3hXTGphQ3Fsc1RPOWtKdV9ONlMzNWJ1T2h2aFpiVENfaFNSLVFodEVpNEFZZ2RDZlJXaWxMTlB3UVVZVnMxeHpMS3ZvVFBCa3ZLODVBa1MwOURuaw?oc=5",
+        "published_at": "2026-12-22T08:08:54.000Z",
+        "source": "스트레이트뉴스"
+      },
+      {
+        "category": "글로벌",
+        "title": "그린테크 중국 경제 기여도는?...성장과 무역흑자 견인 - ESG경제",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UUmgxam91TVFVTDVQX0ZjNDdkOUJsUEd3TGN3MGFqR3U0dnF1NGVNUVpXd2NxdFhMeVFoaWFrTWxWTjNEakpHbGhjbHJnVzRGUzZaN2h4SE1jbEd0RnJZbnpCMWd5YjBYZHdsUw?oc=5",
+        "published_at": "2026-12-22T09:33:44.000Z",
+        "source": "ESG경제"
+      },
+      {
+        "category": "글로벌",
+        "title": "효성중공업, 부패방지 국제표준 ‘ISO 37001’ 인증 획득 - 매일일보",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51MmxKUUdadmtHTXhoUDJVN25nb25uMVJrVnptWWNKc2VOSmpnX3YtM3k0S2ZNSFMzSGJNQW9oUTBnSXZIVlQ2dTR5T0s4MGtoOGh2aV9PZ1ZvZFEzYWI0U0xvSEM?oc=5",
+        "published_at": "2026-12-22T08:02:35.000Z",
         "source": "매일일보"
-      },
-      {
-        "category": "산업",
-        "title": "모베드, 뛰어난 범용성으로 산업 현장을 누비다 | 저널 | 현대자동차그룹 - Hyundai Motor Group",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeUFOVG1HdjVBSXBDX3ZGTGxLNnFlcVFJY2RiWnlpWVhNWUNNMUU5dTNRdGlveHFWb1BraFF2VVVhS1MydnJpR2VHWXJRR0szOXRza3JrUnpTTE9IY051dGpVVFlNbFFZRVlXN2RaZi1LM1JncE1EcFBhc21HVnpMajM3WmRJdExwLWNoQ0hsM1dIdU0?oc=5",
-        "published_at": "2026-12-22T00:55:00.000Z",
-        "source": "Hyundai Motor Group"
-      },
-      {
-        "category": "산업",
-        "title": "올해 3분기 바이오헬스산업 고용 116만명…전년比 2.5%↑ - 의학신문",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jRXpoWTlvd0xrVGk0TDJlcm5NOFJzQTJSdXBTWURNRFhnek44dzJ4eHVvVWdyWW42WGlqdFhDNERDNWN6R3NxZjBqRjRVT25WR1BmLVV0cElDSURjRy1uZkluVm82VG9DS2c?oc=5",
-        "published_at": "2026-12-22T01:37:20.000Z",
-        "source": "의학신문"
-      },
-      {
-        "category": "글로벌",
-        "title": "젠슨 황 엔비디아 CEO '신뢰 회복에 전념할 것' - 세이프머니",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ISnp0MjBySEJVczlXUjhWQUloeGV4d3Rwcnl0cHJNendvLTVwNVphZUVERDczTUdBRnhMRm1IR1ZnSUlPbnNBMS1xMU1wdzlZUE5yVDZBd1JYdmloV0VBSFJ3aEFqYS1oNHlOb0xB?oc=5",
-        "published_at": "2026-12-22T01:56:35.000Z",
-        "source": "세이프머니"
-      },
-      {
-        "category": "글로벌",
-        "title": "영등포구, 민선9기 맞춰 조직개편…경제·국제협력·통합돌봄 기능 강화 - 신아일보",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nRno1ejZmQm12VE1vTnpsYmpYQkNtQzNpUlVya0ItWDYzaXFnaWdiRUsxYllreHVsQlJ6U3pTZGQ0LVhUM09uY2YwLTBrdm16ZFV2TzF6aFJJbGNheU92UEVqQy1oeHNSeGtDMFBKcGw?oc=5",
-        "published_at": "2026-12-22T00:16:06.000Z",
-        "source": "신아일보"
       }
     ],
-    "fetched_at": "2026-12-22T03:51:38.810Z",
+    "fetched_at": "2026-12-22T11:25:33.797Z",
     "stale": false
   }
 }
