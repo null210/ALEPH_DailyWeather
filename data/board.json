@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-23T07:09:11.118Z",
+  "fetched_at": "2026-12-23T15:43:30.649Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1339.68,
+      "price": 1339.49,
       "previous_close": 1336.6,
-      "change_pct": 0.23,
+      "change_pct": 0.22,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-23T07:09:08.000Z",
+      "market_time": "2026-12-23T15:43:29.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-23T07:09:11.352Z",
+    "fetched_at": "2026-12-23T15:43:30.789Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,130 +72,130 @@
         "name": "셀트리온"
       }
     ],
-    "fetched_at": "2026-12-23T07:09:11.559Z",
+    "fetched_at": "2026-12-23T15:43:30.945Z",
     "stale": false
   },
   "stocks_us": {
     "data": [
       {
-        "symbol": "META",
-        "price": 732.04,
-        "previous_close": 722.49,
-        "change_pct": 1.32,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-22T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=1d&interval=1d",
-        "name": "메타"
-      },
-      {
-        "symbol": "AMZN",
-        "price": 272.83,
-        "previous_close": 269.62,
-        "change_pct": 1.19,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-22T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1d&interval=1d",
-        "name": "아마존"
-      },
-      {
         "symbol": "NFLX",
-        "price": 63.2,
-        "previous_close": 63.07,
-        "change_pct": 0.21,
+        "price": 64.864,
+        "previous_close": 63.2,
+        "change_pct": 2.63,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-22T21:00:00.000Z",
+        "market_time": "2026-12-23T15:43:30.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX?range=1d&interval=1d",
         "name": "넷플릭스"
       },
       {
-        "symbol": "TSLA",
-        "price": 392.16,
-        "previous_close": 391.54,
-        "change_pct": 0.16,
+        "symbol": "AVGO",
+        "price": 395.341,
+        "previous_close": 388.94,
+        "change_pct": 1.65,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-22T21:00:00.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=1d&interval=1d",
-        "name": "테슬라"
+        "market_time": "2026-12-23T15:43:29.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?range=1d&interval=1d",
+        "name": "브로드컴"
       },
       {
-        "symbol": "MSFT",
-        "price": 458.91,
-        "previous_close": 458.76,
-        "change_pct": 0.03,
+        "symbol": "NVDA",
+        "price": 135.66,
+        "previous_close": 134.93,
+        "change_pct": 0.54,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-22T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=1d&interval=1d",
-        "name": "마이크로소프트"
+        "market_time": "2026-12-23T15:43:21.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1d&interval=1d",
+        "name": "엔비디아"
+      },
+      {
+        "symbol": "AMD",
+        "price": 476.24,
+        "previous_close": 475.64,
+        "change_pct": 0.13,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-23T15:43:30.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?range=1d&interval=1d",
+        "name": "AMD"
+      },
+      {
+        "symbol": "AAPL",
+        "price": 341.69,
+        "previous_close": 341.54,
+        "change_pct": 0.04,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-23T15:43:30.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1d&interval=1d",
+        "name": "애플"
       }
     ],
-    "fetched_at": "2026-12-23T07:09:11.701Z",
+    "fetched_at": "2026-12-23T15:43:31.033Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "오늘의 증시 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Kb0t4N2RLU0tuU2NmeWpMZXRzMGpMcGlkdVFEYktzcU9oRmFibk9nc1NHYTBpd0FmeVlVbGt2X3pubTd5NTRkVExrZUdGSWNoMFhOZG1JSUJBRHdSZzBoSG9NOGR4NG1VM0NDT0RyZ3h3VEVWemgyYV930gF6QVVfeXFMTkFlS0RzdnlpanRBWmVScDVCTG5oV21DdWlBenkyb2MzYW1qUWpoM0hoNlVsWW5FLWlrWGpWSWFlZEY1U3lOekFEQ2xKQzlaYjFiU1E0eG9qQ01CdXhPTkJWWV9hU19VdkVwbFMzWnFsUndVSi1ONG10aEE?oc=5",
-        "published_at": "2026-12-23T03:23:13.000Z",
-        "source": "MBC 뉴스"
-      },
-      {
-        "category": "증시",
         "title": "출발증시 2부 - 한국경제TV",
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjB0TlBLVHZWY1JjeS1INHpDWFhzOGVnTnhuMTZqLU9BaHN4Rm1PQTgweTRQMmpkTzRmMzdxYkhXZzJsVnVDZVZST19nWkxfc0RCMWo4akc3aEtVbGJvTGVTb2pYNGYwSzdlNzB3VVJkd2FvbWdsQkFHWUxiU24yZ0o4cUJTb0h5VEJ5U09CYm5mYWc0OVJfVG1kOEU1aGd1TkF3?oc=5",
-        "published_at": "2026-12-23T01:26:32.000Z",
+        "published_at": "2026-12-23T13:26:34.000Z",
         "source": "한국경제TV"
       },
       {
-        "category": "경제",
-        "title": "[경제스냅] 신협, 한신대와 '사회연대경제 인재 양성' 협약 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16SmJLV0dzVzhZWl9iZlJJRW5mbU4yV0dfNWdGMmNEZG5tNG5sMFg2NmpMWVVxT0FFVEkySjk1WFhQOWh1RDJYQzlzOGhYb0hLU3NHZjM0MWpUbGPSAWBBVV95cUxNWDBON21DZ2xTVlZvaGRnNlBQZVlibE1OUnp2VXQ4UGhFZFdydXBFV0pzYlpfUTJ2TlI2bkFaaURSa3E2YzJfMzFlRHQ0QTcwOGQ3SEZzUDhkV3ZocTYzelM?oc=5",
-        "published_at": "2026-12-23T04:26:08.000Z",
-        "source": "연합뉴스"
-      },
-      {
-        "category": "경제",
-        "title": "한은 노조 \"이재명 정부 경제 독재‥한은 독립성 지킬 것\" - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RX05xM2JKRU13YkRoX3RmQWZ5RW1VNllFbEZTN3d5TkJZb0Z5X1g5Q3lVOGk3ZEJpRDhIYzFabUhQMUxFdmZzcDJvRTlUVXdlMHJVdHFMYW9vT0YzVWY5M0xKU0RLWG5wRXVYZVk4OVZUazhjNkHSAXZBVV95cUxPOGwxVGFEZExEdGJqZXE4cWxZcVRDTU0yVjE2UnB3VjQya2IwVUxwdW9OeVFrNzMxYmNqemprdlFGeVF6c2lSRlBfTVk5UDVNSUZuLTduNEVhUjFFU3lkZDRpVHl3UkhHdW9oNUxCSlNIcmFOZWp3?oc=5",
-        "published_at": "2026-12-23T01:58:53.000Z",
+        "category": "증시",
+        "title": "오늘의 증시 - MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45bUJIUkhtcERseFFrbVZyVVo1djlxTzdWTUVQRjQwemhVTFFQZ0gwX09DcGd6RlRBRUFTZ3VUeHBncmlRM08xYmhaN0NXdkRqRVh4bm9WUl9oYjk5Tm5saUFlQnNPR3VPTW1NY3E5c0xjYkxXZEY4M0530gF6QVVfeXFMTjJSeVRyREdERThrbWRpcW1Na285aWRZREdrRW9KUHQ5ZEQ3THEweEN0SEFzd3I4VkktZjJLZ1ZQMk5XTmZNQXpKbkN6RklvUG5IX190UElBbVhxMzdzZjBmN2NUS0JfbHQ3VWNJMHYyQ1c1UlVFc2g3aGc?oc=5",
+        "published_at": "2026-12-23T08:08:30.000Z",
         "source": "MBC 뉴스"
       },
       {
-        "category": "산업",
-        "title": "공공기관 20곳 품은 대구경북…산업혁신·인구유출 해법 찾는다(종합) - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Pa2tCRlRhOE5PVldHc18wMk01TlBrSGc0TWgxUll5MW5JdkdIU0t0clp4R0FXOXh2RzFNY0RvQlpBcGpDN1VrR2NsemVaSFlHWjd5WmE0bmtCdzjSAWBBVV95cUxNOVFEbUtRWVhMcEZBS1JJWUZhTUt6UDV1WmJ5TzN4Rk1IRWxoNlR3MmxmYVM4LU4yMjRJWWREbjZWSVc5QzVrUHRBZWhkNlVsM3pzQk9SSmJ2Vnl2eXRQYTQ?oc=5",
-        "published_at": "2026-12-23T05:46:55.000Z",
-        "source": "연합뉴스"
+        "category": "경제",
+        "title": "2026년 중앙경제공작회의 주요 내용 및 현지 평가 - KDI 경제교육정보센터",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSFRsSUtLUWViUlRYYWtETDA4b1dOQWYzRFVXaTd0SkhkeS1SUjR5UUFXYVpBd2lmaV9uREJuQkZHdF9wblI4NnZ0bDdJY3pMcnR3aWhQSVNxVjNNRVNQcG5BN2NqVWE1allFd2dIR1lDN3NnVWpZemlpSkhiUXBsSA?oc=5",
+        "published_at": "2026-12-23T14:27:29.000Z",
+        "source": "KDI 경제교육정보센터"
+      },
+      {
+        "category": "경제",
+        "title": "[2027 경제정책방향] 1조원 초혁신경제펀드, 로봇 양산 도울까 - 와우테일",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTSmMwZzVvZngyMTVYRHM5Q3czWUxrVlZVUkVKQnQxYWxqWXdSd0FtWHJEWHB0aUlyQkFEeldHOGtQYWZtZUV5SGhVLS1xWTA?oc=5",
+        "published_at": "2026-12-23T14:27:27.000Z",
+        "source": "와우테일"
       },
       {
         "category": "산업",
-        "title": "[속보] 한국은행 세종 이전 추진…산업·기업·수출입은행은 서울 잔류 - 조세금융신문",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUQy1ESkFEVmdWb1YxT0VTVHNseVZNMTMyeWZ1X3hvRUZOcnkteHZwU00wX3Rkd0FPY3l1VVc1bzIxbWtNQTJiWmIwODhCYXZ1QTZVdVJEZzJBSGZJTUMxcQ?oc=5",
-        "published_at": "2026-12-23T01:10:39.000Z",
-        "source": "조세금융신문"
+        "title": "‘1차 이전 지역’ 산업 생태계 보강 초점…집적효과 극대화 과제 - 경향신문",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxalNQOE1rZzBCYjRzOFhUb09Wc3lnZUpmTEh2NkIzX3ZfM0tHamlnWXZBWE1OUVZuTXZjcWNlY2dEYnpOSFNtZHZSeWNSajVXV0VWQmNwZWNod9IBX0FVX3lxTE1EbThkUkptY0dlc1RQQzNGc3FUMWtOV1ltdUkzY0d4Um1sUHozaTRfRHQ5TTJscEN0RFlfdVVyTUlSMjZhMUN6OS1WZTk2WXM1T2I1eU5NNlZBREhDTm1j?oc=5",
+        "published_at": "2026-12-23T11:54:00.000Z",
+        "source": "경향신문"
+      },
+      {
+        "category": "산업",
+        "title": "에너지 산업, 제2의 반도체 되려면…[아침을 열며] - 한국일보",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ZjhEbXFRSnZzYkdidVVobldmTzlQVlMyV3g0RkdYVW9qRGdzRWdnbVJGamI0NTZEN2dJcnBMeTBHY25fQzFRejdzV20tUXhFZzllX0lyRHZ6YWZyZzVaaTFrUGJPOHB3STZlVE1n0gFzQVVfeXFMTW92TVUwUFR6MnVRQTlFM0ZUSXUwMmdrUzZnZ2gySWdnbTJKVFVQZEc2ZWpKQ0JRbzBpaHh4TC04VldlZWRiNVFXWGdKMmFyQmVYOW80MG54UHBlS0VOLVZpWjRyaDRiaHUwbERlS2RHSmRkTQ?oc=5",
+        "published_at": "2026-12-23T15:00:00.000Z",
+        "source": "한국일보"
       },
       {
         "category": "글로벌",
-        "title": "올해 OECD 38개국 중 경제성적표 한국 2위 - 세상을 바꾸는 시민언론 민들레",
+        "title": "2027년 세계 경제 위험 요인 산재…“금리 인상 지속 땐 금융위기 가능성도” - 헬로티",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13NTAtdzQ0ODlyNjh6Z0VySEZGVXRhMjJNeUVWY2hPOVdXUW9HRGMwb1J1d1hJZjNIWWhlSDJYSGxDSmlWcTczQlBnenNtWG5id000NmIxMHpQbUtQWllV?oc=5",
+        "published_at": "2026-12-23T08:00:00.000Z",
+        "source": "헬로티"
+      },
+      {
+        "category": "글로벌",
+        "title": "올해 OECD 경제성적표 38개국 중 한국 2위 - 세상을 바꾸는 시민언론 민들레",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vNjcxUFh6UjNadVFoQjBlMk5fYjdQckdVdTdOTU1qSWRiSkg5Y1g0SU82b19Bb1FWQklnbkJVQ3dsWUFGLWhCdmdDdXNFdlNCbDdXejhzZGtieUh4SXhpaUxINHN2TDB2cXdnZQ?oc=5",
         "published_at": "2026-12-23T04:30:00.000Z",
         "source": "세상을 바꾸는 시민언론 민들레"
-      },
-      {
-        "category": "글로벌",
-        "title": "아메리칸드림 출발점이 달라졌다 - 포춘코리아",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DbWowdGl5QjlzQ2xPZFBrTWFPS01WN1R6b0ZQSGM3TUZsT2EyelctUllDS3FUd0QyMkF4MVBNeDdENmRYSXBKb3FZbnJxNFdEakdzRTUxMjBkcE94a0dBOXJWWUJKU01vNm5xSVp0QnIwQdIBdkFVX3lxTE1vYjhILXU5OGVBY0M0cXdIdGpTSE9sY01FQWFTYklWdnBXSXUzc296S3AwWlMtVEp2Z3NqVGtFYkdfZUZiZzhzaGU5bkFlZEtOcmEzVEtUNnM4QXpoUlA0SFRab0k0TU5xaVVIQ3BucUVhVEplRlE?oc=5",
-        "published_at": "2026-12-23T00:29:34.000Z",
-        "source": "포춘코리아"
       }
     ],
-    "fetched_at": "2026-12-23T07:09:13.171Z",
+    "fetched_at": "2026-12-23T15:43:32.579Z",
     "stale": false
   }
 }
