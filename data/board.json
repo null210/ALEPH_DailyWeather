@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-23T15:43:30.649Z",
+  "fetched_at": "2026-12-23T21:16:13.048Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1339.49,
+      "price": 1337.4,
       "previous_close": 1336.6,
-      "change_pct": 0.22,
+      "change_pct": 0.06,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-23T15:43:29.000Z",
+      "market_time": "2026-12-23T21:16:05.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-23T15:43:30.789Z",
+    "fetched_at": "2026-12-23T21:16:13.187Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,68 +72,68 @@
         "name": "셀트리온"
       }
     ],
-    "fetched_at": "2026-12-23T15:43:30.945Z",
+    "fetched_at": "2026-12-23T21:16:13.310Z",
     "stale": false
   },
   "stocks_us": {
     "data": [
       {
-        "symbol": "NFLX",
-        "price": 64.864,
-        "previous_close": 63.2,
-        "change_pct": 2.63,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-23T15:43:30.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX?range=1d&interval=1d",
-        "name": "넷플릭스"
-      },
-      {
-        "symbol": "AVGO",
-        "price": 395.341,
-        "previous_close": 388.94,
-        "change_pct": 1.65,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-23T15:43:29.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?range=1d&interval=1d",
-        "name": "브로드컴"
-      },
-      {
         "symbol": "NVDA",
-        "price": 135.66,
+        "price": 140.81,
         "previous_close": 134.93,
-        "change_pct": 0.54,
+        "change_pct": 4.36,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-23T15:43:21.000Z",
+        "market_time": "2026-12-23T21:00:00.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1d&interval=1d",
         "name": "엔비디아"
       },
       {
-        "symbol": "AMD",
-        "price": 476.24,
-        "previous_close": 475.64,
-        "change_pct": 0.13,
+        "symbol": "AVGO",
+        "price": 399.65,
+        "previous_close": 388.94,
+        "change_pct": 2.75,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-23T15:43:30.000Z",
+        "market_time": "2026-12-23T21:00:01.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?range=1d&interval=1d",
+        "name": "브로드컴"
+      },
+      {
+        "symbol": "AMD",
+        "price": 487.62,
+        "previous_close": 475.64,
+        "change_pct": 2.52,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-23T21:00:01.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?range=1d&interval=1d",
         "name": "AMD"
       },
       {
-        "symbol": "AAPL",
-        "price": 341.69,
-        "previous_close": 341.54,
-        "change_pct": 0.04,
+        "symbol": "NFLX",
+        "price": 64.75,
+        "previous_close": 63.2,
+        "change_pct": 2.45,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-23T15:43:30.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1d&interval=1d",
-        "name": "애플"
+        "market_time": "2026-12-23T21:00:00.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX?range=1d&interval=1d",
+        "name": "넷플릭스"
+      },
+      {
+        "symbol": "TSLA",
+        "price": 394.02,
+        "previous_close": 392.16,
+        "change_pct": 0.47,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-23T21:00:00.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=1d&interval=1d",
+        "name": "테슬라"
       }
     ],
-    "fetched_at": "2026-12-23T15:43:31.033Z",
+    "fetched_at": "2026-12-23T21:16:13.403Z",
     "stale": false
   },
   "news": {
@@ -147,10 +147,10 @@
       },
       {
         "category": "증시",
-        "title": "오늘의 증시 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45bUJIUkhtcERseFFrbVZyVVo1djlxTzdWTUVQRjQwemhVTFFQZ0gwX09DcGd6RlRBRUFTZ3VUeHBncmlRM08xYmhaN0NXdkRqRVh4bm9WUl9oYjk5Tm5saUFlQnNPR3VPTW1NY3E5c0xjYkxXZEY4M0530gF6QVVfeXFMTjJSeVRyREdERThrbWRpcW1Na285aWRZREdrRW9KUHQ5ZEQ3THEweEN0SEFzd3I4VkktZjJLZ1ZQMk5XTmZNQXpKbkN6RklvUG5IX190UElBbVhxMzdzZjBmN2NUS0JfbHQ3VWNJMHYyQ1c1UlVFc2g3aGc?oc=5",
-        "published_at": "2026-12-23T08:08:30.000Z",
-        "source": "MBC 뉴스"
+        "title": "AI붐에 아시아 증시 출렁이자 월가 IB '역대급' 수익 챙겨 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96bnZoUGJ6MEFXM0UwRW81VDV0SzRXRzk4d21aVzkzWkpGS2dkVGJqNFptN1BqY1Q0RnBnQ1pjVmxkVlF3MFEyMXM2V0RxeU5rS0ZUM1pXOTFDTjjSAWBBVV95cUxNUjFBZnF4Sm96RjktdHo4TnRLMWJudE5CeFJkVjVXeThLeXh2cmt3allJcVNxVGZ0QzhlRTE4dWpFaThvSmtOMDRwdjZ0OGhMSjlacVZXLTBTWTlyWXRVWnI?oc=5",
+        "published_at": "2026-12-23T17:05:26.000Z",
+        "source": "연합뉴스"
       },
       {
         "category": "경제",
@@ -161,24 +161,24 @@
       },
       {
         "category": "경제",
-        "title": "[2027 경제정책방향] 1조원 초혁신경제펀드, 로봇 양산 도울까 - 와우테일",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTSmMwZzVvZngyMTVYRHM5Q3czWUxrVlZVUkVKQnQxYWxqWXdSd0FtWHJEWHB0aUlyQkFEeldHOGtQYWZtZUV5SGhVLS1xWTA?oc=5",
-        "published_at": "2026-12-23T14:27:27.000Z",
-        "source": "와우테일"
+        "title": "■12월 24일 (목) 경제 캘린더 - YTN",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrVVJxWHRWQmdrRGFmX3h0b09nMzM0LUZJYzliYlhDbk5pRHBtb1Fpc0RZaldFVU54d1U4MVduLWxzZWxSNWtlSVROQXRPV0NfNHpnVlNtYlRYQUxuaUE?oc=5",
+        "published_at": "2026-12-23T20:25:00.000Z",
+        "source": "YTN"
       },
       {
         "category": "산업",
-        "title": "‘1차 이전 지역’ 산업 생태계 보강 초점…집적효과 극대화 과제 - 경향신문",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxalNQOE1rZzBCYjRzOFhUb09Wc3lnZUpmTEh2NkIzX3ZfM0tHamlnWXZBWE1OUVZuTXZjcWNlY2dEYnpOSFNtZHZSeWNSajVXV0VWQmNwZWNod9IBX0FVX3lxTE1EbThkUkptY0dlc1RQQzNGc3FUMWtOV1ltdUkzY0d4Um1sUHozaTRfRHQ5TTJscEN0RFlfdVVyTUlSMjZhMUN6OS1WZTk2WXM1T2I1eU5NNlZBREhDTm1j?oc=5",
-        "published_at": "2026-12-23T11:54:00.000Z",
-        "source": "경향신문"
+        "title": "마사회 품은 영천 \"말산업 중심지 도약\"...제주·과천 '반발' - YTN",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tektSTGR6UUdDRUxnampWY1VTbjE5b2o5RDdTVlhCbU14VWhYMEltUlpHSllUY19yUTAtRk44S29Yd2pnVnhFVHYtZUQtTWdSTGwxSEJMTEh4MkpnYXAzWVVORnRlRjdMNjZBMzNoMlVEanBrMHc?oc=5",
+        "published_at": "2026-12-23T16:14:00.000Z",
+        "source": "YTN"
       },
       {
         "category": "산업",
-        "title": "에너지 산업, 제2의 반도체 되려면…[아침을 열며] - 한국일보",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ZjhEbXFRSnZzYkdidVVobldmTzlQVlMyV3g0RkdYVW9qRGdzRWdnbVJGamI0NTZEN2dJcnBMeTBHY25fQzFRejdzV20tUXhFZzllX0lyRHZ6YWZyZzVaaTFrUGJPOHB3STZlVE1n0gFzQVVfeXFMTW92TVUwUFR6MnVRQTlFM0ZUSXUwMmdrUzZnZ2gySWdnbTJKVFVQZEc2ZWpKQ0JRbzBpaHh4TC04VldlZWRiNVFXWGdKMmFyQmVYOW80MG54UHBlS0VOLVZpWjRyaDRiaHUwbERlS2RHSmRkTQ?oc=5",
-        "published_at": "2026-12-23T15:00:00.000Z",
-        "source": "한국일보"
+        "title": "[칼럼] 헬스케어산업 미래를 바꾸는 바로팜의 플랫폼 혁명 - 팜뉴스",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MT3R2UldCXzBxVG1oWXYzOXl0NDNsaFdOTFpveVNwV05fdTVSN2hMcWNfMmJYYlBCRkxDcWtTX3ZWVVV3ZVJWWWhqZG95Z3FrYmMzLXMtRWdqdU5VYXJOTXpTdmZlZXBkMEJFTw?oc=5",
+        "published_at": "2026-12-23T20:56:00.000Z",
+        "source": "팜뉴스"
       },
       {
         "category": "글로벌",
@@ -195,7 +195,7 @@
         "source": "세상을 바꾸는 시민언론 민들레"
       }
     ],
-    "fetched_at": "2026-12-23T15:43:32.579Z",
+    "fetched_at": "2026-12-23T21:16:14.908Z",
     "stale": false
   }
 }
