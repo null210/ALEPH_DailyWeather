@@ -1,64 +1,64 @@
 {
-  "fetched_at": "2026-12-23T00:24:20.825Z",
+  "fetched_at": "2026-12-23T07:09:11.118Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1339.58,
+      "price": 1339.68,
       "previous_close": 1336.6,
-      "change_pct": 0.22,
+      "change_pct": 0.23,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-23T00:24:18.000Z",
+      "market_time": "2026-12-23T07:09:08.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-23T00:24:20.956Z",
+    "fetched_at": "2026-12-23T07:09:11.352Z",
     "stale": false
   },
   "stocks_kr": {
     "data": [
       {
-        "symbol": "005930.KS",
-        "price": 182500,
-        "previous_close": 178900,
-        "change_pct": 2.01,
-        "currency": "KRW",
-        "exchange": "KSE",
-        "market_time": "2026-12-23T00:04:20.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/005930.KS?range=1d&interval=1d",
-        "name": "삼성전자"
-      },
-      {
-        "symbol": "105560.KS",
-        "price": 142400,
-        "previous_close": 140100,
-        "change_pct": 1.64,
-        "currency": "KRW",
-        "exchange": "KSE",
-        "market_time": "2026-12-23T00:04:20.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/105560.KS?range=1d&interval=1d",
-        "name": "KB금융"
-      },
-      {
         "symbol": "000270.KS",
-        "price": 108600,
+        "price": 109900,
         "previous_close": 107000,
-        "change_pct": 1.5,
+        "change_pct": 2.71,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-23T00:04:19.000Z",
+        "market_time": "2026-12-23T06:30:28.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000270.KS?range=1d&interval=1d",
         "name": "기아"
       },
       {
         "symbol": "207940.KS",
-        "price": 1422000,
+        "price": 1440000,
         "previous_close": 1405000,
-        "change_pct": 1.21,
+        "change_pct": 2.49,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-23T00:04:10.000Z",
+        "market_time": "2026-12-23T06:30:16.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/207940.KS?range=1d&interval=1d",
         "name": "삼성바이오로직스"
+      },
+      {
+        "symbol": "012450.KS",
+        "price": 742000,
+        "previous_close": 726000,
+        "change_pct": 2.2,
+        "currency": "KRW",
+        "exchange": "KSE",
+        "market_time": "2026-12-23T06:30:03.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/012450.KS?range=1d&interval=1d",
+        "name": "한화에어로스페이스"
+      },
+      {
+        "symbol": "105560.KS",
+        "price": 142700,
+        "previous_close": 140100,
+        "change_pct": 1.86,
+        "currency": "KRW",
+        "exchange": "KSE",
+        "market_time": "2026-12-23T06:30:07.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/105560.KS?range=1d&interval=1d",
+        "name": "KB금융"
       },
       {
         "symbol": "068270.KS",
@@ -67,12 +67,12 @@
         "change_pct": 1.17,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-23T00:04:18.000Z",
+        "market_time": "2026-12-23T06:30:09.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/068270.KS?range=1d&interval=1d",
         "name": "셀트리온"
       }
     ],
-    "fetched_at": "2026-12-23T00:24:21.100Z",
+    "fetched_at": "2026-12-23T07:09:11.559Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,69 +133,69 @@
         "name": "마이크로소프트"
       }
     ],
-    "fetched_at": "2026-12-23T00:24:21.231Z",
+    "fetched_at": "2026-12-23T07:09:11.701Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "[글로벌증시] 나흘 랠리 끝…기술주 약세에 뉴욕증시 하락 - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tQ0F0Tmd0eGJtQUNOS2RHVzRmd2RMeVZXV0h2dEZZci1IbkJCMG9QSkxneUNVcy1vTnR0ZmkzVmRoazJ4al9mSlBVUm10enRiYXgwdUl6dkU2anpRbzNXWG1velRaNGs?oc=5",
-        "published_at": "2026-12-22T21:47:00.000Z",
-        "source": "연합뉴스TV"
+        "title": "오늘의 증시 - MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Kb0t4N2RLU0tuU2NmeWpMZXRzMGpMcGlkdVFEYktzcU9oRmFibk9nc1NHYTBpd0FmeVlVbGt2X3pubTd5NTRkVExrZUdGSWNoMFhOZG1JSUJBRHdSZzBoSG9NOGR4NG1VM0NDT0RyZ3h3VEVWemgyYV930gF6QVVfeXFMTkFlS0RzdnlpanRBWmVScDVCTG5oV21DdWlBenkyb2MzYW1qUWpoM0hoNlVsWW5FLWlrWGpWSWFlZEY1U3lOekFEQ2xKQzlaYjFiU1E0eG9qQ01CdXhPTkJWWV9hU19VdkVwbFMzWnFsUndVSi1ONG10aEE?oc=5",
+        "published_at": "2026-12-23T03:23:13.000Z",
+        "source": "MBC 뉴스"
       },
       {
         "category": "증시",
-        "title": "[뉴욕증시] 美 반도체 규제 속 엔비디아 신용 강등…필리 4.6% 급락 - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NX2RUcHk1T0lxODR4SENBbGRQdDB5aWR3SXAzMi12MTI1Sk9JdzdHbk9jWVkwLW1rSjVTYnN0WVFhaXhJZlRWQlhBTXMwakpPNTFzWkZURU1lMFRIellYckJJVnVfVlJ6TkRaOEx3d2U?oc=5",
-        "published_at": "2026-12-22T21:22:16.000Z",
-        "source": "연합인포맥스"
+        "title": "출발증시 2부 - 한국경제TV",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjB0TlBLVHZWY1JjeS1INHpDWFhzOGVnTnhuMTZqLU9BaHN4Rm1PQTgweTRQMmpkTzRmMzdxYkhXZzJsVnVDZVZST19nWkxfc0RCMWo4akc3aEtVbGJvTGVTb2pYNGYwSzdlNzB3VVJkd2FvbWdsQkFHWUxiU24yZ0o4cUJTb0h5VEJ5U09CYm5mYWc0OVJfVG1kOEU1aGd1TkF3?oc=5",
+        "published_at": "2026-12-23T01:26:32.000Z",
+        "source": "한국경제TV"
       },
       {
         "category": "경제",
-        "title": "[2026 대한경제 건설대상] 프롭테크 부문 - 이제이엠컴퍼니 - 대한경제",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yTEd4bFZNV3BtQXhoRHhZcmFtRWY1VVBWeUR2UGJVSGpOeHVGR251dnhlakgzVWhORW9Kb29DYTA5M3B1X2NzRzByRXlFREhRRWhramctOFluOWdENmNaVkFWVmtTSk02NUtOMV9IendpM2M3?oc=5",
-        "published_at": "2026-12-22T21:01:51.000Z",
-        "source": "대한경제"
+        "title": "[경제스냅] 신협, 한신대와 '사회연대경제 인재 양성' 협약 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16SmJLV0dzVzhZWl9iZlJJRW5mbU4yV0dfNWdGMmNEZG5tNG5sMFg2NmpMWVVxT0FFVEkySjk1WFhQOWh1RDJYQzlzOGhYb0hLU3NHZjM0MWpUbGPSAWBBVV95cUxNWDBON21DZ2xTVlZvaGRnNlBQZVlibE1OUnp2VXQ4UGhFZFdydXBFV0pzYlpfUTJ2TlI2bkFaaURSa3E2YzJfMzFlRHQ0QTcwOGQ3SEZzUDhkV3ZocTYzelM?oc=5",
+        "published_at": "2026-12-23T04:26:08.000Z",
+        "source": "연합뉴스"
       },
       {
         "category": "경제",
-        "title": "2차 수소경제 기본계획, 실수요·경제성 중심으로 짠다 - 월간수소경제",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhWEpEMzZJcDdlVlVHRmtXckpqcmxJS2htTXlSeFEtLUdOOVFJbldaY09tTnVZNkZDMjhINXZKQWtBeXN5alNvU0ZOelUxZmRONG16NGhQZUtDa3h6UUVSanJaR0oyZw?oc=5",
-        "published_at": "2026-12-22T23:55:00.000Z",
-        "source": "월간수소경제"
+        "title": "한은 노조 \"이재명 정부 경제 독재‥한은 독립성 지킬 것\" - MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RX05xM2JKRU13YkRoX3RmQWZ5RW1VNllFbEZTN3d5TkJZb0Z5X1g5Q3lVOGk3ZEJpRDhIYzFabUhQMUxFdmZzcDJvRTlUVXdlMHJVdHFMYW9vT0YzVWY5M0xKU0RLWG5wRXVYZVk4OVZUazhjNkHSAXZBVV95cUxPOGwxVGFEZExEdGJqZXE4cWxZcVRDTU0yVjE2UnB3VjQya2IwVUxwdW9OeVFrNzMxYmNqemprdlFGeVF6c2lSRlBfTVk5UDVNSUZuLTduNEVhUjFFU3lkZDRpVHl3UkhHdW9oNUxCSlNIcmFOZWp3?oc=5",
+        "published_at": "2026-12-23T01:58:53.000Z",
+        "source": "MBC 뉴스"
       },
       {
         "category": "산업",
-        "title": "산업약사회, 교육 플랫폼 '한국산업약사회 교육원' 오픈 - 데일리팜",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYSzZsYnE2dmhhTEZ4WEhaVWMwU2hUUzdHd19mRU1RdzRIdGctUjg3ZWROUzQwZTZXZXFBVnM2cEpyRGdJYV80RFV0MEVOa3Az?oc=5",
-        "published_at": "2026-12-22T21:00:18.000Z",
-        "source": "데일리팜"
+        "title": "공공기관 20곳 품은 대구경북…산업혁신·인구유출 해법 찾는다(종합) - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Pa2tCRlRhOE5PVldHc18wMk01TlBrSGc0TWgxUll5MW5JdkdIU0t0clp4R0FXOXh2RzFNY0RvQlpBcGpDN1VrR2NsemVaSFlHWjd5WmE0bmtCdzjSAWBBVV95cUxNOVFEbUtRWVhMcEZBS1JJWUZhTUt6UDV1WmJ5TzN4Rk1IRWxoNlR3MmxmYVM4LU4yMjRJWWREbjZWSVc5QzVrUHRBZWhkNlVsM3pzQk9SSmJ2Vnl2eXRQYTQ?oc=5",
+        "published_at": "2026-12-23T05:46:55.000Z",
+        "source": "연합뉴스"
       },
       {
         "category": "산업",
-        "title": "한국산업약사회, 통합 교육 플랫폼 교육원 오픈 - 약사공론",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4UmpmMURRLWVQLUwtZHhPekVMYVpidHVQMGxyYV9IQ2VQNFpsVHM2eWpwcVRmN0NoMlczM3lxU2haNHhGWWg0a1l0MzhLdGdxTVFzMU9qZWhNY254SWNjRHdMM210c21DbmltcQ?oc=5",
-        "published_at": "2026-12-22T22:00:00.000Z",
-        "source": "약사공론"
+        "title": "[속보] 한국은행 세종 이전 추진…산업·기업·수출입은행은 서울 잔류 - 조세금융신문",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUQy1ESkFEVmdWb1YxT0VTVHNseVZNMTMyeWZ1X3hvRUZOcnkteHZwU00wX3Rkd0FPY3l1VVc1bzIxbWtNQTJiWmIwODhCYXZ1QTZVdVJEZzJBSGZJTUMxcQ?oc=5",
+        "published_at": "2026-12-23T01:10:39.000Z",
+        "source": "조세금융신문"
       },
       {
         "category": "글로벌",
-        "title": "日, 1인당 GDP 韓 앞섰지만...세계 경제 비중은 20년 새 3분의 1 - 뉴스핌",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52U3pUS0kxdG1lVnFBOTIwUGk1X0l6VFMwV0QxTVF1SXN1QnBESDNuczAzbzNabWV2S0k2V25pMk4ybzlJTENiQnhIU0hBbHdYUVhiZS1oTV9jd2c3?oc=5",
-        "published_at": "2026-12-22T23:01:00.000Z",
-        "source": "뉴스핌"
+        "title": "올해 OECD 38개국 중 경제성적표 한국 2위 - 세상을 바꾸는 시민언론 민들레",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vNjcxUFh6UjNadVFoQjBlMk5fYjdQckdVdTdOTU1qSWRiSkg5Y1g0SU82b19Bb1FWQklnbkJVQ3dsWUFGLWhCdmdDdXNFdlNCbDdXejhzZGtieUh4SXhpaUxINHN2TDB2cXdnZQ?oc=5",
+        "published_at": "2026-12-23T04:30:00.000Z",
+        "source": "세상을 바꾸는 시민언론 민들레"
       },
       {
         "category": "글로벌",
-        "title": "국제유가, 중동지역 무력충돌 격화 등 영향 3%대 상승 - 포커스온경제",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kbXpkZ0VsM1NFbTFQbWF3MXhjNzktQlYwakFEWHVBbVIyVHRaWGx1NEtzSi1FLUhBZWtXU1U1bHNNR0xBRG5Gdl8tUUpydnFReG45elp3UDZPWF9KM04w?oc=5",
-        "published_at": "2026-12-22T22:22:58.000Z",
-        "source": "포커스온경제"
+        "title": "아메리칸드림 출발점이 달라졌다 - 포춘코리아",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DbWowdGl5QjlzQ2xPZFBrTWFPS01WN1R6b0ZQSGM3TUZsT2EyelctUllDS3FUd0QyMkF4MVBNeDdENmRYSXBKb3FZbnJxNFdEakdzRTUxMjBkcE94a0dBOXJWWUJKU01vNm5xSVp0QnIwQdIBdkFVX3lxTE1vYjhILXU5OGVBY0M0cXdIdGpTSE9sY01FQWFTYklWdnBXSXUzc296S3AwWlMtVEp2Z3NqVGtFYkdfZUZiZzhzaGU5bkFlZEtOcmEzVEtUNnM4QXpoUlA0SFRab0k0TU5xaVVIQ3BucUVhVEplRlE?oc=5",
+        "published_at": "2026-12-23T00:29:34.000Z",
+        "source": "포춘코리아"
       }
     ],
-    "fetched_at": "2026-12-23T00:24:23.142Z",
+    "fetched_at": "2026-12-23T07:09:13.171Z",
     "stale": false
   }
 }
