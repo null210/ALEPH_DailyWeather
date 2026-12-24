@@ -1,78 +1,78 @@
 {
-  "fetched_at": "2026-12-24T02:28:52.299Z",
+  "fetched_at": "2026-12-24T10:09:01.535Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1334.16,
+      "price": 1334.95,
       "previous_close": 1336.89,
-      "change_pct": -0.2,
+      "change_pct": -0.15,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-24T02:28:51.000Z",
+      "market_time": "2026-12-24T10:08:58.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-24T02:28:52.492Z",
+    "fetched_at": "2026-12-24T10:09:01.741Z",
     "stale": false
   },
   "stocks_kr": {
     "data": [
       {
         "symbol": "005380.KS",
-        "price": 331500,
+        "price": 326500,
         "previous_close": 316500,
-        "change_pct": 4.74,
+        "change_pct": 3.16,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-24T02:08:50.000Z",
+        "market_time": "2026-12-24T06:30:05.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/005380.KS?range=1d&interval=1d",
         "name": "현대차"
       },
       {
-        "symbol": "000270.KS",
-        "price": 113800,
-        "previous_close": 109900,
-        "change_pct": 3.55,
+        "symbol": "005930.KS",
+        "price": 183700,
+        "previous_close": 180800,
+        "change_pct": 1.6,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-24T02:08:51.000Z",
+        "market_time": "2026-12-24T06:30:03.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/005930.KS?range=1d&interval=1d",
+        "name": "삼성전자"
+      },
+      {
+        "symbol": "000270.KS",
+        "price": 111500,
+        "previous_close": 109900,
+        "change_pct": 1.46,
+        "currency": "KRW",
+        "exchange": "KSE",
+        "market_time": "2026-12-24T06:30:06.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000270.KS?range=1d&interval=1d",
         "name": "기아"
       },
       {
         "symbol": "035720.KS",
-        "price": 31400,
+        "price": 30900,
         "previous_close": 30700,
-        "change_pct": 2.28,
+        "change_pct": 0.65,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-24T02:08:50.000Z",
+        "market_time": "2026-12-24T06:30:11.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/035720.KS?range=1d&interval=1d",
         "name": "카카오"
       },
       {
-        "symbol": "005930.KS",
-        "price": 182700,
-        "previous_close": 180800,
-        "change_pct": 1.05,
-        "currency": "KRW",
-        "exchange": "KSE",
-        "market_time": "2026-12-24T02:08:51.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/005930.KS?range=1d&interval=1d",
-        "name": "삼성전자"
-      },
-      {
         "symbol": "105560.KS",
-        "price": 143800,
+        "price": 143500,
         "previous_close": 142700,
-        "change_pct": 0.77,
+        "change_pct": 0.56,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-24T02:08:45.000Z",
+        "market_time": "2026-12-24T06:30:23.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/105560.KS?range=1d&interval=1d",
         "name": "KB금융"
       }
     ],
-    "fetched_at": "2026-12-24T02:28:52.657Z",
+    "fetched_at": "2026-12-24T10:09:01.947Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,7 +133,7 @@
         "name": "테슬라"
       }
     ],
-    "fetched_at": "2026-12-24T02:28:52.787Z",
+    "fetched_at": "2026-12-24T10:09:02.061Z",
     "stale": false
   },
   "news": {
@@ -196,6 +196,7 @@
       }
     ],
     "fetched_at": "2026-12-24T02:28:54.293Z",
-    "stale": false
+    "stale": true,
+    "error": "HTTP 429 https://news.google.com/rss/search?q=%EA%B2%BD%EC%A0%9C%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko"
   }
 }
