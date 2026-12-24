@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-24T10:09:01.535Z",
+  "fetched_at": "2026-12-24T17:40:39.865Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1334.95,
+      "price": 1333.28,
       "previous_close": 1336.89,
-      "change_pct": -0.15,
+      "change_pct": -0.27,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-24T10:08:58.000Z",
+      "market_time": "2026-12-24T17:40:34.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-24T10:09:01.741Z",
+    "fetched_at": "2026-12-24T17:40:40.061Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,131 +72,130 @@
         "name": "KB금융"
       }
     ],
-    "fetched_at": "2026-12-24T10:09:01.947Z",
+    "fetched_at": "2026-12-24T17:40:40.164Z",
     "stale": false
   },
   "stocks_us": {
     "data": [
       {
-        "symbol": "NVDA",
-        "price": 140.81,
-        "previous_close": 134.93,
-        "change_pct": 4.36,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-23T21:00:00.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1d&interval=1d",
-        "name": "엔비디아"
-      },
-      {
-        "symbol": "AVGO",
-        "price": 399.65,
-        "previous_close": 388.94,
-        "change_pct": 2.75,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-23T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?range=1d&interval=1d",
-        "name": "브로드컴"
-      },
-      {
-        "symbol": "AMD",
-        "price": 487.62,
-        "previous_close": 475.64,
-        "change_pct": 2.52,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-23T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?range=1d&interval=1d",
-        "name": "AMD"
-      },
-      {
         "symbol": "NFLX",
-        "price": 64.75,
-        "previous_close": 63.2,
-        "change_pct": 2.45,
+        "price": 65.475,
+        "previous_close": 64.75,
+        "change_pct": 1.12,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-23T21:00:00.000Z",
+        "market_time": "2026-12-24T17:40:38.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX?range=1d&interval=1d",
         "name": "넷플릭스"
       },
       {
-        "symbol": "TSLA",
-        "price": 394.02,
-        "previous_close": 392.16,
-        "change_pct": 0.47,
+        "symbol": "GOOGL",
+        "price": 292.45,
+        "previous_close": 289.42,
+        "change_pct": 1.05,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-23T21:00:00.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=1d&interval=1d",
-        "name": "테슬라"
+        "market_time": "2026-12-24T17:40:33.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=1d&interval=1d",
+        "name": "알파벳"
+      },
+      {
+        "symbol": "MSFT",
+        "price": 463.97,
+        "previous_close": 460.21,
+        "change_pct": 0.82,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-24T17:40:34.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=1d&interval=1d",
+        "name": "마이크로소프트"
+      },
+      {
+        "symbol": "NVDA",
+        "price": 141.905,
+        "previous_close": 140.81,
+        "change_pct": 0.78,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-24T17:40:39.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1d&interval=1d",
+        "name": "엔비디아"
+      },
+      {
+        "symbol": "META",
+        "price": 735.75,
+        "previous_close": 730.22,
+        "change_pct": 0.76,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-24T17:40:37.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=1d&interval=1d",
+        "name": "메타"
       }
     ],
-    "fetched_at": "2026-12-24T10:09:02.061Z",
+    "fetched_at": "2026-12-24T17:40:40.256Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "출발증시 2부 - 한국경제TV",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcFI3TnIzdW93SDBiTnhQeHhVVTNPQjNWRFloQnZZU1FCcGsxR0YyOC02LVRjZlJHWkh4djBfS2V0SlZkeEJlMnhBeUYwRGx6Sm9nZE9TZXNnaFpqUm9ncU91YTdMdjJFcTRFYndJejdxZHV2a3Y1M3lnaEVBR3NhdXQ2dG9CcXN4ZXVFTThGYXlRZGVFY3FHVVViV2tkVjZKNFNz?oc=5",
-        "published_at": "2026-12-24T01:26:47.000Z",
-        "source": "한국경제TV"
-      },
-      {
-        "category": "증시",
-        "title": "[3분증시] 뉴욕증시, 동반 상승 마감…다우 5만선 회복 - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BRnlVZDRicmozcUMzc0dHZ09GcEo2eWZPNk50VGRPb0sxREFsMWg5QUcxSU5GYVJlb29pbE9ndjQ5QmlUbGFYTFF2anFHVXhrVlJQaVQ3WTQyblVvNnNwc25OQUxKOEE?oc=5",
-        "published_at": "2026-12-23T23:06:00.000Z",
+        "title": "코스닥 승강제에 사이드카 손질…달라지는 내년 증시 - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DdDRzU0g2bzVOaGh5QjFRd2s5VDlCNkFMdFgzWmdtbGU0ZWtGVE9LVG9jbFdiaVVoUVlkNFRxY3VKOEZ4bVBoeFJXT3lCUW9hNU56d2JPY19NYWplbktpdk9Ta1E2a3c?oc=5",
+        "published_at": "2026-12-24T15:39:00.000Z",
         "source": "연합뉴스TV"
       },
       {
-        "category": "경제",
-        "title": "증평군, 산업의 내일 키우고 지역경제의 선순환 이끌다 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XSVRXbzlYX2M0UE1CMUJYQVpDaUFFZlltUXBwa2Fna2dUMVhObWRyU3dPVjJhdDVVQVFmbFB1UWY2TUx4aXlmUTgzUXR5bTdpLU9KN1UtVXZYNWM?oc=5",
-        "published_at": "2026-12-24T01:16:44.000Z",
+        "category": "증시",
+        "title": "뉴욕증시, 미-중 무역휴전 연장에 상승 출발 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TcmIzaXNNSEZqdEhsSUxib215bXFPQVNoMnM0TFpsR1lWRUxTNjhXcUdSemhYN1Q0dHJzSWhydDhYWS1YOFZmcmw2TWJheXhueGRsdnY5S0JoazTSAWBBVV95cUxOZFVQa2YzMTNFMXVRUl8zYUpfTGVabHRvN2luTG9aSHRJUGVEcWE4UnFCMWEzVjdkSWhBb2ZZSEx5bm44dFV1M0xUNXExV3kxdG54aXpaU1gzR1hHc0FpTE0?oc=5",
+        "published_at": "2026-12-24T14:44:34.000Z",
         "source": "연합뉴스"
       },
       {
         "category": "경제",
-        "title": "[차이나 리포트] 내년 중국경제, 4%대 초중반 성장…수출·첨단산업이 버티고 내수는 숙제 - 오피니언뉴스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXdThJQjlpR0dwb09sLUF2VEZkSHY1UTI1eFloVU55bkxCcy13SE9xUFFudjkzT0twaTFTY08yVEVIaE14RHhfVHdYenhYMTRucmVLWFBabVlkOWU5Qnd0cGhaRU1QSXNrNldTNDA2bG0?oc=5",
-        "published_at": "2026-12-24T02:03:54.000Z",
-        "source": "오피니언뉴스"
+        "title": "\"10년 남았다\" 다급한 경고…한국에 찾아온 마지막 기회 - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XSmsyOEstRjRhcWo5NnBDaGRXNHAwNmU0bUlxRUN1MDJiS0hVdk1WU2xXUExVVUFmT096Y1czQ0JyQy0zcmFYOUZDWFN1YVVSOUpCYm92d1dMQQ?oc=5",
+        "published_at": "2026-12-24T08:44:56.000Z",
+        "source": "한국경제"
+      },
+      {
+        "category": "경제",
+        "title": "재정적 역풍으로 도전에 직면한 선진국 경제 - Deloitte",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0lmRy11UWpXZEJUNzl6X2FFSlF5cERvek9ObVV5LVVnOWp6ZDlacTctcFJHRFBteHRoYXAzX0s5NDl2MHZGV1E4TXc2SWNkRXFhOW4wWkltZk5vcGtyWExYVzlMd1EyUmtNbDlVenJURzhvQkNGY1lvc1pfVWY4bUFUUXk1STBPOGc2ZTV2WGU?oc=5",
+        "published_at": "2026-12-24T14:09:04.000Z",
+        "source": "Deloitte"
       },
       {
         "category": "산업",
-        "title": "[제18회 소방산업대상/한국소방산업기술원장상] 세원엠테크(주), 캠핑용 난로 자동소화 기능 갖춘 CO 가스누설경보기 - 소방방재신문",
-        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1lWWFaczFfRnZmQ21YcXRuR3BNbFI0SVFqdkF0UGVnT3ctSGhWTjY4NnJGZmEwS3FIT2pabXhOdHRZcGhk?oc=5",
-        "published_at": "2026-12-24T00:46:00.000Z",
-        "source": "소방방재신문"
+        "title": "미노익 인텔리전스, 무명탈출 산업플랜트용 AI 오퍼레이터발표 - 로봇신문",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UZ3NfYVZTa3NidE9WY2xuYk00Y1VYenhreFJqeXhuTHJKYUNSUDVnRHFqTnVLQkd0X3dvNFVQZVEycnlNVVFwVmRHRXBENFhYY1kxSmwwWkdUdzAzQ0wzZW9MZzBMV3R6Ry1LUA?oc=5",
+        "published_at": "2026-12-24T15:11:14.000Z",
+        "source": "로봇신문"
       },
       {
         "category": "산업",
-        "title": "증평군, 산업의 내일 키우고 지역경제의 선순환 이끌다 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XSVRXbzlYX2M0UE1CMUJYQVpDaUFFZlltUXBwa2Fna2dUMVhObWRyU3dPVjJhdDVVQVFmbFB1UWY2TUx4aXlmUTgzUXR5bTdpLU9KN1UtVXZYNWM?oc=5",
-        "published_at": "2026-12-24T01:16:44.000Z",
-        "source": "연합뉴스"
+        "title": "“빈약한 이전”…산업 연계 기관 없어 - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tZEtrazV0Wm9zUmRDaU91M3RNeE9yQkJhRHRyT1NvbGdaeEhna28ybEhwaDV5b0p2T3doWFZMUTF1bEt6YVJjVU5qQ1RwUW9GMlBlTHNaZXFQOExzY2JSU29KMmc4QQ?oc=5",
+        "published_at": "2026-12-24T10:11:00.000Z",
+        "source": "KBS 뉴스"
       },
       {
         "category": "글로벌",
-        "title": "[국제 경제 흐름 읽기] 美연준, 가속화 물가추세에 내년초 두차례 추가 금리인상 부각 - 포커스온경제",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGZ3FJX09lcGdEV2cwblZieGROWkdCS1pLajljdHV5NDdIdm9RSjJnaHJ4cHJpdVU5aTdiTGRWNmlZODdxLWZnWU5YWFBKNV96d0NodXI5ZktWYkRnU3Fj?oc=5",
-        "published_at": "2026-12-23T21:43:54.000Z",
-        "source": "포커스온경제"
+        "title": "포항국제불빛축제 평가보고회 개최…안전·흥행·경제효과 성과 점검 - 데일리대구경북뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xLWMtZjlGWUxSbzYzNmtjY2E3R1dURUtmUTdCNkR2YmVta1JXR2JudFZQd3VCUWNrY085aWdVbU1aU05ZbDVpQ2FvckM4OXpEaUlaQjFxUmtZb2JZMUx4N1NPVzUwdw?oc=5",
+        "published_at": "2026-12-24T05:59:30.000Z",
+        "source": "데일리대구경북뉴스"
       },
       {
         "category": "글로벌",
-        "title": "美中 무역 휴전 6개월 연장…\"불필요한 경제 혼란 피해\" - 신아일보",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aaFdDaDVLV2hHWjRwellIeTFjMTFpZmRuQ2xNcmZKWktqdlR5UFpjclYtZDRaaFlLVVpicXNzZFY2Wk43MURrQm91dWM1VXRkWWllaFFZVU5wNG16OFJmeTBkQjNBbGV4SmdVSHpJOVo?oc=5",
-        "published_at": "2026-12-23T23:42:00.000Z",
-        "source": "신아일보"
+        "title": "AI 투자·전쟁·금리... 2027년 세계 경제를 뒤흔들 3가지 변수 [경제맥락] - YTN",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WdnZwdzFnTW1nQUlhRHplampIREM3V0NucDFpTzgtNzNzU21EYXN3Yk9McXN0cnNfM0F5UTZEcjB5dFI1NHk2VWgwVnE2SFFxQ0gyekdFeVFlbU5KVXc?oc=5",
+        "published_at": "2026-12-24T08:55:00.000Z",
+        "source": "YTN"
       }
     ],
-    "fetched_at": "2026-12-24T02:28:54.293Z",
-    "stale": true,
-    "error": "HTTP 429 https://news.google.com/rss/search?q=%EA%B2%BD%EC%A0%9C%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko"
+    "fetched_at": "2026-12-24T17:40:41.638Z",
+    "stale": false
   }
 }
