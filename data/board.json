@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-25T17:40:10.626Z",
+  "fetched_at": "2026-12-25T22:46:38.651Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1342.14,
+      "price": 1332.78,
       "previous_close": 1332.98,
-      "change_pct": 0.69,
+      "change_pct": -0.02,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-25T15:53:03.000Z",
+      "market_time": "2026-12-25T21:55:45.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-25T17:40:10.728Z",
+    "fetched_at": "2026-12-25T22:46:38.788Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "KB금융"
       }
     ],
-    "fetched_at": "2026-12-25T17:40:10.832Z",
+    "fetched_at": "2026-12-25T22:46:38.952Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,69 +133,69 @@
         "name": "메타"
       }
     ],
-    "fetched_at": "2026-12-25T17:40:10.915Z",
+    "fetched_at": "2026-12-25T22:46:39.055Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5",
-        "published_at": "2026-12-25T00:21:00.000Z",
-        "source": "연합뉴스TV"
+        "title": "5만선 다시 넘보는 대만 증시…2027년 기회는 AI 서버 세대교체에 [세계투자지도] - 에너지경제신문",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tenVXQ1V4RVZlTUxqWkZMVnpNMldrenZsV25rUzJ6QlFiejRQd01iNENRWGVULUtFZEZOOE53WWxjaGFFTmdVUjZkY1VUVk0tNWtCOHJQOE1oVzQ?oc=5",
+        "published_at": "2026-12-25T20:00:00.000Z",
+        "source": "에너지경제신문"
       },
       {
         "category": "증시",
-        "title": "[증시 심층분석] 2026년 한국 증시 10대 뉴스와 2027년의 5대 구조개혁 과제 - 강릉뉴스",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44SnFycVg5a1VEeFZzMGdTbGlPbG5rbVBIZ0xqM1pQejhLWk5nc3dWYk9pYlAyQlBGb2x4S3dfM3hQTW5hRnc4c3BDcms0U0ZGdlNEa0d4T3hjalhGdVpuNlJTQ09vV0hoaW1sd1R6UQ?oc=5",
-        "published_at": "2026-12-25T17:13:08.000Z",
-        "source": "강릉뉴스"
-      },
-      {
-        "category": "경제",
-        "title": "인민일보, 中 성장세 양호, '경제 한겨울론은 독감 바이러스' 반박 - 뉴스핌",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rVWJUNTRibDZlMmdDNi1uT1oxX3VoQnRiMkRxMXZzR1NySHpPdGpMaHBpT2R5M3FHdnp1c1EwX19TWUh1anQ2XzJNNTJ0VDZUajAzU0g3NmJzYVVY?oc=5",
-        "published_at": "2026-12-25T11:20:00.000Z",
-        "source": "뉴스핌"
-      },
-      {
-        "category": "경제",
-        "title": "놔두면 인류 멸망? 규제하면 경제 공황?...AI 어쩌나 - YTN",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DMmlxOVIzMGY5NmNCbjlSM1NDVlh4bWs1VmluWWI2YWtBQ2FQeHJLbmNVc2pZcGM1bGZRaTZzUm8tbnZOS1FPWFhEZHlreHE5dkhBeC1FcDV6ZV9aMTQtUTB6MGlnTXNYb0NzWkQ1UjBRZzlEclE?oc=5",
-        "published_at": "2026-12-25T15:20:00.000Z",
+        "title": "연말연시 뉴욕 증시에 산타가 올까요...뉴욕증권거래소 르포 - YTN",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yeW9aUGFqbHlvTklidTBQOW83Q0hZNVdoaWoyckxieHRMLXoxejJObE5vUlc5a3hqT3BIaVpoSjYyQnRQN3hBei03Wkd3b1pxd2FnenlReDNYUjhlaVRDMUNvYnRFWHJXZXdQc3ZaTnpPbmtmdWc?oc=5",
+        "published_at": "2026-12-25T16:34:00.000Z",
         "source": "YTN"
       },
       {
-        "category": "산업",
-        "title": "안성산업진흥원, ‘2026 안성 전략산업 성장 포럼’ 성료 > 뉴스 - 더코리아",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45MzJQSm54c2NOTEs1R0tVTW9sZVRDRWtfbXFmd2U1bWVxaTBzMmN4SVMzMnF2NFFZXzZlQmVweHp1SHo2VEpWenNZTQ?oc=5",
-        "published_at": "2026-12-25T12:56:39.000Z",
-        "source": "더코리아"
+        "category": "경제",
+        "title": "다카이치 수상, 예산안 \"경제성장을 실현해 재정 지속가능성을 확실하게\" - NHKニュース",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13NTEtc2RxSEZtUVpxUWVvN3ZwT3N2U0tCOUNoVHBnNkxzUVhSTWkzRktCTm5rTWN2VnBCRjVMc29FRm9jVUxITHF4c2N2WHRpc3k1Y2p3dmFfcGlUeC1HUzhjUHI?oc=5",
+        "published_at": "2026-12-25T19:36:08.000Z",
+        "source": "NHKニュース"
+      },
+      {
+        "category": "경제",
+        "title": "北, 양강도 삼수군 경공업공장·종합봉사소 준공 - SPN 서울평양뉴스",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40WFZpZXhJV1d5YU9OcDh5TTJveEQzdkVqRVhJcmZMd2F1eldLNW1yaWtnRXFfbWVOWlVnWGE2QTR5dmp6SnhkNmVCMTF2cUdWTXJzcWRtVDk1dXpKOXRDMzlqRVV5TDJHdlNB?oc=5",
+        "published_at": "2026-12-25T22:20:32.000Z",
+        "source": "SPN 서울평양뉴스"
       },
       {
         "category": "산업",
-        "title": "칠곡군, 전략산업 육성방안 수립 지원사업 성과와 추진 방향 공유 - 매일일보",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZbEFyeHJPZ2NKTGE3TTI4Znhub3ZkZDJlS2JEMThoMTdCUmwyM3BJUHI0amRaY1ZrdGpjbnJGSXpwVEE5Y3U1YTQ4RmpKLW1tMmx1UXJGWm8zVW5EZTEwVDBzTTI?oc=5",
-        "published_at": "2026-12-25T12:30:22.000Z",
-        "source": "매일일보"
+        "title": "로봇이 일하는 산업도시…지역 노동자 미래는? - 울산저널i",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92YzZseWk5eXdqWXFZY1FjcDJMaldPU3hMUnQ4ekE3SUhjNkhiMUdzRmdxbDZnSmNqX3JKMXFab2JvMUNqYTRDVzhWQ0t2UVlHc3lWLWVBN1diWVgzMm5jdjRRekpKd0Roc1JObUlKNnRuMXc?oc=5",
+        "published_at": "2026-12-25T14:34:07.000Z",
+        "source": "울산저널i"
+      },
+      {
+        "category": "산업",
+        "title": "北, 양강도 삼수군 경공업공장·종합봉사소 준공 - SPN 서울평양뉴스",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40WFZpZXhJV1d5YU9OcDh5TTJveEQzdkVqRVhJcmZMd2F1eldLNW1yaWtnRXFfbWVOWlVnWGE2QTR5dmp6SnhkNmVCMTF2cUdWTXJzcWRtVDk1dXpKOXRDMzlqRVV5TDJHdlNB?oc=5",
+        "published_at": "2026-12-25T22:20:32.000Z",
+        "source": "SPN 서울평양뉴스"
       },
       {
         "category": "글로벌",
-        "title": "트럼프·시진핑, 미·중 무역 휴전 6개월 연장 - 포춘코리아",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sTTdlc0Z1ckFYMnZiYTl6UW9qbGhCZ01qQ3V2SzEtZldXM0g1d2NTdUJQdU95U3FKSE9neWdvZU10QjQ0VHlNOEgtTnUtMVQ0QTR4ajhXQ2lyeGxnNE80WGFEdE1sdXZfNG9sYWFBVWFhd9IBdkFVX3lxTE9zZE5DenRuSEZNVHpsX3ktRGRzekY1TlNweV9leXEydl9neVVPb2xwMDBsbjhKNVJPMVBhRnd0Zjk3MEc2ZFJQck9lX0NiVkZWNnFlaFNQTzNGUjRTRkgwekEzU0ZSSVN2OW9nRlhEOXotRmdNZ2c?oc=5",
-        "published_at": "2026-12-25T03:23:02.000Z",
-        "source": "포춘코리아"
+        "title": "[경제 포커스] 물가 높이는 반도체, 전 세계 금리 변수로 부상 - Chosunbiz",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzZEZTl4TXM0ZU0ydl8xSU1pWWMyTEdKSGwzSWxHbC00b1BreFFPdlhoUkN5N3I0bVJJblRjQkdFSmJzS2hqTnowVkZtZFBfMWtjejZrYXQyWEhENmpyOFJNcTdDaWwzdVBwR1g3aWJCODgtOWItOEVoWDk0ellQcnIwc2NWUdIBmgFBVV95cUxPNVBZZHp1dmVRVjJKMVRhUVR4N3RiMm5LTFM0cWU1VDNLVnA3UDZLbWJxanZoaVVmdWRoY19DbjE2cWMyZUpHUTVUSk9wZjl4UFlndkVGaVZ0RFc2UWhoLWdwdTZUSVh5QWdQZVFkamJBUEFSUkZWSGpGMVFkRUV0bEMyNkxZRjNvZVBwSzVwaHRNZm5HalBXZl9n?oc=5",
+        "published_at": "2026-12-25T21:00:00.000Z",
+        "source": "Chosunbiz"
       },
       {
         "category": "글로벌",
-        "title": "中, 美 반도체법 겨냥 \"외부 압박은 기술 혁신의 디딤돌 될 것\" - 한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52ZnVBU1Z0UkU0Q3RQcnh6VTltcUl5REZVdWhpbHcxb1c4dXFHRkZJVHQ4bjFJQ1h6cGJ0MktlczVNUDhjRHBLbWg3azVnNnBCYnBUTVlFOVE3UQ?oc=5",
-        "published_at": "2026-12-25T10:44:59.000Z",
-        "source": "한국경제"
+        "title": "中, 美반도체법에 \"단호히 반격\" 거듭 경고(종합2보) - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zUTkxMmFCZ3c2MUNsWjRKOFBMYWc1X1d5ODZSOEx3X0pLNDBpbnJOdW9ib3NDNEJpcUs3XzB0V3FUUHE1UnI5ZFhibVJ5YjU5MGp4NjRLR2VNTWfSAWBBVV95cUxPeFhxQ0lsX1lBMll0cFpuNDdQZHBXMUlHZFI1YjdqYVBSX1lVUHRwaDBIaGRCc0U5YjZtSnFLRnNFZUt0ZUQyOFoxUHZiZG80czZBaUdmS2ttekNxZkg0Z1U?oc=5",
+        "published_at": "2026-12-25T12:41:23.000Z",
+        "source": "연합뉴스"
       }
     ],
-    "fetched_at": "2026-12-25T17:40:12.324Z",
+    "fetched_at": "2026-12-25T22:46:40.472Z",
     "stale": false
   }
 }
