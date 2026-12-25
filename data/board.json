@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-25T10:18:15.337Z",
+  "fetched_at": "2026-12-25T17:40:10.626Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1333.86,
+      "price": 1342.14,
       "previous_close": 1332.98,
-      "change_pct": 0.07,
+      "change_pct": 0.69,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-25T10:14:55.000Z",
+      "market_time": "2026-12-25T15:53:03.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-25T10:18:15.533Z",
+    "fetched_at": "2026-12-25T17:40:10.728Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "KB금융"
       }
     ],
-    "fetched_at": "2026-12-25T10:18:15.688Z",
+    "fetched_at": "2026-12-25T17:40:10.832Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,18 +133,11 @@
         "name": "메타"
       }
     ],
-    "fetched_at": "2026-12-25T10:18:15.832Z",
+    "fetched_at": "2026-12-25T17:40:10.915Z",
     "stale": false
   },
   "news": {
     "data": [
-      {
-        "category": "증시",
-        "title": "[도쿄증시-마감] 美 반도체 수출 규제 강화 우려 속 약보합 - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlTTJEdjN1Vi14XzVGb1g5VTVPNkRjdC1KenJJRjBrUXhDRjdLUGZ0bWtuaWxCNnNpMXUzbmMwekZaTDItTlR4MFJKUnc3X3VqUmlhbVFwRGxmRmZKTFVmRDljQUV0NC1VRU9UUm56UlI?oc=5",
-        "published_at": "2026-12-25T08:42:55.000Z",
-        "source": "연합인포맥스"
-      },
       {
         "category": "증시",
         "title": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 - 연합뉴스TV",
@@ -153,32 +146,39 @@
         "source": "연합뉴스TV"
       },
       {
-        "category": "경제",
-        "title": "최원용 평택시장, 평택시 지역경제 활성화 드라이브 - 인천일보",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsYVZlT2Y5WFF0enlqTzFJY1VrOW5iUzRHSUhzOWJmLXhUZlpTZnNmYmtzbDhiQ1lMYXFoUm1aTzlHRlZLU0FnQVI3NFB1aU85cWFWVHlwaUNrbFQ3WmoyaHQyd2kyaW9yYUVZTmVzTQ?oc=5",
-        "published_at": "2026-12-25T08:05:00.000Z",
-        "source": "인천일보"
+        "category": "증시",
+        "title": "[증시 심층분석] 2026년 한국 증시 10대 뉴스와 2027년의 5대 구조개혁 과제 - 강릉뉴스",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44SnFycVg5a1VEeFZzMGdTbGlPbG5rbVBIZ0xqM1pQejhLWk5nc3dWYk9pYlAyQlBGb2x4S3dfM3hQTW5hRnc4c3BDcms0U0ZGdlNEa0d4T3hjalhGdVpuNlJTQ09vV0hoaW1sd1R6UQ?oc=5",
+        "published_at": "2026-12-25T17:13:08.000Z",
+        "source": "강릉뉴스"
       },
       {
         "category": "경제",
-        "title": "“꽃나무 다시 피기를”..경제자유구역 지정된 동곡리의 기대와 걱정 - 당진신문",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wSTI4b1NQejZYajNrSXZYSl9xeEVSbFN1a3g5Ulc3ejRBN1htRWFTZ3Z1WEdUQUY0N281a3dvMThyeDNnOW5uU1ZFU3BFNk9UZnREbjVCb01aRE1RQnpMYjgyeXBzWUkx?oc=5",
-        "published_at": "2026-12-25T06:00:00.000Z",
-        "source": "당진신문"
+        "title": "인민일보, 中 성장세 양호, '경제 한겨울론은 독감 바이러스' 반박 - 뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rVWJUNTRibDZlMmdDNi1uT1oxX3VoQnRiMkRxMXZzR1NySHpPdGpMaHBpT2R5M3FHdnp1c1EwX19TWUh1anQ2XzJNNTJ0VDZUajAzU0g3NmJzYVVY?oc=5",
+        "published_at": "2026-12-25T11:20:00.000Z",
+        "source": "뉴스핌"
+      },
+      {
+        "category": "경제",
+        "title": "놔두면 인류 멸망? 규제하면 경제 공황?...AI 어쩌나 - YTN",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DMmlxOVIzMGY5NmNCbjlSM1NDVlh4bWs1VmluWWI2YWtBQ2FQeHJLbmNVc2pZcGM1bGZRaTZzUm8tbnZOS1FPWFhEZHlreHE5dkhBeC1FcDV6ZV9aMTQtUTB6MGlnTXNYb0NzWkQ1UjBRZzlEclE?oc=5",
+        "published_at": "2026-12-25T15:20:00.000Z",
+        "source": "YTN"
       },
       {
         "category": "산업",
-        "title": "추미애 경기도정 출범 6개월…42조원 예산 확정·첨단산업 기반 확충 - 전자신문",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Vc21GM3gtYzNmNEdzMXVObzdHZnVhOWxJX21INHEwMWdsenl6cmlpbU4ycGJua01FdFBSSUowZUtEN3R0dUJBcVVHelJ5UQ?oc=5",
-        "published_at": "2026-12-25T07:39:25.000Z",
-        "source": "전자신문"
-      },
-      {
-        "category": "산업",
-        "title": "거창 치유산업, 1인당 최대 150만 원 교육비 지원 > 뉴스 - 더코리아",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TcXVpaE5fUUpiOVhjcjJDU0xrV20yMnZmUWlDMnhhT0FYWjdGRnVCc0lzZVFmMFNZMXhxaXg5dXJVRmVua2M1YU83VQ?oc=5",
-        "published_at": "2026-12-25T05:33:11.000Z",
+        "title": "안성산업진흥원, ‘2026 안성 전략산업 성장 포럼’ 성료 > 뉴스 - 더코리아",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45MzJQSm54c2NOTEs1R0tVTW9sZVRDRWtfbXFmd2U1bWVxaTBzMmN4SVMzMnF2NFFZXzZlQmVweHp1SHo2VEpWenNZTQ?oc=5",
+        "published_at": "2026-12-25T12:56:39.000Z",
         "source": "더코리아"
+      },
+      {
+        "category": "산업",
+        "title": "칠곡군, 전략산업 육성방안 수립 지원사업 성과와 추진 방향 공유 - 매일일보",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZbEFyeHJPZ2NKTGE3TTI4Znhub3ZkZDJlS2JEMThoMTdCUmwyM3BJUHI0amRaY1ZrdGpjbnJGSXpwVEE5Y3U1YTQ4RmpKLW1tMmx1UXJGWm8zVW5EZTEwVDBzTTI?oc=5",
+        "published_at": "2026-12-25T12:30:22.000Z",
+        "source": "매일일보"
       },
       {
         "category": "글로벌",
@@ -189,13 +189,13 @@
       },
       {
         "category": "글로벌",
-        "title": "베트남통신사 선정 2026년 10대 국제 이슈 - Thông tấn xã Việt Nam (TTXVN)",
-        "link": "https://news.google.com/rss/articles/CBMimARBVV95cUxOWEVDQnREc2lUX1dEd0lZMUhtOUM2QnpXRHR1NHdVT0M2T2JQSF96SEtwZTVpS21WMWt4bFM0TG96eWpsTjVqRXR4b3pnSEV3alhlMk1VOU5PckhlMHhtUWpNM0lteEgteC04d0hxS0dHTS0xbVBhZ3VUdUthekE2VXFNWUF4enk1LXAxUW4ydHJjYjktUFAwOE1nWnlzMHhLN2s0S3JyZG5NMmpwc3I4Tk1PSW1zeVhnang0Um5FV1M4RGR3WkxhS0RUYnNRWWxlc2pUa1VkRW44R2UzU1dsWnhWNlJ6ejFGa0FTLTlDT0FkM1NlSmVMd1VLM1JDdWR2RW5Gb2FOMl9qbHFuZG1WbGFDNVNYbVBjNklpMFZPOEtPWWkzUzlqOVlaaF93SXFmYThOMGREd1cxaG9nUEZOSW03ZXJMTGJxR0VHeDNyNmRSTmIwWjJmMzQzQm1rZnk2WU1Jald6UklBZFRIUkh0dEk1VUVPMHc3R2FINFpuQUZRNEJhMTgtRWZFZ19aV29mbE5VM0g3cFR3Q3dqNXNMTjFZb3R5ZTZYTmtYb2dVVXFESVRuTjRZY3NLT1F0MTRPZWhaZGM5N3BPdmhCR1RSR0RMUlFhVFh2QWgtT0ZDTWQxUW5HNi0yRE92eE9uQUNzVWVQM1ZhRkQ3eE5BWTZHN3JfcUFvNjQzczBVdnByOGNsTHAxdTMwRA?oc=5",
-        "published_at": "2026-12-25T02:03:30.000Z",
-        "source": "Thông tấn xã Việt Nam (TTXVN)"
+        "title": "中, 美 반도체법 겨냥 \"외부 압박은 기술 혁신의 디딤돌 될 것\" - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52ZnVBU1Z0UkU0Q3RQcnh6VTltcUl5REZVdWhpbHcxb1c4dXFHRkZJVHQ4bjFJQ1h6cGJ0MktlczVNUDhjRHBLbWg3azVnNnBCYnBUTVlFOVE3UQ?oc=5",
+        "published_at": "2026-12-25T10:44:59.000Z",
+        "source": "한국경제"
       }
     ],
-    "fetched_at": "2026-12-25T10:18:17.350Z",
+    "fetched_at": "2026-12-25T17:40:12.324Z",
     "stale": false
   }
 }
