@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-24T22:46:25.509Z",
+  "fetched_at": "2026-12-25T03:00:28.906Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1332.98,
-      "previous_close": 1336.89,
-      "change_pct": -0.29,
+      "price": 1333.56,
+      "previous_close": 1332.98,
+      "change_pct": 0.04,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-24T22:34:36.000Z",
+      "market_time": "2026-12-25T02:55:34.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-24T22:46:25.625Z",
+    "fetched_at": "2026-12-25T03:00:29.023Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "KB금융"
       }
     ],
-    "fetched_at": "2026-12-24T22:46:25.738Z",
+    "fetched_at": "2026-12-25T03:00:29.127Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,7 +133,7 @@
         "name": "메타"
       }
     ],
-    "fetched_at": "2026-12-24T22:46:25.807Z",
+    "fetched_at": "2026-12-25T03:00:29.275Z",
     "stale": false
   },
   "news": {
@@ -147,10 +147,10 @@
       },
       {
         "category": "증시",
-        "title": "뉴욕증시, 일제히 상승 마감‥반도체주 상승폭 반납 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Qekl3MDd4cnZvZ0ctVnE5SlVRa01wNmk3Q2NreXJiTEFYcHEtZ0pSeHhndVRpTEN3SUdvOXQ5RTlENVlGeEZwcXdaeXFyMkpQTVpTQl9ySFhHZ1NUR2VZT0hiWWUtVk0zdnVsTnNvblZIQzJ3c2fSAXZBVV95cUxNZ2stSEpRa2RSQld5ZFp4UlZPN1BJOU03WDRBd3c2YWc1VUN3d3pndXhOQ3gxeU93WkdNYjBQMkV1OHpERjhISmdtYlJJN1lOSjAyTGxqVGxlb2VXQlV1MXlJM2w3NkhwM0pmRFpWS1NxQ3A2blFR?oc=5",
-        "published_at": "2026-12-24T22:31:19.000Z",
-        "source": "MBC 뉴스"
+        "title": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감 - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5",
+        "published_at": "2026-12-25T00:21:00.000Z",
+        "source": "연합뉴스TV"
       },
       {
         "category": "경제",
@@ -161,24 +161,24 @@
       },
       {
         "category": "경제",
-        "title": "\"10년 남았다\" 다급한 경고…한국에 찾아온 마지막 기회 - 한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XSmsyOEstRjRhcWo5NnBDaGRXNHAwNmU0bUlxRUN1MDJiS0hVdk1WU2xXUExVVUFmT096Y1czQ0JyQy0zcmFYOUZDWFN1YVVSOUpCYm92d1dMQQ?oc=5",
-        "published_at": "2026-12-24T08:44:56.000Z",
-        "source": "한국경제"
+        "title": "의성군, 경북도 지역경제 활성화 평가 ‘최우수’ - www.hidomin.com",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMkEzQ1Q4X1ZzNUJUX3BZaURBelJOVXpEUHdFYjFsOFpLWFFrcEM3Rl9lWTRSeENSUXJSSW85Wm1KWkVVY3JrLWhFNHJ0WlJtRk5FZGtfN2JQN1ZVX3V5ZzJFem85VUljcmc?oc=5",
+        "published_at": "2026-12-25T00:36:19.000Z",
+        "source": "www.hidomin.com"
       },
       {
         "category": "산업",
-        "title": "삼성패션연구소, 2026년 패션 산업 10대 이슈 발표, 올해 키워드는 익숙한 재료로 새로운 가치를 만드는 ‘ALCHEMISTS(연금술사)’ - 삼성물산 뉴스룸",
-        "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPTE5hSmV4bFZnRXpEbmg1MjZIbWUtR0Z2TGU2bDZ3cEpfUE1BQThxcUF5M1V0SGl5UVhzbkxJQWl2VkZ2ZElmQk4xWWlMbzRsZmNXN0pUakh4Yk9uM3lPNVo0aW12QUVNNk9XMFkxcjhkZEtvaWtpVVJ6cjhxN0oxamZKTXJaQkR3OHJPa2NKc1UwUzJ4MU9KN2NMUW16NnhZaXktYlRZZm8xQ2lMZ09xRXVNdkpuRWE1UkhRUVlwazdKdngtdGo5WU5mcXJoVFBUdGJvQXpqUjBDaGJ2VkdsOTVGcWZfT1dMNEk5Y2t0eTUtcDJnS0VfMG4yX29kbGZaZjA3MUFqWXV0cTBXVml3RTJxZFkxVkhEdkVyb2lGbE80XzdiTkVXcDZ5dkJlM0ZQS29Qa19vXzJ3RUhZVHBoaVkzQzIzejVtZkt5N1JIS2tXOVJQQVd2WjE0bUg5THIzMkNicTlQZUlFMXJGNWFzeUllRGVVV2VER0I1WmZfckttdWpFMHFtcXZVRVRQOHdFbV9vY3MyZjBNM2g4OWtxd1g4WkE0TWVQQXdqOHJMM0pHSGY1ZXZF?oc=5",
-        "published_at": "2026-12-24T18:23:15.000Z",
-        "source": "삼성물산 뉴스룸"
+        "title": "“빈약한 이전”…산업 연계 기관 없어 - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rNTlXcDRRaXQxRkowOVQ1NDI3eGFGRlBkQms4dEhZTTU5dmJ6NFdtOThRNzJ4SFRDMjFhT2FvUm9kUVp5WnpmX3lMYXhodnU4VGFOUzRkd2FRLWs2TGZfZldlZlV6dw?oc=5",
+        "published_at": "2026-12-25T00:09:00.000Z",
+        "source": "KBS 뉴스"
       },
       {
         "category": "산업",
-        "title": "미노익 인텔리전스, 무명탈출 산업플랜트용 AI 오퍼레이터발표 - 로봇신문",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UZ3NfYVZTa3NidE9WY2xuYk00Y1VYenhreFJqeXhuTHJKYUNSUDVnRHFqTnVLQkd0X3dvNFVQZVEycnlNVVFwVmRHRXBENFhYY1kxSmwwWkdUdzAzQ0wzZW9MZzBMV3R6Ry1LUA?oc=5",
-        "published_at": "2026-12-24T15:11:14.000Z",
-        "source": "로봇신문"
+        "title": "다 쓴 전기차 배터리는 어디로 갈까···커지는 배터리 순환산업 - 시사저널e",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4TlloNVYwTWViUjI2dmx6eUhHUV84V3NlcmR0cjFBSm1RY2tBOG8zdWdvd3AwcHAyMGsxaUFVWXE0cUJ3SUI1TFMxZTNla054Q2tacFlLNDNXcXllNlI3OWxIRFhUcU1COG5wNVVxUUctZ9IBdkFVX3lxTE9SdjhKTUZYQmFMUFBMbXljTHI0OGFZaXROck1qaUlQN2x6ZklreDFRbTlRbTVvdndzSS12RllBZzJXb3dnc1RHam42WTRJcHJxNGtTV3RYaktEa1ZySmFYNGszV004MkhnaFVZUHFndVNYbjR3OHc?oc=5",
+        "published_at": "2026-12-25T00:45:00.000Z",
+        "source": "시사저널e"
       },
       {
         "category": "글로벌",
@@ -189,13 +189,13 @@
       },
       {
         "category": "글로벌",
-        "title": "권력은 제국을 세웠고, 경제는 세계의 질서를 바꾸었다 - 대학지성 In&Out",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1raVlVOEVycGN5b2pXZDdaNXRHQmFMbnFPQV9KcjlOOUQ5YzZmX2VPTFk0UnpydG1KNHc4R0VaaXpHdnFvS1JjNlNwaWI3ck8wYkttV3BtY2lEWEJFNjFOVmpBUXBJTmFGR1NqeA?oc=5",
-        "published_at": "2026-12-24T15:55:02.000Z",
-        "source": "대학지성 In&Out"
+        "title": "日, 경제안보 지침에 ‘JC-STAR’ 반영…4월 축전지 인증 의무화 - https://www.sisaworld.kr/",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HWkZydVdsc1pQZUZBOWk5Q1k1THNaNWRFblJPTEdWTV9SQUZGcHZpSnFmbGtOdXVtSUtpakxIeEhHTlI1X18tdDJzN1BmeDlOR2FEQmlSVzBKb3Z6MzVKbmFUTzhucE5wanc?oc=5",
+        "published_at": "2026-12-25T01:01:04.000Z",
+        "source": "https://www.sisaworld.kr/"
       }
     ],
-    "fetched_at": "2026-12-24T22:46:27.213Z",
+    "fetched_at": "2026-12-25T03:00:30.703Z",
     "stale": false
   }
 }
