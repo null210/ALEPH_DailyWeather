@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-25T03:00:28.906Z",
+  "fetched_at": "2026-12-25T10:18:15.337Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1333.56,
+      "price": 1333.86,
       "previous_close": 1332.98,
-      "change_pct": 0.04,
+      "change_pct": 0.07,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-25T02:55:34.000Z",
+      "market_time": "2026-12-25T10:14:55.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-25T03:00:29.023Z",
+    "fetched_at": "2026-12-25T10:18:15.533Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "KB금융"
       }
     ],
-    "fetched_at": "2026-12-25T03:00:29.127Z",
+    "fetched_at": "2026-12-25T10:18:15.688Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,17 +133,17 @@
         "name": "메타"
       }
     ],
-    "fetched_at": "2026-12-25T03:00:29.275Z",
+    "fetched_at": "2026-12-25T10:18:15.832Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합) - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMlF3MjJiZUxqc2JDMmZoRnJkejJqRVEtNmRzX3BkQWF5ZW5IRGxFbzNod1M3RG5sWlliMDFPN21CMUJkamNEenVxcW40UXQybkl4eFR1NkFsekXSAWBBVV95cUxNeEY0aE5LcXc5RGpDck4wREhlSnFGb3Axdk9ENEd3cFRST1RzUnpRQjFkZHN2alhhTEVDVURDZC1kT1FiRldoMG5HX3h3RnJ6c0htRm9DcWNLd3pwbGlRYm4?oc=5",
-        "published_at": "2026-12-24T19:29:27.000Z",
-        "source": "연합뉴스"
+        "title": "[도쿄증시-마감] 美 반도체 수출 규제 강화 우려 속 약보합 - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlTTJEdjN1Vi14XzVGb1g5VTVPNkRjdC1KenJJRjBrUXhDRjdLUGZ0bWtuaWxCNnNpMXUzbmMwekZaTDItTlR4MFJKUnc3X3VqUmlhbVFwRGxmRmZKTFVmRDljQUV0NC1VRU9UUm56UlI?oc=5",
+        "published_at": "2026-12-25T08:42:55.000Z",
+        "source": "연합인포맥스"
       },
       {
         "category": "증시",
@@ -154,48 +154,48 @@
       },
       {
         "category": "경제",
-        "title": "(설명) 매일경제(온라인), \"국가자격시험 'AI 부정 의심' 8,901명, 관세사 수석도 수사의뢰\" 기사 관련 - 대한민국 정책브리핑",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3FOUUphUGFUck92V240MFBpS0ZqSTFseDQyUVVMc3hCU0p6blEwSk8tT1N2V2hoZlJkUHNMNzFiQkxvT3FoVGRNQ3JmRlpwSkpFcS1IOTZnR0RvTlVIMnVQWDRvSDd5NXVXX0x6VHlJTEh4YlhaVU02eHRpV3RfWUcwdFhvUmVHQVBR?oc=5",
-        "published_at": "2026-12-24T15:13:09.000Z",
-        "source": "대한민국 정책브리핑"
+        "title": "최원용 평택시장, 평택시 지역경제 활성화 드라이브 - 인천일보",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsYVZlT2Y5WFF0enlqTzFJY1VrOW5iUzRHSUhzOWJmLXhUZlpTZnNmYmtzbDhiQ1lMYXFoUm1aTzlHRlZLU0FnQVI3NFB1aU85cWFWVHlwaUNrbFQ3WmoyaHQyd2kyaW9yYUVZTmVzTQ?oc=5",
+        "published_at": "2026-12-25T08:05:00.000Z",
+        "source": "인천일보"
       },
       {
         "category": "경제",
-        "title": "의성군, 경북도 지역경제 활성화 평가 ‘최우수’ - www.hidomin.com",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMkEzQ1Q4X1ZzNUJUX3BZaURBelJOVXpEUHdFYjFsOFpLWFFrcEM3Rl9lWTRSeENSUXJSSW85Wm1KWkVVY3JrLWhFNHJ0WlJtRk5FZGtfN2JQN1ZVX3V5ZzJFem85VUljcmc?oc=5",
-        "published_at": "2026-12-25T00:36:19.000Z",
-        "source": "www.hidomin.com"
+        "title": "“꽃나무 다시 피기를”..경제자유구역 지정된 동곡리의 기대와 걱정 - 당진신문",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wSTI4b1NQejZYajNrSXZYSl9xeEVSbFN1a3g5Ulc3ejRBN1htRWFTZ3Z1WEdUQUY0N281a3dvMThyeDNnOW5uU1ZFU3BFNk9UZnREbjVCb01aRE1RQnpMYjgyeXBzWUkx?oc=5",
+        "published_at": "2026-12-25T06:00:00.000Z",
+        "source": "당진신문"
       },
       {
         "category": "산업",
-        "title": "“빈약한 이전”…산업 연계 기관 없어 - KBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rNTlXcDRRaXQxRkowOVQ1NDI3eGFGRlBkQms4dEhZTTU5dmJ6NFdtOThRNzJ4SFRDMjFhT2FvUm9kUVp5WnpmX3lMYXhodnU4VGFOUzRkd2FRLWs2TGZfZldlZlV6dw?oc=5",
-        "published_at": "2026-12-25T00:09:00.000Z",
-        "source": "KBS 뉴스"
+        "title": "추미애 경기도정 출범 6개월…42조원 예산 확정·첨단산업 기반 확충 - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Vc21GM3gtYzNmNEdzMXVObzdHZnVhOWxJX21INHEwMWdsenl6cmlpbU4ycGJua01FdFBSSUowZUtEN3R0dUJBcVVHelJ5UQ?oc=5",
+        "published_at": "2026-12-25T07:39:25.000Z",
+        "source": "전자신문"
       },
       {
         "category": "산업",
-        "title": "다 쓴 전기차 배터리는 어디로 갈까···커지는 배터리 순환산업 - 시사저널e",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4TlloNVYwTWViUjI2dmx6eUhHUV84V3NlcmR0cjFBSm1RY2tBOG8zdWdvd3AwcHAyMGsxaUFVWXE0cUJ3SUI1TFMxZTNla054Q2tacFlLNDNXcXllNlI3OWxIRFhUcU1COG5wNVVxUUctZ9IBdkFVX3lxTE9SdjhKTUZYQmFMUFBMbXljTHI0OGFZaXROck1qaUlQN2x6ZklreDFRbTlRbTVvdndzSS12RllBZzJXb3dnc1RHam42WTRJcHJxNGtTV3RYaktEa1ZySmFYNGszV004MkhnaFVZUHFndVNYbjR3OHc?oc=5",
-        "published_at": "2026-12-25T00:45:00.000Z",
-        "source": "시사저널e"
+        "title": "거창 치유산업, 1인당 최대 150만 원 교육비 지원 > 뉴스 - 더코리아",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TcXVpaE5fUUpiOVhjcjJDU0xrV20yMnZmUWlDMnhhT0FYWjdGRnVCc0lzZVFmMFNZMXhxaXg5dXJVRmVua2M1YU83VQ?oc=5",
+        "published_at": "2026-12-25T05:33:11.000Z",
+        "source": "더코리아"
       },
       {
         "category": "글로벌",
-        "title": "국제유가, 트럼프 대이란 신중론 영향으로 이틀째 하락세 - 포커스온경제",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zNHBGbVJIdm9abEVlYTY5S1c1c2VzVm5hZHNzbEYtQ3NsZzc4bXZCX0QxekctWTlLQzI5ZFQ1Ny1mWFBJUTN3S2dkbjRIMi15ZGtTbmlLT3lUdEktM29n?oc=5",
-        "published_at": "2026-12-24T22:21:26.000Z",
-        "source": "포커스온경제"
+        "title": "트럼프·시진핑, 미·중 무역 휴전 6개월 연장 - 포춘코리아",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sTTdlc0Z1ckFYMnZiYTl6UW9qbGhCZ01qQ3V2SzEtZldXM0g1d2NTdUJQdU95U3FKSE9neWdvZU10QjQ0VHlNOEgtTnUtMVQ0QTR4ajhXQ2lyeGxnNE80WGFEdE1sdXZfNG9sYWFBVWFhd9IBdkFVX3lxTE9zZE5DenRuSEZNVHpsX3ktRGRzekY1TlNweV9leXEydl9neVVPb2xwMDBsbjhKNVJPMVBhRnd0Zjk3MEc2ZFJQck9lX0NiVkZWNnFlaFNQTzNGUjRTRkgwekEzU0ZSSVN2OW9nRlhEOXotRmdNZ2c?oc=5",
+        "published_at": "2026-12-25T03:23:02.000Z",
+        "source": "포춘코리아"
       },
       {
         "category": "글로벌",
-        "title": "日, 경제안보 지침에 ‘JC-STAR’ 반영…4월 축전지 인증 의무화 - https://www.sisaworld.kr/",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HWkZydVdsc1pQZUZBOWk5Q1k1THNaNWRFblJPTEdWTV9SQUZGcHZpSnFmbGtOdXVtSUtpakxIeEhHTlI1X18tdDJzN1BmeDlOR2FEQmlSVzBKb3Z6MzVKbmFUTzhucE5wanc?oc=5",
-        "published_at": "2026-12-25T01:01:04.000Z",
-        "source": "https://www.sisaworld.kr/"
+        "title": "베트남통신사 선정 2026년 10대 국제 이슈 - Thông tấn xã Việt Nam (TTXVN)",
+        "link": "https://news.google.com/rss/articles/CBMimARBVV95cUxOWEVDQnREc2lUX1dEd0lZMUhtOUM2QnpXRHR1NHdVT0M2T2JQSF96SEtwZTVpS21WMWt4bFM0TG96eWpsTjVqRXR4b3pnSEV3alhlMk1VOU5PckhlMHhtUWpNM0lteEgteC04d0hxS0dHTS0xbVBhZ3VUdUthekE2VXFNWUF4enk1LXAxUW4ydHJjYjktUFAwOE1nWnlzMHhLN2s0S3JyZG5NMmpwc3I4Tk1PSW1zeVhnang0Um5FV1M4RGR3WkxhS0RUYnNRWWxlc2pUa1VkRW44R2UzU1dsWnhWNlJ6ejFGa0FTLTlDT0FkM1NlSmVMd1VLM1JDdWR2RW5Gb2FOMl9qbHFuZG1WbGFDNVNYbVBjNklpMFZPOEtPWWkzUzlqOVlaaF93SXFmYThOMGREd1cxaG9nUEZOSW03ZXJMTGJxR0VHeDNyNmRSTmIwWjJmMzQzQm1rZnk2WU1Jald6UklBZFRIUkh0dEk1VUVPMHc3R2FINFpuQUZRNEJhMTgtRWZFZ19aV29mbE5VM0g3cFR3Q3dqNXNMTjFZb3R5ZTZYTmtYb2dVVXFESVRuTjRZY3NLT1F0MTRPZWhaZGM5N3BPdmhCR1RSR0RMUlFhVFh2QWgtT0ZDTWQxUW5HNi0yRE92eE9uQUNzVWVQM1ZhRkQ3eE5BWTZHN3JfcUFvNjQzczBVdnByOGNsTHAxdTMwRA?oc=5",
+        "published_at": "2026-12-25T02:03:30.000Z",
+        "source": "Thông tấn xã Việt Nam (TTXVN)"
       }
     ],
-    "fetched_at": "2026-12-25T03:00:30.703Z",
+    "fetched_at": "2026-12-25T10:18:17.350Z",
     "stale": false
   }
 }
