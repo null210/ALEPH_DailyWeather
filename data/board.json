@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T22:46:38.651Z",
+  "fetched_at": "2026-12-26T02:55:19.386Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
@@ -11,7 +11,7 @@
       "market_time": "2026-12-25T21:55:45.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-25T22:46:38.788Z",
+    "fetched_at": "2026-12-26T02:55:19.514Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "KB금융"
       }
     ],
-    "fetched_at": "2026-12-25T22:46:38.952Z",
+    "fetched_at": "2026-12-26T02:55:19.651Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,11 +133,18 @@
         "name": "메타"
       }
     ],
-    "fetched_at": "2026-12-25T22:46:39.055Z",
+    "fetched_at": "2026-12-26T02:55:19.735Z",
     "stale": false
   },
   "news": {
     "data": [
+      {
+        "category": "증시",
+        "title": "[딜터뷰] [영상] AI·반도체 여전히 증시 핵심…글로벌 유동성이 관건 - 딜사이트",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14MWsxRzc4TVVmSGlNbmJEUG9YM1hRbkdRLXlzdm9CMnVhRVVYWFZEYmxwQ01ld1BaSV84VGo5bEpDRXduZkNYdl9NTjdSdjg?oc=5",
+        "published_at": "2026-12-26T00:00:00.000Z",
+        "source": "딜사이트"
+      },
       {
         "category": "증시",
         "title": "5만선 다시 넘보는 대만 증시…2027년 기회는 AI 서버 세대교체에 [세계투자지도] - 에너지경제신문",
@@ -146,39 +153,32 @@
         "source": "에너지경제신문"
       },
       {
-        "category": "증시",
-        "title": "연말연시 뉴욕 증시에 산타가 올까요...뉴욕증권거래소 르포 - YTN",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yeW9aUGFqbHlvTklidTBQOW83Q0hZNVdoaWoyckxieHRMLXoxejJObE5vUlc5a3hqT3BIaVpoSjYyQnRQN3hBei03Wkd3b1pxd2FnenlReDNYUjhlaVRDMUNvYnRFWHJXZXdQc3ZaTnpPbmtmdWc?oc=5",
-        "published_at": "2026-12-25T16:34:00.000Z",
-        "source": "YTN"
+        "category": "경제",
+        "title": "‘똘똘한 한 채’가 만든 착각…우리가 경제 뉴스를 잘못 읽는 이유 [경제한방] - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kRl9fQjRraGdXSGd2NzdHR1dyTVh0VTVIRnRKVTRXM09XNUhIYmQwd1FKS0RNZkVlbU1FeWt3aEFJNlRPSGFsdXJxd2daUFRSS0RuQUpZcHBwSjA?oc=5",
+        "published_at": "2026-12-26T00:00:00.000Z",
+        "source": "KBS 뉴스"
       },
       {
         "category": "경제",
-        "title": "다카이치 수상, 예산안 \"경제성장을 실현해 재정 지속가능성을 확실하게\" - NHKニュース",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13NTEtc2RxSEZtUVpxUWVvN3ZwT3N2U0tCOUNoVHBnNkxzUVhSTWkzRktCTm5rTWN2VnBCRjVMc29FRm9jVUxITHF4c2N2WHRpc3k1Y2p3dmFfcGlUeC1HUzhjUHI?oc=5",
-        "published_at": "2026-12-25T19:36:08.000Z",
-        "source": "NHKニュース"
-      },
-      {
-        "category": "경제",
-        "title": "北, 양강도 삼수군 경공업공장·종합봉사소 준공 - SPN 서울평양뉴스",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40WFZpZXhJV1d5YU9OcDh5TTJveEQzdkVqRVhJcmZMd2F1eldLNW1yaWtnRXFfbWVOWlVnWGE2QTR5dmp6SnhkNmVCMTF2cUdWTXJzcWRtVDk1dXpKOXRDMzlqRVV5TDJHdlNB?oc=5",
-        "published_at": "2026-12-25T22:20:32.000Z",
-        "source": "SPN 서울평양뉴스"
+        "title": "[중국경제 인사이드] 中 인민은행, 채권시장 과열 경계…기업 자금조달 양극화 뚜렷 - 글로벌이코노믹",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTGdvVEJWd1BKTTZTQlVDcWYzQS15OWtoSFdWNWRsRThVUXAzV2dqYlRPQWFnNGxFdU1BOGdTclYyZXZWTWdadThmUHRlSndKSnpTV0NtVWQyU0F0cnNwTmlmd0g0N0JLRzM3RU5PalVLdC1NZWN5QWZVUk1XVmh5UFdB?oc=5",
+        "published_at": "2026-12-26T02:09:57.000Z",
+        "source": "글로벌이코노믹"
       },
       {
         "category": "산업",
-        "title": "로봇이 일하는 산업도시…지역 노동자 미래는? - 울산저널i",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92YzZseWk5eXdqWXFZY1FjcDJMaldPU3hMUnQ4ekE3SUhjNkhiMUdzRmdxbDZnSmNqX3JKMXFab2JvMUNqYTRDVzhWQ0t2UVlHc3lWLWVBN1diWVgzMm5jdjRRekpKd0Roc1JObUlKNnRuMXc?oc=5",
-        "published_at": "2026-12-25T14:34:07.000Z",
-        "source": "울산저널i"
+        "title": "13년 표류한 고흥 우주랜드…관광단지 대신 우주산업 거점으로 - 전남일보|진일보",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zY2ZiVlBUMnUtMUFmbS1CeWFWWVdtRzdRU2RLblZ2STlmQ3BrVkcwMHpyS21pV2tyUFZYTlZpZkQyN250VnRuRTM3WHdkbHZTcm5lVzdwS2kyc1dsT2w0UG9YSVRaVlR2N285Vkl0WQ?oc=5",
+        "published_at": "2026-12-26T02:39:28.000Z",
+        "source": "전남일보|진일보"
       },
       {
         "category": "산업",
-        "title": "北, 양강도 삼수군 경공업공장·종합봉사소 준공 - SPN 서울평양뉴스",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40WFZpZXhJV1d5YU9OcDh5TTJveEQzdkVqRVhJcmZMd2F1eldLNW1yaWtnRXFfbWVOWlVnWGE2QTR5dmp6SnhkNmVCMTF2cUdWTXJzcWRtVDk1dXpKOXRDMzlqRVV5TDJHdlNB?oc=5",
-        "published_at": "2026-12-25T22:20:32.000Z",
-        "source": "SPN 서울평양뉴스"
+        "title": "[인사] 산업통상부 - 산업인뉴스",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyMEhSR3dneVdqbnV1ZTNOS2NsSEstOTN4QzBud0pwOG5Dal9mak5IRkQwNHZtVFBUTzdRQVVVYnlnM0lQSzMyYVNZOHlIVy1BX1V4MjhlY0cwdFU5ME0tRVRLUVBuRjVJRlE5dlJR?oc=5",
+        "published_at": "2026-12-26T02:20:55.000Z",
+        "source": "산업인뉴스"
       },
       {
         "category": "글로벌",
@@ -189,13 +189,13 @@
       },
       {
         "category": "글로벌",
-        "title": "中, 美반도체법에 \"단호히 반격\" 거듭 경고(종합2보) - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zUTkxMmFCZ3c2MUNsWjRKOFBMYWc1X1d5ODZSOEx3X0pLNDBpbnJOdW9ib3NDNEJpcUs3XzB0V3FUUHE1UnI5ZFhibVJ5YjU5MGp4NjRLR2VNTWfSAWBBVV95cUxPeFhxQ0lsX1lBMll0cFpuNDdQZHBXMUlHZFI1YjdqYVBSX1lVUHRwaDBIaGRCc0U5YjZtSnFLRnNFZUt0ZUQyOFoxUHZiZG80czZBaUdmS2ttekNxZkg0Z1U?oc=5",
-        "published_at": "2026-12-25T12:41:23.000Z",
-        "source": "연합뉴스"
+        "title": "[핫이슈] 트럼프, 쿠바 군사행동 가능성 시사…\"수주 내 결정\" - 포커스온경제",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByckFFY1MxeUFfNENJeHB1VnZacE9XSDhoeUc3aFRzQ3BUeHlFWjR5Tlc1c0x0emRQLTdZY2M1aFc5MVlMOXpOdFJnZWpyVnJhamxBSHpmZEJNM3ZFYWpV?oc=5",
+        "published_at": "2026-12-25T23:58:21.000Z",
+        "source": "포커스온경제"
       }
     ],
-    "fetched_at": "2026-12-25T22:46:40.472Z",
+    "fetched_at": "2026-12-26T02:55:21.209Z",
     "stale": false
   }
 }
