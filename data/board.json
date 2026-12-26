@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T02:55:19.386Z",
+  "fetched_at": "2026-12-26T09:45:32.642Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
@@ -8,10 +8,10 @@
       "change_pct": -0.02,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-25T21:55:45.000Z",
+      "market_time": "2026-12-26T04:31:18.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-26T02:55:19.514Z",
+    "fetched_at": "2026-12-26T09:45:32.771Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "KB금융"
       }
     ],
-    "fetched_at": "2026-12-26T02:55:19.651Z",
+    "fetched_at": "2026-12-26T09:45:32.887Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,69 +133,69 @@
         "name": "메타"
       }
     ],
-    "fetched_at": "2026-12-26T02:55:19.735Z",
+    "fetched_at": "2026-12-26T09:45:32.960Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "[딜터뷰] [영상] AI·반도체 여전히 증시 핵심…글로벌 유동성이 관건 - 딜사이트",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14MWsxRzc4TVVmSGlNbmJEUG9YM1hRbkdRLXlzdm9CMnVhRVVYWFZEYmxwQ01ld1BaSV84VGo5bEpDRXduZkNYdl9NTjdSdjg?oc=5",
-        "published_at": "2026-12-26T00:00:00.000Z",
-        "source": "딜사이트"
+        "title": "한투증권, '2027년 증시 대전망' 특집방송…반도체·방산 투자전략 제시 - 뉴시안",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oejlSUG5OM1BqcnMwTWxIQ0ZZUm9UdUJtUW13bjBNRlMya09jaGRGZFNHUzhjOEl2eXp5UmtmUDdNa3BfM25qdUtJaHA0alBKb3ZEU2IzZ09ESmhid0ZrTnFjcC1XakN5U2k5Sg?oc=5",
+        "published_at": "2026-12-26T03:13:02.000Z",
+        "source": "뉴시안"
       },
       {
         "category": "증시",
-        "title": "5만선 다시 넘보는 대만 증시…2027년 기회는 AI 서버 세대교체에 [세계투자지도] - 에너지경제신문",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tenVXQ1V4RVZlTUxqWkZMVnpNMldrenZsV25rUzJ6QlFiejRQd01iNENRWGVULUtFZEZOOE53WWxjaGFFTmdVUjZkY1VUVk0tNWtCOHJQOE1oVzQ?oc=5",
-        "published_at": "2026-12-25T20:00:00.000Z",
+        "title": "증시 반등에 다시 고개 드는 ‘빚투’…신용융자 26조원 돌파 - 글로벌경제신문",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxNFByQ0RWeWI3TVVxa2lzRUVsM2RscDlwZ1lzc0p2NjdJRklfVjNsSnZKbWNHeHlYdGRhQUdoZjlfMmhDVnJzTmpSS216UE1kT2pYbTZLbDA0cW52V0MwQk5fbWVIMUMtaVNSdNIBcEFVX3lxTE42dDBpRXg0ZXd1bTJZV1RuSF9aUXhMVFdqVEZUSXM5ZVVZV2ZHMEU5WGdGXzNKQ0trV0R2ck8wQV9lR1I4V1JKbHVmbEZZa2ZMZVdSSXp6YWUyZmdyWjhLLWF2Tm11LVFodzBhbFIxQlQ?oc=5",
+        "published_at": "2026-12-26T07:18:05.000Z",
+        "source": "글로벌경제신문"
+      },
+      {
+        "category": "경제",
+        "title": "최태원이 다시 묻는 한국 경제의 성장 공식 - 주간조선",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IV2F4YzlTZlhSc19lOTVwdTdiQ0JDQnZScnQxbmpHZVBsS1BseVRkRDMyU1NZRlk2TkJfa2FTZXktdUtXZkJUZWxpN3RuWkRyeU9mQWxfcFc3UXN0NmRJdVhUd3d0ZEU0WW5F?oc=5",
+        "published_at": "2026-12-26T09:00:00.000Z",
+        "source": "주간조선"
+      },
+      {
+        "category": "경제",
+        "title": "[‘지균발’ 테스트베드, 동해 ①] 지역경제 ‘한파’ 속 8만평 AIDC 향한 시민들의 기대 - 에너지경제신문",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zdVBlZ1pVYVFITzNvQmpNalJQQ1lfS0dZQUhkQk9KbnVEd3djNUpQa2Q2cU5uMnJyaWxFbW9QUVJnbGdfRElnMlR3cWhWZkxvWlZNLW11RWc2dDdzQ3d3QTVnYw?oc=5",
+        "published_at": "2026-12-26T09:03:58.000Z",
         "source": "에너지경제신문"
       },
       {
-        "category": "경제",
-        "title": "‘똘똘한 한 채’가 만든 착각…우리가 경제 뉴스를 잘못 읽는 이유 [경제한방] - KBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kRl9fQjRraGdXSGd2NzdHR1dyTVh0VTVIRnRKVTRXM09XNUhIYmQwd1FKS0RNZkVlbU1FeWt3aEFJNlRPSGFsdXJxd2daUFRSS0RuQUpZcHBwSjA?oc=5",
-        "published_at": "2026-12-26T00:00:00.000Z",
-        "source": "KBS 뉴스"
-      },
-      {
-        "category": "경제",
-        "title": "[중국경제 인사이드] 中 인민은행, 채권시장 과열 경계…기업 자금조달 양극화 뚜렷 - 글로벌이코노믹",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTGdvVEJWd1BKTTZTQlVDcWYzQS15OWtoSFdWNWRsRThVUXAzV2dqYlRPQWFnNGxFdU1BOGdTclYyZXZWTWdadThmUHRlSndKSnpTV0NtVWQyU0F0cnNwTmlmd0g0N0JLRzM3RU5PalVLdC1NZWN5QWZVUk1XVmh5UFdB?oc=5",
-        "published_at": "2026-12-26T02:09:57.000Z",
-        "source": "글로벌이코노믹"
+        "category": "산업",
+        "title": "산은, 생산적 금융 440조로 키운다…첨단산업에 9개월간 24.6조 - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12WlZESm9MSWsyM3B5bE1STk5XYXVtYTNXZm1kQlFOdlJjZ0F3ellJNkpacmltcXhtZUpRRVFQUWtjSGV5MlMxeXIxRkhYQQ?oc=5",
+        "published_at": "2026-12-26T03:00:00.000Z",
+        "source": "전자신문"
       },
       {
         "category": "산업",
-        "title": "13년 표류한 고흥 우주랜드…관광단지 대신 우주산업 거점으로 - 전남일보|진일보",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zY2ZiVlBUMnUtMUFmbS1CeWFWWVdtRzdRU2RLblZ2STlmQ3BrVkcwMHpyS21pV2tyUFZYTlZpZkQyN250VnRuRTM3WHdkbHZTcm5lVzdwS2kyc1dsT2w0UG9YSVRaVlR2N285Vkl0WQ?oc=5",
-        "published_at": "2026-12-26T02:39:28.000Z",
-        "source": "전남일보|진일보"
-      },
-      {
-        "category": "산업",
-        "title": "[인사] 산업통상부 - 산업인뉴스",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyMEhSR3dneVdqbnV1ZTNOS2NsSEstOTN4QzBud0pwOG5Dal9mak5IRkQwNHZtVFBUTzdRQVVVYnlnM0lQSzMyYVNZOHlIVy1BX1V4MjhlY0cwdFU5ME0tRVRLUVBuRjVJRlE5dlJR?oc=5",
-        "published_at": "2026-12-26T02:20:55.000Z",
-        "source": "산업인뉴스"
+        "title": "산업기반 확충·지역상권 활성화·농업의 기술 혁신 ‘성과’ - 뉴데일리 충청세종",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iRmxTblhtSlgzaE4xQVhWZW15WkZ4MlZyclZnNUF5Y0Q3SVNlLVpNMXVCdVVKUTJTeTJ0cE1FWmp1US1ma1JmZEJ4NWFMQVp0ZFliMHlpVF80dlViVi1LaHExU2psblpkcE9NaWx1ZWFlbUMweWh4TW1R0gF_QVVfeXFMTzFiZTBNR2ZkS1p4YVhyRlJXd3ZkOWt4UEx1bjRXd2hDTDZ0UWdVTktheW1ZRjNoSFNWcHA3SmJmUkszWGF1ZmlkSEFCYWczMldIYVM3cHk4UHlFa1oxbGV0SDQ2aW1jS3lEZTNxektOekptd3hZTGtqYXRzWDB0cw?oc=5",
+        "published_at": "2026-12-26T05:15:08.000Z",
+        "source": "뉴데일리 충청세종"
       },
       {
         "category": "글로벌",
-        "title": "[경제 포커스] 물가 높이는 반도체, 전 세계 금리 변수로 부상 - Chosunbiz",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzZEZTl4TXM0ZU0ydl8xSU1pWWMyTEdKSGwzSWxHbC00b1BreFFPdlhoUkN5N3I0bVJJblRjQkdFSmJzS2hqTnowVkZtZFBfMWtjejZrYXQyWEhENmpyOFJNcTdDaWwzdVBwR1g3aWJCODgtOWItOEVoWDk0ellQcnIwc2NWUdIBmgFBVV95cUxPNVBZZHp1dmVRVjJKMVRhUVR4N3RiMm5LTFM0cWU1VDNLVnA3UDZLbWJxanZoaVVmdWRoY19DbjE2cWMyZUpHUTVUSk9wZjl4UFlndkVGaVZ0RFc2UWhoLWdwdTZUSVh5QWdQZVFkamJBUEFSUkZWSGpGMVFkRUV0bEMyNkxZRjNvZVBwSzVwaHRNZm5HalBXZl9n?oc=5",
-        "published_at": "2026-12-25T21:00:00.000Z",
-        "source": "Chosunbiz"
+        "title": "중국 '미국 반도체법 시행되면 글로벌 경제 혼란 초래할 것' - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TaVVHeGc4X05hNlo5Rkh6dC1ZMlVQd3ZHLXZVaTZRc0llMzRySjlUd19mdUJORzl6ZDBYRkNaU2xPWWtEd205eGQ0UTZlZm1FbXpjS2pleG1ucjBFNEHSAWNBVV95cUxOcXNfM05LcDl6cTludnVCMklqMFRycVp5WUtVZVFOdzYtdHpkMllfSXA1WnBCOE16M3pKWFlxVjRZZjFFeGRUN1JWWUNKeklCZlR5TzdBbVFsaGEyekc5bDYyd2c?oc=5",
+        "published_at": "2026-12-26T02:29:00.000Z",
+        "source": "BBC"
       },
       {
         "category": "글로벌",
-        "title": "[핫이슈] 트럼프, 쿠바 군사행동 가능성 시사…\"수주 내 결정\" - 포커스온경제",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByckFFY1MxeUFfNENJeHB1VnZacE9XSDhoeUc3aFRzQ3BUeHlFWjR5Tlc1c0x0emRQLTdZY2M1aFc5MVlMOXpOdFJnZWpyVnJhamxBSHpmZEJNM3ZFYWpV?oc=5",
-        "published_at": "2026-12-25T23:58:21.000Z",
-        "source": "포커스온경제"
+        "title": "포항시, 2026 포항국제불빛축제 평가보고회서 경제효과 점검 - 매일일보",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vSUJDM0wxTWEyZHFFY2dBWFFvNnYydlFrU3V2YmVac0ZVcGVsMXotLXRGN1JqdU95a0I1NWExTVoxZC1IdmtVUVE4VkFvcWl6M2N3WVhxMFpIV1pEY3NtZWUzUGY?oc=5",
+        "published_at": "2026-12-26T09:36:26.000Z",
+        "source": "매일일보"
       }
     ],
-    "fetched_at": "2026-12-26T02:55:21.209Z",
+    "fetched_at": "2026-12-26T09:45:34.359Z",
     "stale": false
   }
 }
