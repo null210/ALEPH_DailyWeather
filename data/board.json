@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T09:45:32.642Z",
+  "fetched_at": "2026-12-26T16:17:00.080Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
@@ -11,7 +11,7 @@
       "market_time": "2026-12-26T04:31:18.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-26T09:45:32.771Z",
+    "fetched_at": "2026-12-26T16:17:01.971Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "KB금융"
       }
     ],
-    "fetched_at": "2026-12-26T09:45:32.887Z",
+    "fetched_at": "2026-12-26T16:17:02.077Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,7 +133,7 @@
         "name": "메타"
       }
     ],
-    "fetched_at": "2026-12-26T09:45:32.960Z",
+    "fetched_at": "2026-12-26T16:17:02.162Z",
     "stale": false
   },
   "news": {
@@ -196,6 +196,7 @@
       }
     ],
     "fetched_at": "2026-12-26T09:45:34.359Z",
-    "stale": false
+    "stale": true,
+    "error": "HTTP 429 https://news.google.com/rss/search?q=%EC%82%B0%EC%97%85%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko"
   }
 }
