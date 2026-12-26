@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T16:17:00.080Z",
+  "fetched_at": "2026-12-26T20:48:08.872Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
@@ -11,7 +11,7 @@
       "market_time": "2026-12-26T04:31:18.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-26T16:17:01.971Z",
+    "fetched_at": "2026-12-26T20:48:09.017Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "KB금융"
       }
     ],
-    "fetched_at": "2026-12-26T16:17:02.077Z",
+    "fetched_at": "2026-12-26T20:48:09.138Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,24 +133,31 @@
         "name": "메타"
       }
     ],
-    "fetched_at": "2026-12-26T16:17:02.162Z",
+    "fetched_at": "2026-12-26T20:48:09.197Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "한투증권, '2027년 증시 대전망' 특집방송…반도체·방산 투자전략 제시 - 뉴시안",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oejlSUG5OM1BqcnMwTWxIQ0ZZUm9UdUJtUW13bjBNRlMya09jaGRGZFNHUzhjOEl2eXp5UmtmUDdNa3BfM25qdUtJaHA0alBKb3ZEU2IzZ09ESmhid0ZrTnFjcC1XakN5U2k5Sg?oc=5",
-        "published_at": "2026-12-26T03:13:02.000Z",
-        "source": "뉴시안"
+        "title": "AI 성장의 빛과 부채의 그림자…2027년 증시를 가를 변수 [편집인 칼럼] - ER 이코노믹리뷰",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UT1V2ckRrNXBYM1FvNDRwUHN0VkhzcVFDNC1pNmlfZEFIM2ZidHlnUDlXTUUzMTdpQmxTS2JBd0EwUVNGc1ZLUG9ibVhDdkViQkp6ckhOTVdtcjVydW9obkd6T29SM2tpYklCQg?oc=5",
+        "published_at": "2026-12-26T15:43:44.000Z",
+        "source": "ER 이코노믹리뷰"
       },
       {
         "category": "증시",
-        "title": "증시 반등에 다시 고개 드는 ‘빚투’…신용융자 26조원 돌파 - 글로벌경제신문",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxNFByQ0RWeWI3TVVxa2lzRUVsM2RscDlwZ1lzc0p2NjdJRklfVjNsSnZKbWNHeHlYdGRhQUdoZjlfMmhDVnJzTmpSS216UE1kT2pYbTZLbDA0cW52V0MwQk5fbWVIMUMtaVNSdNIBcEFVX3lxTE42dDBpRXg0ZXd1bTJZV1RuSF9aUXhMVFdqVEZUSXM5ZVVZV2ZHMEU5WGdGXzNKQ0trV0R2ck8wQV9lR1I4V1JKbHVmbEZZa2ZMZVdSSXp6YWUyZmdyWjhLLWF2Tm11LVFodzBhbFIxQlQ?oc=5",
-        "published_at": "2026-12-26T07:18:05.000Z",
-        "source": "글로벌경제신문"
+        "title": "반도체 다음은 바이오?…2027년 증시, 코스닥으로 주도주 바뀌나 - 뉴시스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCY1BoNHhKTVhmYzRNcGY0QWVMM3pKekRuUjZyeGpEQkxtd3VvQ3ZWQmR4QWY2bzVmRFpCNkJrX012clF6TDA5TFJ5WmNzdzlDM01MUUVGQllrclZRWk9NS9IBeEFVX3lxTE1fYUZ5QVpVa1J3dWdDcUVCSjk1ODhDeDBxR1lZQ200RTRITG9TU1I4RlNvZWRLeC1BcHRQaW1ESWo1cHhrb0w5NXV4YU5jOW9uWWtSdm1tR2haRW1jRjZXaFhaa2NUNTlfRGtnaWVnbXNJdTZ2T2Nvdg?oc=5",
+        "published_at": "2026-12-26T15:00:00.000Z",
+        "source": "뉴시스"
+      },
+      {
+        "category": "경제",
+        "title": "中, 내년 경제 정책 내수 살리기에 무게…산업 혁신 촉진 - 더구루",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTSWVlcGR3a3JHMTVRc21RNEdEN3daM0FKYXVjTTZPUTZEYjVxTjMyZkZ6Uk1IbWlOY09FUkcwVmVxc0pXeEMxdTVUeEpDSmFnYTE3S0lMemkySHN5dUZTc0I2Zw?oc=5",
+        "published_at": "2026-12-26T15:00:21.000Z",
+        "source": "더구루"
       },
       {
         "category": "경제",
@@ -160,25 +167,25 @@
         "source": "주간조선"
       },
       {
-        "category": "경제",
-        "title": "[‘지균발’ 테스트베드, 동해 ①] 지역경제 ‘한파’ 속 8만평 AIDC 향한 시민들의 기대 - 에너지경제신문",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zdVBlZ1pVYVFITzNvQmpNalJQQ1lfS0dZQUhkQk9KbnVEd3djNUpQa2Q2cU5uMnJyaWxFbW9QUVJnbGdfRElnMlR3cWhWZkxvWlZNLW11RWc2dDdzQ3d3QTVnYw?oc=5",
-        "published_at": "2026-12-26T09:03:58.000Z",
+        "category": "산업",
+        "title": "中, 내년 경제 정책 내수 살리기에 무게…산업 혁신 촉진 - 더구루",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTSWVlcGR3a3JHMTVRc21RNEdEN3daM0FKYXVjTTZPUTZEYjVxTjMyZkZ6Uk1IbWlOY09FUkcwVmVxc0pXeEMxdTVUeEpDSmFnYTE3S0lMemkySHN5dUZTc0I2Zw?oc=5",
+        "published_at": "2026-12-26T15:00:21.000Z",
+        "source": "더구루"
+      },
+      {
+        "category": "산업",
+        "title": "임실군, K-치즈·반려동물 산업 일터 개선 지원 - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZSmJNOUczaTlxVXQ1N0ltQ0hFTU5BRVZJajlLQ0xta3VPTWZFZENmUFl6QzJGRno0VlFDZW91VnM3VW11OFdrZlpzVnIzRk5fSjFtVzktcUZuQ2ZqYVpvTXdSeC00dw?oc=5",
+        "published_at": "2026-12-26T09:04:39.000Z",
+        "source": "KBS 뉴스"
+      },
+      {
+        "category": "글로벌",
+        "title": "“한국, 2041년 세계 9위 경제 대국 오른다” - 에너지경제신문",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QVUNCcVd3cGZibnJoSVlxVW0yRjVVbGlOQ3pReklSclJjd19Wd2JOdlNJc3d1ZkJ6cjVoRXBGaUtFQ0ZQWF8xMXJqWWcwVC1fdy1jQnpQUE5ZT2M?oc=5",
+        "published_at": "2026-12-26T11:36:39.000Z",
         "source": "에너지경제신문"
-      },
-      {
-        "category": "산업",
-        "title": "산은, 생산적 금융 440조로 키운다…첨단산업에 9개월간 24.6조 - 전자신문",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12WlZESm9MSWsyM3B5bE1STk5XYXVtYTNXZm1kQlFOdlJjZ0F3ellJNkpacmltcXhtZUpRRVFQUWtjSGV5MlMxeXIxRkhYQQ?oc=5",
-        "published_at": "2026-12-26T03:00:00.000Z",
-        "source": "전자신문"
-      },
-      {
-        "category": "산업",
-        "title": "산업기반 확충·지역상권 활성화·농업의 기술 혁신 ‘성과’ - 뉴데일리 충청세종",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iRmxTblhtSlgzaE4xQVhWZW15WkZ4MlZyclZnNUF5Y0Q3SVNlLVpNMXVCdVVKUTJTeTJ0cE1FWmp1US1ma1JmZEJ4NWFMQVp0ZFliMHlpVF80dlViVi1LaHExU2psblpkcE9NaWx1ZWFlbUMweWh4TW1R0gF_QVVfeXFMTzFiZTBNR2ZkS1p4YVhyRlJXd3ZkOWt4UEx1bjRXd2hDTDZ0UWdVTktheW1ZRjNoSFNWcHA3SmJmUkszWGF1ZmlkSEFCYWczMldIYVM3cHk4UHlFa1oxbGV0SDQ2aW1jS3lEZTNxektOekptd3hZTGtqYXRzWDB0cw?oc=5",
-        "published_at": "2026-12-26T05:15:08.000Z",
-        "source": "뉴데일리 충청세종"
       },
       {
         "category": "글로벌",
@@ -186,17 +193,9 @@
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TaVVHeGc4X05hNlo5Rkh6dC1ZMlVQd3ZHLXZVaTZRc0llMzRySjlUd19mdUJORzl6ZDBYRkNaU2xPWWtEd205eGQ0UTZlZm1FbXpjS2pleG1ucjBFNEHSAWNBVV95cUxOcXNfM05LcDl6cTludnVCMklqMFRycVp5WUtVZVFOdzYtdHpkMllfSXA1WnBCOE16M3pKWFlxVjRZZjFFeGRUN1JWWUNKeklCZlR5TzdBbVFsaGEyekc5bDYyd2c?oc=5",
         "published_at": "2026-12-26T02:29:00.000Z",
         "source": "BBC"
-      },
-      {
-        "category": "글로벌",
-        "title": "포항시, 2026 포항국제불빛축제 평가보고회서 경제효과 점검 - 매일일보",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vSUJDM0wxTWEyZHFFY2dBWFFvNnYydlFrU3V2YmVac0ZVcGVsMXotLXRGN1JqdU95a0I1NWExTVoxZC1IdmtVUVE4VkFvcWl6M2N3WVhxMFpIV1pEY3NtZWUzUGY?oc=5",
-        "published_at": "2026-12-26T09:36:26.000Z",
-        "source": "매일일보"
       }
     ],
-    "fetched_at": "2026-12-26T09:45:34.359Z",
-    "stale": true,
-    "error": "HTTP 429 https://news.google.com/rss/search?q=%EC%82%B0%EC%97%85%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko"
+    "fetched_at": "2026-12-26T20:48:10.468Z",
+    "stale": false
   }
 }
