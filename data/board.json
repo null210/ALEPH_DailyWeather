@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T20:48:08.872Z",
+  "fetched_at": "2026-12-27T00:37:34.377Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
@@ -11,7 +11,7 @@
       "market_time": "2026-12-26T04:31:18.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-26T20:48:09.017Z",
+    "fetched_at": "2026-12-27T00:37:34.501Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "KB금융"
       }
     ],
-    "fetched_at": "2026-12-26T20:48:09.138Z",
+    "fetched_at": "2026-12-27T00:37:34.595Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,69 +133,69 @@
         "name": "메타"
       }
     ],
-    "fetched_at": "2026-12-26T20:48:09.197Z",
+    "fetched_at": "2026-12-27T00:37:34.656Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "AI 성장의 빛과 부채의 그림자…2027년 증시를 가를 변수 [편집인 칼럼] - ER 이코노믹리뷰",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UT1V2ckRrNXBYM1FvNDRwUHN0VkhzcVFDNC1pNmlfZEFIM2ZidHlnUDlXTUUzMTdpQmxTS2JBd0EwUVNGc1ZLUG9ibVhDdkViQkp6ckhOTVdtcjVydW9obkd6T29SM2tpYklCQg?oc=5",
-        "published_at": "2026-12-26T15:43:44.000Z",
-        "source": "ER 이코노믹리뷰"
+        "title": "[2026 증시 결산] ① 산 높고 골도 깊었다…천당·지옥 오간 코스피 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VYy16TWFMMTdqczFMejVaN0plWVpZYkZsSzlVMGdGODVfRW5IRE1nNHUtTmpNVkFoVDdGbENtdFlpV1BzZEpTTWZEVk1odWJNTnlSZ1dWcEJZLW_SAWBBVV95cUxOUGtLSGJMLWVWYmRVZzNfMjZmS0poTkJCdnp0X2lRLS1RYS1qZlprcTlySzQ5MUdYb044emNPTGlsbWFCUExJREJILUtTNDdMaEtPYzhfa3VCdVQ5XzJWMEc?oc=5",
+        "published_at": "2026-12-26T22:02:02.000Z",
+        "source": "연합뉴스"
       },
       {
         "category": "증시",
-        "title": "반도체 다음은 바이오?…2027년 증시, 코스닥으로 주도주 바뀌나 - 뉴시스",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCY1BoNHhKTVhmYzRNcGY0QWVMM3pKekRuUjZyeGpEQkxtd3VvQ3ZWQmR4QWY2bzVmRFpCNkJrX012clF6TDA5TFJ5WmNzdzlDM01MUUVGQllrclZRWk9NS9IBeEFVX3lxTE1fYUZ5QVpVa1J3dWdDcUVCSjk1ODhDeDBxR1lZQ200RTRITG9TU1I4RlNvZWRLeC1BcHRQaW1ESWo1cHhrb0w5NXV4YU5jOW9uWWtSdm1tR2haRW1jRjZXaFhaa2NUNTlfRGtnaWVnbXNJdTZ2T2Nvdg?oc=5",
-        "published_at": "2026-12-26T15:00:00.000Z",
-        "source": "뉴시스"
-      },
-      {
-        "category": "경제",
-        "title": "中, 내년 경제 정책 내수 살리기에 무게…산업 혁신 촉진 - 더구루",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTSWVlcGR3a3JHMTVRc21RNEdEN3daM0FKYXVjTTZPUTZEYjVxTjMyZkZ6Uk1IbWlOY09FUkcwVmVxc0pXeEMxdTVUeEpDSmFnYTE3S0lMemkySHN5dUZTc0I2Zw?oc=5",
-        "published_at": "2026-12-26T15:00:21.000Z",
-        "source": "더구루"
-      },
-      {
-        "category": "경제",
-        "title": "최태원이 다시 묻는 한국 경제의 성장 공식 - 주간조선",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IV2F4YzlTZlhSc19lOTVwdTdiQ0JDQnZScnQxbmpHZVBsS1BseVRkRDMyU1NZRlk2TkJfa2FTZXktdUtXZkJUZWxpN3RuWkRyeU9mQWxfcFc3UXN0NmRJdVhUd3d0ZEU0WW5F?oc=5",
-        "published_at": "2026-12-26T09:00:00.000Z",
-        "source": "주간조선"
-      },
-      {
-        "category": "산업",
-        "title": "中, 내년 경제 정책 내수 살리기에 무게…산업 혁신 촉진 - 더구루",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTSWVlcGR3a3JHMTVRc21RNEdEN3daM0FKYXVjTTZPUTZEYjVxTjMyZkZ6Uk1IbWlOY09FUkcwVmVxc0pXeEMxdTVUeEpDSmFnYTE3S0lMemkySHN5dUZTc0I2Zw?oc=5",
-        "published_at": "2026-12-26T15:00:21.000Z",
-        "source": "더구루"
-      },
-      {
-        "category": "산업",
-        "title": "임실군, K-치즈·반려동물 산업 일터 개선 지원 - KBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZSmJNOUczaTlxVXQ1N0ltQ0hFTU5BRVZJajlLQ0xta3VPTWZFZENmUFl6QzJGRno0VlFDZW91VnM3VW11OFdrZlpzVnIzRk5fSjFtVzktcUZuQ2ZqYVpvTXdSeC00dw?oc=5",
-        "published_at": "2026-12-26T09:04:39.000Z",
-        "source": "KBS 뉴스"
-      },
-      {
-        "category": "글로벌",
-        "title": "“한국, 2041년 세계 9위 경제 대국 오른다” - 에너지경제신문",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QVUNCcVd3cGZibnJoSVlxVW0yRjVVbGlOQ3pReklSclJjd19Wd2JOdlNJc3d1ZkJ6cjVoRXBGaUtFQ0ZQWF8xMXJqWWcwVC1fdy1jQnpQUE5ZT2M?oc=5",
-        "published_at": "2026-12-26T11:36:39.000Z",
+        "title": "사흘 남은 증시, 진짜 변수는 폐장 뒤에 온다 [주간증시] - 에너지경제신문",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fNjFmTXlkcUpMRkl1NFRVRV8zMzEtV01ZWlBkTWZidHRMdUV0U1U1TVpDdTNLLUdUX2N3djkyZjBQZE5sRjBoRUhDSUJaS09JeUJ6clo0eDA1MkYyd0Q1TkRURQ?oc=5",
+        "published_at": "2026-12-27T00:00:00.000Z",
         "source": "에너지경제신문"
       },
       {
+        "category": "경제",
+        "title": "[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qY2NTWmR2QlpOVlkxYU9pS3FFT2ZCNm85RmVLWG1OOF9iWDBGSC1jcTJ1dUhlOFFXRGFtYTBPaUYxRFRaX1kxSlJWUGdEbmZDZ0o1RTBvZWlsYjTSAWBBVV95cUxNYVg2VFdoank1OGNLNFdUdmluelFYVGxwVXJlLVoxeGV4OEJUWllwaE1mdmRWdnQ1eXV0RmNFaVVKUGx3RVlpOXFPdzQ0MDdKR1FfWjhxbDFnZWE0dUUxSHY?oc=5",
+        "published_at": "2026-12-26T20:47:01.000Z",
+        "source": "연합뉴스"
+      },
+      {
+        "category": "경제",
+        "title": "경제연구기관장 \"내년 한국 경제 3.7% 성장\"…반도체 호황에도 정부 전망 밑돌아 - KBC광주방송",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IdEdha0dWb1Z1YlhtUm4tTVBGa0Fzb3hqWnJlZUJxbTlZNDFjM3VPaU9weE94QXdoYXFwS0RidlI5S1hOaWdobkRleDcxd2ZvYTRTcjRzblY0NjRJSmRUOA?oc=5",
+        "published_at": "2026-12-26T23:27:01.000Z",
+        "source": "KBC광주방송"
+      },
+      {
+        "category": "산업",
+        "title": "경북도, 주력산업에 AI 입히고 첨단산업 키운다 > 뉴스 | 대구경북일보 - dgn.kr",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbmtoblBNaVJRT282WmhTdFZtb0RjWndVZEF2U1FDUGxUS0hzdk5MXzA5Umg1amVMenRfaWkyVXR5WFRIQW5HOXVaTGhnTlZCaXRHbmJCVlh4eU1NRDJKQjR4OHZFTHV1c2ZEQjNWRTJmUGhyWnp0VlNHTl9jMkNBaW9CMGYwdw?oc=5",
+        "published_at": "2026-12-26T23:26:00.000Z",
+        "source": "dgn.kr"
+      },
+      {
+        "category": "산업",
+        "title": "올해 경기도 스포츠산업 공모전 대상(大償) ‘프리즘제이’ 차지 - 매일일보",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rMXE5N3ZMNFlEaUlCaXdBMktOcEhjV0psczVVWl9OUWZGN1M0SllDOTRrTWVHR0ZQNWZZbjNpUU90OVFjTlozR0I5Y0xsbVo1NENsYzVNNVJNZGhMY3FCbEJnRHc?oc=5",
+        "published_at": "2026-12-26T23:41:05.000Z",
+        "source": "매일일보"
+      },
+      {
         "category": "글로벌",
-        "title": "중국 '미국 반도체법 시행되면 글로벌 경제 혼란 초래할 것' - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TaVVHeGc4X05hNlo5Rkh6dC1ZMlVQd3ZHLXZVaTZRc0llMzRySjlUd19mdUJORzl6ZDBYRkNaU2xPWWtEd205eGQ0UTZlZm1FbXpjS2pleG1ucjBFNEHSAWNBVV95cUxOcXNfM05LcDl6cTludnVCMklqMFRycVp5WUtVZVFOdzYtdHpkMllfSXA1WnBCOE16M3pKWFlxVjRZZjFFeGRUN1JWWUNKeklCZlR5TzdBbVFsaGEyekc5bDYyd2c?oc=5",
-        "published_at": "2026-12-26T02:29:00.000Z",
-        "source": "BBC"
+        "title": "\"AI 거품 터지면 韓·대만 최대 피해…세계 경제 1조7000억달러 증발\" - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2Q3ctVVdZMEJfNGh1SGFqN2lGTHdfZnNZNTJnUU1kamp4UG4wUWhwTUs1NWg3UzZNM3pRM0VPbENJRWhQVHE3by1sYkQ5RzdQN2xNVy0xTmJwUQ?oc=5",
+        "published_at": "2026-12-26T22:42:01.000Z",
+        "source": "한국경제"
+      },
+      {
+        "category": "글로벌",
+        "title": "BIS \"전 세계 집값, 인플레 빼면 16분기 연속 하락…역대 최장\" - 파이낸셜뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15djhxUmw5VkpyY2Y3Nmk4NHJmYzZHRjljRHYxSHRwY1NkMGkzTlFSRGlCbl9UVmhCanoySWwwNkNOTHhObFpLaXdnY3VNdzlJY1BOblhGYmFJdw?oc=5",
+        "published_at": "2026-12-26T22:28:15.000Z",
+        "source": "파이낸셜뉴스"
       }
     ],
-    "fetched_at": "2026-12-26T20:48:10.468Z",
+    "fetched_at": "2026-12-27T00:37:35.999Z",
     "stale": false
   }
 }
