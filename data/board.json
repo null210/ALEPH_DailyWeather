@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-27T19:39:21.389Z",
+  "fetched_at": "2026-12-27T23:44:09.170Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1332.78,
+      "price": 1333.14,
       "previous_close": 1332.98,
-      "change_pct": -0.02,
+      "change_pct": 0.01,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-27T17:25:45.000Z",
+      "market_time": "2026-12-27T23:33:25.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-27T19:39:21.500Z",
+    "fetched_at": "2026-12-27T23:44:09.356Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "KB금융"
       }
     ],
-    "fetched_at": "2026-12-27T19:39:21.598Z",
+    "fetched_at": "2026-12-27T23:44:09.565Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,18 +133,11 @@
         "name": "메타"
       }
     ],
-    "fetched_at": "2026-12-27T19:39:21.661Z",
+    "fetched_at": "2026-12-27T23:44:09.711Z",
     "stale": false
   },
   "news": {
     "data": [
-      {
-        "category": "증시",
-        "title": "증시 반등 기대? '빚투' 15거래일 연속 증가 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82UnRPY0tDVVM0N0ppbU55a3BvdFdxZ0lEdzgyWTNTT0MtV0FhUTVHSFRqM05FeTQ4NEJRVGczUlV3ei1xRW15ak53ajJveTlFV0swMjdWX2J5dGREY2tyemF0QjNyLXRWZVRiZkRqS3NQVjZ3Mzh0MUdn0gF6QVVfeXFMTW5IX0M1NF81anFpVk40emdCU2NZTnJtUVpwckRKb3IyOUtsVlRrNHZYSUgwa0Z2bXBqUEFTc1ZlYmgwM2JUcEZJWDdYY2FRVHdSeW9UdUZJZkpwdTV5TTNlY1RTOUJuYzZ2dTNRXzYtTEY5Q0NOZ3o3Z0E?oc=5",
-        "published_at": "2026-12-27T11:12:33.000Z",
-        "source": "MBC 뉴스"
-      },
       {
         "category": "증시",
         "title": "삼성전자 배당락에 美 금리인상까지 … 증시 올해 마지막 고비 넘을까 - 매일경제",
@@ -153,49 +146,56 @@
         "source": "매일경제"
       },
       {
-        "category": "경제",
-        "title": "이형일, 경제현안간담회서 양극화 대응·재정집행 관리계획 논의 - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSazE1anpWa1czQWRrVVpJSS1wVFptdE5VSnpEOVRLNTZyMVl3MVNvYU1LRDYyYXF0OHQxaFZLM3pjcERsNzBpYWNMTlg0dXVfa0pHRnI1ZHRLXzVIRUVHUFd5QmhoUHZUazlhQWZ5Nmw?oc=5",
-        "published_at": "2026-12-27T12:11:35.000Z",
-        "source": "연합인포맥스"
+        "category": "증시",
+        "title": "증시 반등 기대? '빚투' 15거래일 연속 증가 - MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82UnRPY0tDVVM0N0ppbU55a3BvdFdxZ0lEdzgyWTNTT0MtV0FhUTVHSFRqM05FeTQ4NEJRVGczUlV3ei1xRW15ak53ajJveTlFV0swMjdWX2J5dGREY2tyemF0QjNyLXRWZVRiZkRqS3NQVjZ3Mzh0MUdn0gF6QVVfeXFMTW5IX0M1NF81anFpVk40emdCU2NZTnJtUVpwckRKb3IyOUtsVlRrNHZYSUgwa0Z2bXBqUEFTc1ZlYmgwM2JUcEZJWDdYY2FRVHdSeW9UdUZJZkpwdTV5TTNlY1RTOUJuYzZ2dTNRXzYtTEY5Q0NOZ3o3Z0E?oc=5",
+        "published_at": "2026-12-27T11:12:33.000Z",
+        "source": "MBC 뉴스"
       },
       {
         "category": "경제",
-        "title": "[사설] 한은 이전이 행정수도 완성이면 경제수도 완성은? - 경기일보",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IcjFmclhNTXRlOFdubllBWWJkRHVFM0Z4eFVmMTBDemgwcGU4c25wYmEzbGs5d3ZRbkExd1pNbkFRSmI5V3FleXRHQkx1cXNwdjUxY1RKYmNGZVk?oc=5",
-        "published_at": "2026-12-27T18:04:00.000Z",
-        "source": "경기일보"
+        "title": "경기도서관, 겨울방학 맞아 한국은행과 어린이 경제교육 프로그램 운영 - 경기도뉴스포털",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQak80TFpmSXVEdmpkaDBjSzBJQ2ktWVBSUVdQT1JBaFUwcm5ueEVOTzB5alE3V3V5NHk3ZXRKV0xnM0hpUkNLWWNBZG4zNzlfVUxLUWYza3ZKaGV0YlJwdE5yMW8tMlplaXhuVE9LSXVuRlJuZlFFS2xzdjRpY1JDVDVuUTg?oc=5",
+        "published_at": "2026-12-27T22:00:00.000Z",
+        "source": "경기도뉴스포털"
+      },
+      {
+        "category": "경제",
+        "title": "내년 경제, 반도체 훈풍에도 양극화…민생회복 과제 - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55R1ROTWE4dGZremJUXzhVMzdCZnlUMHgyRmd3N05hMHZmVkthYk8tb1VwSDllamExZDhDdHZkTjdjQWotX2tFVW9MaTRTUndWRU1GQXkwQ2tCMV9XMmtjTjEtbzZSS00?oc=5",
+        "published_at": "2026-12-27T20:45:00.000Z",
+        "source": "연합뉴스TV"
       },
       {
         "category": "산업",
-        "title": "용인 반도체에 양자·AI 더한다…용인산업진흥원, '융합기술' 육성에 첫발 - 전자신문",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RX002V0xxZ1RjSEtaRDNFU1pRSXlpeWhFckRocVV2cG1kcGZPWUhwSlpvUUktbW1vRFN5dWMybk9VWWNZeFNlN0lEaVhWQQ?oc=5",
-        "published_at": "2026-12-27T15:03:56.000Z",
-        "source": "전자신문"
+        "title": "[신년인터뷰] ⑦ 이영해 울산시의장 \"산업수도 의회다운 전문성 갖춘다\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SRW9fWnZGQzdoWDlrU28tWkVnWTlXMTc5NExuem9MY1g4LW41UXA4V3VKMEN3c3ktTmNVa0EtcGZ4S01NVW5wT0RJSm5ha0tGM05DamVaMjFtQVnSAWBBVV95cUxNaXU0ZTZYNlA1cTg5MFl6a2lqczZmSG51TS1heEVXajNJamhwbTRScUtjUFljMHpyMWZFOWR3U0QyMmprOVF6dGJRdVdCSUpXdU9sT19WSDBQaHpLRlFVNmo?oc=5",
+        "published_at": "2026-12-27T22:10:26.000Z",
+        "source": "연합뉴스"
       },
       {
         "category": "산업",
-        "title": "경복대 산업안전보건과-한전, 역량강화-인재양성 협약 체결 - 에너지경제신문",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKTUF5V05mMnlzZGdvRDBKam5qUWswb3ViUTBMRzN4dlk3bXV6VWp6N1dIWVU1N1oxcFBlR3lkY2s1aXl3SThRakVuMVBtSXZXMEh0NFYwbjl4R0k?oc=5",
-        "published_at": "2026-12-27T14:07:23.000Z",
-        "source": "에너지경제신문"
+        "title": "[굿모닝퓨처]산업의 성장을 넘어 지속가능한 사회의 기반을 만들자 - 굿모닝충청",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kbEotbFVwb0xJQ0Jrb0dYb1pvNW84bmV0aU5NdEsyVGRrVUxlbjdaaU1FVTE5cUY0c1EzVWpxSzI1cTZCOUd6Q2hnaEpHaXZfU1RaaU5Ka2Q1eUJBVkJ2SVVNODJENTlFc0lhYkRRTkpJUQ?oc=5",
+        "published_at": "2026-12-27T23:04:52.000Z",
+        "source": "굿모닝충청"
       },
       {
         "category": "글로벌",
-        "title": "2026년 재테크 결산…꿈꾸던 수익률 달성했나요? [한상춘의 국제경제 읽기] - 한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQaE5BSVFQbUxMTFA1cWJ3R3kxc1kzeHhIWk1fU0ttd0xXNU9kY2JjT25wS3U4TjFXZ1ZXalhzcUd2TVFXY3dPbHlKeFdneFg0NER5V0d1VTVjZw?oc=5",
-        "published_at": "2026-12-27T08:23:16.000Z",
-        "source": "한국경제"
+        "title": "[국제 경제 흐름 읽기] 구리 16만t 광산 멈춘 칠레⋯'물 관리 실패'가 기업가치 흔든다 - 포커스온경제",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LR0JtRE01aTVVeTRteVFsYThoZ2I4NTdlc0VCNXhmQXczLXVPb0V1X09xbUx1aW5FRDhZSmdCWjlRVEVMX3YzaEVhUlJjNUFsbS1Kc3JBTmtCN2VlUGpr?oc=5",
+        "published_at": "2026-12-27T20:05:30.000Z",
+        "source": "포커스온경제"
       },
       {
         "category": "글로벌",
-        "title": "태양광·배터리 공급과잉에 칼 빼든 중국...녹색산업 치킨게임 끝나나 - ESG경제",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WNThOZURSNFY3Z2p5M1UxWVctRkd6dmFXQkhHak9ycGw4R3ZPOE1LdDBUSEhNS2ZNNElpLU9kQUdNVjJ6SDJKQlNaVHhPT2VRS3pzay1BZGpuTHA5S0IzOEhLMTJ6M09NYVo3dg?oc=5",
-        "published_at": "2026-12-27T08:44:47.000Z",
-        "source": "ESG경제"
+        "title": "“내년에도 4.5% 성장한다고?” 중국 채권시장의 반문 - 포춘코리아",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uQVRfUDJ1OFdQUDFtdVdKRk5ja1dmNDc3Z2N1aWVXdno1S3Z0RGpiM1RQdEo0UzdmVlptSkIwbHBxempyaDJhejU3OTZYMWZvbE9lV2U3amRtYUpOOFRBTW1MZ3dDNjBKeC0tQlhhVETSAXZBVV95cUxNdUE3MVF4WjBMOFc4V2xndjRlWXNCUUM2TFlxU1hHNmx3Nk9JZDlDWU5LMTZKd2huamlwblZreFVRTHRYSXlzbVh4TEVBVnB2bkhaSVJpT0VXVmNIQ082em5nTVdhYnVvdzN0V2s0TV9LOFg5U3dR?oc=5",
+        "published_at": "2026-12-27T21:00:00.000Z",
+        "source": "포춘코리아"
       }
     ],
-    "fetched_at": "2026-12-27T19:39:23.076Z",
+    "fetched_at": "2026-12-27T23:44:11.429Z",
     "stale": false
   }
 }
