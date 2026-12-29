@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-29T08:13:11.723Z",
+  "fetched_at": "2026-12-29T17:09:45.963Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1328.83,
+      "price": 1332.24,
       "previous_close": 1338.23,
-      "change_pct": -0.7,
+      "change_pct": -0.45,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-29T08:13:10.000Z",
+      "market_time": "2026-12-29T17:09:44.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-29T08:13:11.980Z",
+    "fetched_at": "2026-12-29T17:09:46.208Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,130 +72,130 @@
         "name": "카카오"
       }
     ],
-    "fetched_at": "2026-12-29T08:13:12.225Z",
+    "fetched_at": "2026-12-29T17:09:46.407Z",
     "stale": false
   },
   "stocks_us": {
     "data": [
       {
-        "symbol": "AVGO",
-        "price": 404.12,
-        "previous_close": 398.38,
-        "change_pct": 1.44,
+        "symbol": "AAPL",
+        "price": 343.28,
+        "previous_close": 343.76,
+        "change_pct": -0.14,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-28T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?range=1d&interval=1d",
-        "name": "브로드컴"
+        "market_time": "2026-12-29T17:09:40.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1d&interval=1d",
+        "name": "애플"
       },
       {
-        "symbol": "AMD",
-        "price": 484.13,
-        "previous_close": 481.1,
-        "change_pct": 0.63,
+        "symbol": "TSLA",
+        "price": 385.13,
+        "previous_close": 385.83,
+        "change_pct": -0.18,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-28T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?range=1d&interval=1d",
-        "name": "AMD"
-      },
-      {
-        "symbol": "NVDA",
-        "price": 141.85,
-        "previous_close": 141.83,
-        "change_pct": 0.01,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-28T21:00:00.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1d&interval=1d",
-        "name": "엔비디아"
+        "market_time": "2026-12-29T17:09:33.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=1d&interval=1d",
+        "name": "테슬라"
       },
       {
         "symbol": "AMZN",
-        "price": 274.04,
-        "previous_close": 274.21,
-        "change_pct": -0.06,
+        "price": 272.82,
+        "previous_close": 274.04,
+        "change_pct": -0.45,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-28T21:00:00.000Z",
+        "market_time": "2026-12-29T17:09:44.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1d&interval=1d",
         "name": "아마존"
       },
       {
-        "symbol": "AAPL",
-        "price": 343.76,
-        "previous_close": 345.67,
-        "change_pct": -0.55,
+        "symbol": "MSFT",
+        "price": 461.42,
+        "previous_close": 463.73,
+        "change_pct": -0.5,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-28T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1d&interval=1d",
-        "name": "애플"
+        "market_time": "2026-12-29T17:09:41.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=1d&interval=1d",
+        "name": "마이크로소프트"
+      },
+      {
+        "symbol": "META",
+        "price": 724.61,
+        "previous_close": 729.11,
+        "change_pct": -0.62,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-29T17:09:45.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=1d&interval=1d",
+        "name": "메타"
       }
     ],
-    "fetched_at": "2026-12-29T08:13:12.353Z",
+    "fetched_at": "2026-12-29T17:09:46.639Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "오늘의 증시 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CTUlVWnlCdDNIVDQ1QVBBdy1HWEZpVk9ySzVOb3dVTXVZTjh0NnMxT1RodElFTW1TQkZLUS1BLWNac0thdFRpVTBzdklwZ3JuSTFzTnNpVmFBMFBWallqUFRDWDkxNDdQOGxFOEFKb3EwX3g4X1NubUxR0gF6QVVfeXFMT1dSc3FMZE1sV3JtcExvcnl3LW1yVE9MQ1lnX3pHbG15LTZxMHhrbHE0bThZN1UySFFYV3djOFZJbHQ0NzlRYUpJTFptVko4Slh5UXBaT2hET1Y1amh0UW1XMm9qVjhRUHBzYmVDdkNGWXNqR01nS0RsclE?oc=5",
-        "published_at": "2026-12-29T03:22:00.000Z",
-        "source": "MBC 뉴스"
+        "title": "수출·증시 영향은 제한적…영향 장기화는 ‘우려’ - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95cDNSRVdWWHh2OFF4UUxIWDhMTDkzRFZpdlVYY0VuOGNGMXdzSFhueXVVa3VDNHFXb3pNWERVU2hPdkY1WTBWTldmanFEVFA0NFREa0FlaUJ1ZGZNVkswMlFYMURMQQ?oc=5",
+        "published_at": "2026-12-29T12:17:00.000Z",
+        "source": "KBS 뉴스"
       },
       {
         "category": "증시",
-        "title": "[3분증시] 뉴욕증시, 반도체 규제와 쿠바 공습에 하락 - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42dVhtQlNwejlFdGhXdFQ4M3E0YTVMTHA5YWFhNmp4MWlqRjE0Y0ROY2ktaWRNWHZXRnl0NlBKYmdMdHBMNkV0bjA0VFFJYlFUVEttNjdmMmxBQl9aV2ZJWWR6V1RyWVk?oc=5",
-        "published_at": "2026-12-28T23:02:00.000Z",
-        "source": "연합뉴스TV"
+        "title": "[亞증시-종합] 美 쿠바 공습에도 기술주 강세에 상승 - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yR25VX2lGclF4aFJlV2ZyWEpJdlpab2pUeDZQY0Jqck80bng4R2tDUlJzR3NlczkxN2l4cU9hZHY3aGJZaDZnQjF6TW51SE1nX2NYc25Kclp0OHhLUDlDNFNaR19hdGtHZDdyb0VlQTk?oc=5",
+        "published_at": "2026-12-29T10:19:13.000Z",
+        "source": "연합인포맥스"
       },
       {
         "category": "경제",
-        "title": "BNK금융 \"내년 동남권 경제 2.7% 성장…전국 수준 밑돌 듯\" - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pUjJ3aGZuNTZZeDJsN1lUbVMzUXVsWkwweTBRMEMyc2g3UktVVnhfR1hBcUNrNUZCQng4MlFWaC1mRUdKNTdJbXBZbmpIRTl0R0pRMkQ3RmJHZzTSAWBBVV95cUxPTnpUblJJdG5PY1hTTDI4QW1tZmdIXzY5MXZYYUJnSEx3R2ZJR1lnai1kc0I1WTRSOWtaX0VoR2JfeUc2S1JnLWt4M21pbm9iQWVFVXJqMDF4MjhVWWVKYXc?oc=5",
-        "published_at": "2026-12-29T04:55:42.000Z",
-        "source": "연합뉴스"
+        "title": "2026 전남광주 경제 10대 뉴스〉 반도체·해상풍력 뜨고 주택·석유화학·유통은 흔들 - 전남일보|진일보",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5USFZNYjAwMS1OQW1faGlVeTY4anQwUHdzVnlPVjFGdmxCSExweGpoRTZVUzdtRmp4bDMtbHlGTDRBbUcyd3pibEcwU0xGR3dRMWVuRzZBQUhpc3JmY3BlcnR4bDg4eGV6UmV4TTZHVQ?oc=5",
+        "published_at": "2026-12-29T16:00:00.000Z",
+        "source": "전남일보|진일보"
       },
       {
         "category": "경제",
-        "title": "휴엠앤씨 이충모 대표, 지역경제 활성화 공로 인천시장 표창 - 팜이데일리",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QenV3VWRzT005N2k5TXoyeTI4bFdSbGRMOHRqR2VkR25aUnExZFhPUXNWc1c1RUVyU1lKN3diS3ctZGVwM0draTZzWmhCZVdtRllkaG5DbXNELXY2V0Q5UU5fOFBoQkE3YlBzX2hR?oc=5",
-        "published_at": "2026-12-29T06:44:37.000Z",
-        "source": "팜이데일리"
+        "title": "[경제톡톡] 다사다난했던 2026년 경제…새해 전망은? - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nU3pobWdVNEo2dXRkaGluQkFKZ2VTOWdvYy1rN05jeUdndjBVQlRIUGZaRk42QXZFbHFfVkdtVnViOUpyYWJ3VkNrbUtfTm9aNkdKTFJVREptTkUyUW5ZTWFmX1l4cUQtVV9aQjhn?oc=5",
+        "published_at": "2026-12-29T11:08:00.000Z",
+        "source": "KBS 뉴스"
       },
       {
         "category": "산업",
-        "title": "[게시판] 태광산업, 2026년 '올해의 태광인상' - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hemVNUGpPaDQ5TGlXcUdjRUQ4OWVVMjVLVDJQXzg4M3MtR3pNRmxiYjk3NVVWRlFQQUlkUk51MmtkOTc0dTI3RkkwSFd1T1J1QnliWlBpdEpYQWfSAWBBVV95cUxNc1FHdDM4bmVKS2M4MzFrNzZPTjh4OUx6cmo0NjdHcVNFcExDcGszOXlMQVhxd2U2R2phZlpPbXJYcmxiMFk1N3VzX3l3U0k3OFZ6NkpabE5FR3NNUzlWSk0?oc=5",
-        "published_at": "2026-12-29T06:23:38.000Z",
-        "source": "연합뉴스"
+        "title": "2026년 하반기 태양광 산업 동향 - KDI 경제교육정보센터",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZDYxRW5sMDRkS1JIR1FHRDFXbjNVdXI0NGc4NjlGQWtScm9Sekx1Z3YxQ21OcU5VdS1laElldXN4cmRKQjl1MHRwR3dsaUV1SVFHT2pLU2c4MlVwOUI2Vl91WGpUaHlvVk1FQmI0REc3anVEOGJrM2FZSkEzZ3E2N25DNzhUS0kwNzM1NVdsUHFLUTVRT2hjbFM2VXRlZEhITEE?oc=5",
+        "published_at": "2026-12-29T14:23:44.000Z",
+        "source": "KDI 경제교육정보센터"
       },
       {
         "category": "산업",
-        "title": "코리아넷뉴스 - 2025년 우주항공산업 매출 실적 19.9% 증가 - 문화체육관광부 한국문화원",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcEpBTGpWR2l5LU9HSjBGV2FiVTV4MGRBbDRPcmRKUHZqOVhDS1NoYVZJaDNkbEJCbFBvTHFRZ1k5RUpzMjBybFBCUE5RYVVqX0tNWm4wdEtiTmZ4MDRQaXQ2YXpRV3d1TDlXbEd6TkdicjZOc1VaaHVsb1NybEVENWNrb0pNUy1yOUFVaUJtc1l5bzhIdExRT3V0eVFBUjJ2dVRkN01wYUg1SF9zaVptS2FBeDZwbVZYbjBqa0tHVjAxLTZ5T1BFbHd0QmoyTURYbENpYlVBcXI4cUFvZkU4Y1dQbkxYU0NsZndPLURBU1VmMmRhVEE?oc=5",
-        "published_at": "2026-12-29T06:39:31.000Z",
-        "source": "문화체육관광부 한국문화원"
+        "title": "태백시, RE100 산업단지로 에너지 자립 산업도시 도약 나선다 - 강원일보",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oZ1Jsb2NLd1dEamFIa2xobXBBb3hlNG8zcnhubllyaVNGdHdUZk84cFVlblhYSU9JMUI1Q1pDbVM3NFdmdm5TNnI1LU1hZ3FVb2N4aGlDVFlRRzg?oc=5",
+        "published_at": "2026-12-29T15:05:00.000Z",
+        "source": "강원일보"
       },
       {
         "category": "글로벌",
-        "title": "[국제경제 흐름 읽기] AI 설비투자 영향 미국 11월 상품 무역적자 사상최대 - 포커스온경제",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TdEJlY1VFZklwWHNBbHZiMzVTX0xwcjdjUzVIS1hQNHZoaUx5TmhuMUtjLXI5Y0NBdUhoUTRFZTAzRlBvSE1FT1A5YmJ3MHAwd2p5UzBaeW50Q2dLVzl3Xw?oc=5",
-        "published_at": "2026-12-28T21:04:27.000Z",
-        "source": "포커스온경제"
+        "title": "[2027 신년기획] 경제규모 韓 절반인데 시총은 1.2배 대만...AI로 벌고 배당으로 키웠다 - 매일경제 마켓",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XVWZOR3dRbHRibmZYV0lpXzZjenZjNHhNdUJhNHo4Uk00RWxBalhRX1pGUDRzdTd0clBubXBIOVlVRF93UExBTkw5aFk2NDh2SUE?oc=5",
+        "published_at": "2026-12-29T15:24:27.000Z",
+        "source": "매일경제 마켓"
       },
       {
         "category": "글로벌",
-        "title": "최대 교역국에 폭격 맞은 쿠바의 딜레마 - 포춘코리아",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JcTQ2cUpvSlh6Y0Z3SnljV2JyT2Z1aC1fbHJvWmJfekNOckdSUVZHbnhvblh1c2pHbTlITmpwNTJrY0xJQ0dBbVVVdGNWaER0cTcxZDZZMEpfRms2Q3FYVks1S0pSQWdBOFN3b2xMY1TSAXZBVV95cUxQZEhsSlpXVnJuVEtxS1gyMXNodEtqNkx6VERzRHhlY2pRal83WGNWVXZjQU9hR2gyQm9pYXdPcnZtVTh4Q3VlbmVpLXFlWC1EcHdhVTZwWXAyaHNEUEFmZ1BTRjVBT1FyU041NTVlQ1JBdHJFeGtB?oc=5",
-        "published_at": "2026-12-29T04:00:00.000Z",
-        "source": "포춘코리아"
+        "title": "조선일보 선정 2026년 국제 10대 뉴스 - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlJkQXJtZjhsbHZzZWV4U0g1VVJOTmY3ZS1fdmJtVmpYVWpoSnFyWFhuT05EWDBlNDZyOHMyZmxOR3JUbTdjd1NBQmcySGw4U2RsbnlRVjhKNUt1V3hEVVVnU3lpMzBYRENsM2xyNkJUYWhnZnlHdjR2MmFLb3Z1SjhyaXRjenBWUENTekNRcnY3YlpTNDRkU0pmbW5BUQ?oc=5",
+        "published_at": "2026-12-29T15:45:00.000Z",
+        "source": "조선일보"
       }
     ],
-    "fetched_at": "2026-12-29T08:13:13.838Z",
+    "fetched_at": "2026-12-29T17:09:48.198Z",
     "stale": false
   }
 }
