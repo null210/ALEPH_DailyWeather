@@ -1,139 +1,139 @@
 {
-  "fetched_at": "2026-12-28T16:26:50.774Z",
+  "fetched_at": "2026-12-29T01:01:51.764Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1337.87,
-      "previous_close": 1332.78,
-      "change_pct": 0.38,
+      "price": 1335.26,
+      "previous_close": 1338.23,
+      "change_pct": -0.22,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-28T15:43:07.000Z",
+      "market_time": "2026-12-29T01:01:49.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-28T16:26:50.890Z",
+    "fetched_at": "2026-12-29T01:01:51.894Z",
     "stale": false
   },
   "stocks_kr": {
     "data": [
       {
-        "symbol": "068270.KS",
-        "price": 222000,
-        "previous_close": 212000,
-        "change_pct": 4.72,
+        "symbol": "000660.KS",
+        "price": 1177500,
+        "previous_close": 1134000,
+        "change_pct": 3.84,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-28T06:30:18.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/068270.KS?range=1d&interval=1d",
-        "name": "셀트리온"
+        "market_time": "2026-12-29T00:41:51.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?range=1d&interval=1d",
+        "name": "SK하이닉스"
       },
       {
-        "symbol": "207940.KS",
-        "price": 1464000,
-        "previous_close": 1426000,
-        "change_pct": 2.66,
+        "symbol": "005930.KS",
+        "price": 181700,
+        "previous_close": 178134,
+        "change_pct": 2,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-28T06:30:06.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/207940.KS?range=1d&interval=1d",
-        "name": "삼성바이오로직스"
-      },
-      {
-        "symbol": "373220.KS",
-        "price": 342000,
-        "previous_close": 338500,
-        "change_pct": 1.03,
-        "currency": "KRW",
-        "exchange": "KSE",
-        "market_time": "2026-12-28T06:30:22.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/373220.KS?range=1d&interval=1d",
-        "name": "LG에너지솔루션"
-      },
-      {
-        "symbol": "105560.KS",
-        "price": 143500,
-        "previous_close": 143500,
-        "change_pct": 0,
-        "currency": "KRW",
-        "exchange": "KSE",
-        "market_time": "2026-12-28T06:30:14.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/105560.KS?range=1d&interval=1d",
-        "name": "KB금융"
+        "market_time": "2026-12-29T00:41:51.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/005930.KS?range=1d&interval=1d",
+        "name": "삼성전자"
       },
       {
         "symbol": "012450.KS",
-        "price": 735000,
-        "previous_close": 737000,
-        "change_pct": -0.27,
+        "price": 748000,
+        "previous_close": 735000,
+        "change_pct": 1.77,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-28T06:30:08.000Z",
+        "market_time": "2026-12-29T00:41:47.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/012450.KS?range=1d&interval=1d",
         "name": "한화에어로스페이스"
+      },
+      {
+        "symbol": "005380.KS",
+        "price": 316500,
+        "previous_close": 311000,
+        "change_pct": 1.77,
+        "currency": "KRW",
+        "exchange": "KSE",
+        "market_time": "2026-12-29T00:41:49.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/005380.KS?range=1d&interval=1d",
+        "name": "현대차"
+      },
+      {
+        "symbol": "035720.KS",
+        "price": 30975,
+        "previous_close": 30750,
+        "change_pct": 0.73,
+        "currency": "KRW",
+        "exchange": "KSE",
+        "market_time": "2026-12-29T00:41:49.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/035720.KS?range=1d&interval=1d",
+        "name": "카카오"
       }
     ],
-    "fetched_at": "2026-12-28T16:26:50.983Z",
+    "fetched_at": "2026-12-29T01:01:52.043Z",
     "stale": false
   },
   "stocks_us": {
     "data": [
       {
-        "symbol": "AMZN",
-        "price": 273.06,
-        "previous_close": 274.21,
-        "change_pct": -0.42,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-28T16:26:49.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1d&interval=1d",
-        "name": "아마존"
-      },
-      {
-        "symbol": "MSFT",
-        "price": 464.105,
-        "previous_close": 466.63,
-        "change_pct": -0.54,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-28T16:26:45.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=1d&interval=1d",
-        "name": "마이크로소프트"
-      },
-      {
         "symbol": "AVGO",
-        "price": 396.14,
+        "price": 404.12,
         "previous_close": 398.38,
-        "change_pct": -0.56,
+        "change_pct": 1.44,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-28T16:26:49.000Z",
+        "market_time": "2026-12-28T21:00:01.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?range=1d&interval=1d",
         "name": "브로드컴"
       },
       {
-        "symbol": "AAPL",
-        "price": 343.573,
-        "previous_close": 345.67,
-        "change_pct": -0.61,
+        "symbol": "AMD",
+        "price": 484.13,
+        "previous_close": 481.1,
+        "change_pct": 0.63,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-28T16:26:50.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1d&interval=1d",
-        "name": "애플"
+        "market_time": "2026-12-28T21:00:01.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?range=1d&interval=1d",
+        "name": "AMD"
       },
       {
         "symbol": "NVDA",
-        "price": 139.745,
+        "price": 141.85,
         "previous_close": 141.83,
-        "change_pct": -1.47,
+        "change_pct": 0.01,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-28T16:26:50.000Z",
+        "market_time": "2026-12-28T21:00:00.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1d&interval=1d",
         "name": "엔비디아"
+      },
+      {
+        "symbol": "AMZN",
+        "price": 274.04,
+        "previous_close": 274.21,
+        "change_pct": -0.06,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-28T21:00:00.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1d&interval=1d",
+        "name": "아마존"
+      },
+      {
+        "symbol": "AAPL",
+        "price": 343.76,
+        "previous_close": 345.67,
+        "change_pct": -0.55,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-28T21:00:01.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1d&interval=1d",
+        "name": "애플"
       }
     ],
-    "fetched_at": "2026-12-28T16:26:51.103Z",
+    "fetched_at": "2026-12-29T01:01:52.121Z",
     "stale": false
   },
   "news": {
@@ -197,6 +197,6 @@
     ],
     "fetched_at": "2026-12-28T06:05:51.147Z",
     "stale": true,
-    "error": "HTTP 503 https://news.google.com/rss/search?q=%EC%A6%9D%EC%8B%9C%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko"
+    "error": "HTTP 429 https://news.google.com/rss/search?q=%EC%A6%9D%EC%8B%9C%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko"
   }
 }
