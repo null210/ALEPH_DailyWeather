@@ -1,78 +1,78 @@
 {
-  "fetched_at": "2026-12-29T01:01:51.764Z",
+  "fetched_at": "2026-12-29T08:13:11.723Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1335.26,
+      "price": 1328.83,
       "previous_close": 1338.23,
-      "change_pct": -0.22,
+      "change_pct": -0.7,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-29T01:01:49.000Z",
+      "market_time": "2026-12-29T08:13:10.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-29T01:01:51.894Z",
+    "fetched_at": "2026-12-29T08:13:11.980Z",
     "stale": false
   },
   "stocks_kr": {
     "data": [
       {
-        "symbol": "000660.KS",
-        "price": 1177500,
-        "previous_close": 1134000,
-        "change_pct": 3.84,
-        "currency": "KRW",
-        "exchange": "KSE",
-        "market_time": "2026-12-29T00:41:51.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?range=1d&interval=1d",
-        "name": "SK하이닉스"
-      },
-      {
-        "symbol": "005930.KS",
-        "price": 181700,
-        "previous_close": 178134,
-        "change_pct": 2,
-        "currency": "KRW",
-        "exchange": "KSE",
-        "market_time": "2026-12-29T00:41:51.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/005930.KS?range=1d&interval=1d",
-        "name": "삼성전자"
-      },
-      {
         "symbol": "012450.KS",
-        "price": 748000,
+        "price": 777000,
         "previous_close": 735000,
-        "change_pct": 1.77,
+        "change_pct": 5.71,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-29T00:41:47.000Z",
+        "market_time": "2026-12-29T06:30:15.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/012450.KS?range=1d&interval=1d",
         "name": "한화에어로스페이스"
       },
       {
-        "symbol": "005380.KS",
-        "price": 316500,
-        "previous_close": 311000,
-        "change_pct": 1.77,
+        "symbol": "373220.KS",
+        "price": 354500,
+        "previous_close": 342000,
+        "change_pct": 3.65,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-29T00:41:49.000Z",
+        "market_time": "2026-12-29T06:30:28.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/373220.KS?range=1d&interval=1d",
+        "name": "LG에너지솔루션"
+      },
+      {
+        "symbol": "005380.KS",
+        "price": 318000,
+        "previous_close": 311000,
+        "change_pct": 2.25,
+        "currency": "KRW",
+        "exchange": "KSE",
+        "market_time": "2026-12-29T06:30:14.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/005380.KS?range=1d&interval=1d",
         "name": "현대차"
       },
       {
-        "symbol": "035720.KS",
-        "price": 30975,
-        "previous_close": 30750,
-        "change_pct": 0.73,
+        "symbol": "000660.KS",
+        "price": 1157000,
+        "previous_close": 1134000,
+        "change_pct": 2.03,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-29T00:41:49.000Z",
+        "market_time": "2026-12-29T06:30:15.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?range=1d&interval=1d",
+        "name": "SK하이닉스"
+      },
+      {
+        "symbol": "035720.KS",
+        "price": 31350,
+        "previous_close": 30750,
+        "change_pct": 1.95,
+        "currency": "KRW",
+        "exchange": "KSE",
+        "market_time": "2026-12-29T06:30:13.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/035720.KS?range=1d&interval=1d",
         "name": "카카오"
       }
     ],
-    "fetched_at": "2026-12-29T01:01:52.043Z",
+    "fetched_at": "2026-12-29T08:13:12.225Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,7 +133,7 @@
         "name": "애플"
       }
     ],
-    "fetched_at": "2026-12-29T01:01:52.121Z",
+    "fetched_at": "2026-12-29T08:13:12.353Z",
     "stale": false
   },
   "news": {
@@ -141,62 +141,61 @@
       {
         "category": "증시",
         "title": "오늘의 증시 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13X1dnWHBWenc1ZjZOMkExZ0JoNHFaWWlia2xTNXBHQUwyTWF3bzlxSjFEWlp5YWRIR0RxUFVvYkFrLU1ObWhHOVEzVXZwUE90cmpPTzV0akhmcE8xdnRucG1IZjBhektnTlVPSVhPSEI4eHNuNFFJQVZR0gF6QVVfeXFMUEtiVmEwcTVxN256a3FDNUZfdW1aSmU5ZDJ6NG5tOHpiempmR3o1YlhMaGVnQ2dKTE5xT0xzYTZYYVFFY3F1VWJEMld6MTA1NzhvcGpLQXR1UmR1c2NIMXdJUDZDTmFIT1U0ZElDOERiaFdkRGF6VGd4TVE?oc=5",
-        "published_at": "2026-12-28T03:23:34.000Z",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CTUlVWnlCdDNIVDQ1QVBBdy1HWEZpVk9ySzVOb3dVTXVZTjh0NnMxT1RodElFTW1TQkZLUS1BLWNac0thdFRpVTBzdklwZ3JuSTFzTnNpVmFBMFBWallqUFRDWDkxNDdQOGxFOEFKb3EwX3g4X1NubUxR0gF6QVVfeXFMT1dSc3FMZE1sV3JtcExvcnl3LW1yVE9MQ1lnX3pHbG15LTZxMHhrbHE0bThZN1UySFFYV3djOFZJbHQ0NzlRYUpJTFptVko4Slh5UXBaT2hET1Y1amh0UW1XMm9qVjhRUHBzYmVDdkNGWXNqR01nS0RsclE?oc=5",
+        "published_at": "2026-12-29T03:22:00.000Z",
         "source": "MBC 뉴스"
       },
       {
         "category": "증시",
-        "title": "거래소, 증시 통계 제공 포털 개편…\"국내외 투자자 저변 확대\" - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42ZjM3aHhsVFFBMjFSMEExUXY1SmJEeWw4cnRWNnhOWnJTVUgwanMwSkdNbEN0dzAwLVFTcHV5M0dkV3NVZ1hDSVJuMDM3ZUxTcU53eHhpVlh1Z1HSAWBBVV95cUxPRDlUR1A0LXZGQlMySnFWVHQ1Nm9yeC1uZ3RYWE80X2VKWU1zbkpzYmJzdldrakY5YkV3OVhISkdGY2NtUHpZeHhVR0kwc1pkREVQRnl6NVg1WWVIczI3RXc?oc=5",
-        "published_at": "2026-12-28T00:42:15.000Z",
+        "title": "[3분증시] 뉴욕증시, 반도체 규제와 쿠바 공습에 하락 - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42dVhtQlNwejlFdGhXdFQ4M3E0YTVMTHA5YWFhNmp4MWlqRjE0Y0ROY2ktaWRNWHZXRnl0NlBKYmdMdHBMNkV0bjA0VFFJYlFUVEttNjdmMmxBQl9aV2ZJWWR6V1RyWVk?oc=5",
+        "published_at": "2026-12-28T23:02:00.000Z",
+        "source": "연합뉴스TV"
+      },
+      {
+        "category": "경제",
+        "title": "BNK금융 \"내년 동남권 경제 2.7% 성장…전국 수준 밑돌 듯\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pUjJ3aGZuNTZZeDJsN1lUbVMzUXVsWkwweTBRMEMyc2g3UktVVnhfR1hBcUNrNUZCQng4MlFWaC1mRUdKNTdJbXBZbmpIRTl0R0pRMkQ3RmJHZzTSAWBBVV95cUxPTnpUblJJdG5PY1hTTDI4QW1tZmdIXzY5MXZYYUJnSEx3R2ZJR1lnai1kc0I1WTRSOWtaX0VoR2JfeUc2S1JnLWt4M21pbm9iQWVFVXJqMDF4MjhVWWVKYXc?oc=5",
+        "published_at": "2026-12-29T04:55:42.000Z",
         "source": "연합뉴스"
       },
       {
         "category": "경제",
-        "title": "심상찮은 채권시장 신호…\"中 경제, 자유낙하로 추락\" - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04ZFNqeGlQbnhXY0VkWE4ySG50SFlkbW5HV0toemJvVU1wd3k2aE9TWFY5Qk83ZnItSjB1aGNCWVplVkdEdENDV2hGcWRRRkoyTGw5ZFV6QXVHeU9zVS1MUFdvSG9LRDlMRlFsRzNWR1Q?oc=5",
-        "published_at": "2026-12-28T03:44:07.000Z",
-        "source": "연합인포맥스"
+        "title": "휴엠앤씨 이충모 대표, 지역경제 활성화 공로 인천시장 표창 - 팜이데일리",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QenV3VWRzT005N2k5TXoyeTI4bFdSbGRMOHRqR2VkR25aUnExZFhPUXNWc1c1RUVyU1lKN3diS3ctZGVwM0draTZzWmhCZVdtRllkaG5DbXNELXY2V0Q5UU5fOFBoQkE3YlBzX2hR?oc=5",
+        "published_at": "2026-12-29T06:44:37.000Z",
+        "source": "팜이데일리"
       },
       {
-        "category": "경제",
-        "title": "\"올해 아시아 최고 승자는 블랙핑크 리사\" - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MTUMtQmMwNUNyWFBrOUkxUHdqOUF0bDR4LU1kQ0pJZjA5VDhDOUZxSENXT3psUTY2aFBuMEUxeFdvWUVtazhsSkJvb2o1STlWSEd0MWJ4QVNLUGc?oc=5",
-        "published_at": "2026-12-28T02:41:03.000Z",
+        "category": "산업",
+        "title": "[게시판] 태광산업, 2026년 '올해의 태광인상' - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hemVNUGpPaDQ5TGlXcUdjRUQ4OWVVMjVLVDJQXzg4M3MtR3pNRmxiYjk3NVVWRlFQQUlkUk51MmtkOTc0dTI3RkkwSFd1T1J1QnliWlBpdEpYQWfSAWBBVV95cUxNc1FHdDM4bmVKS2M4MzFrNzZPTjh4OUx6cmo0NjdHcVNFcExDcGszOXlMQVhxd2U2R2phZlpPbXJYcmxiMFk1N3VzX3l3U0k3OFZ6NkpabE5FR3NNUzlWSk0?oc=5",
+        "published_at": "2026-12-29T06:23:38.000Z",
         "source": "연합뉴스"
       },
       {
         "category": "산업",
-        "title": "(2026.12.17) 2026년 제10차 에너지･산업 전환 분과위원회 회의 결과 - 국가기후위기대응위원회",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbnlZYUVNZlZOU2tFZkNsZWpiQnZvM09tZnpEcnhMaEVpQ0RmcDBIb19MckpRd0xfeW8xdU5TbWRfblNoeEZDWmV1Q2FIUEtWNndvRUZrWGJTNDN5NU9JZ28xaWJpbnkteFpsZGRyZHRxMk1ObmdBY0hzUFlwU3R2ekRuT2J4YWZiU3pfaGRpeVlRYnRvbkFDZUFlNA?oc=5",
-        "published_at": "2026-12-28T05:10:15.000Z",
-        "source": "국가기후위기대응위원회"
-      },
-      {
-        "category": "산업",
-        "title": "내년 산업 기상도, 반도체만 맑음…철강·석화 4년째 흐림 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUC1KNVNZYjRSOGplemc3SXVWM0ttUU40QXI5Z2F5TjNocG80Z0xIc1BmLVpGNUtlUENtQmVjRVUwS1pHdnhacno4VWFiclMwekxFU29vLUZRQnc?oc=5",
-        "published_at": "2026-12-28T03:00:11.000Z",
-        "source": "연합뉴스"
+        "title": "코리아넷뉴스 - 2025년 우주항공산업 매출 실적 19.9% 증가 - 문화체육관광부 한국문화원",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcEpBTGpWR2l5LU9HSjBGV2FiVTV4MGRBbDRPcmRKUHZqOVhDS1NoYVZJaDNkbEJCbFBvTHFRZ1k5RUpzMjBybFBCUE5RYVVqX0tNWm4wdEtiTmZ4MDRQaXQ2YXpRV3d1TDlXbEd6TkdicjZOc1VaaHVsb1NybEVENWNrb0pNUy1yOUFVaUJtc1l5bzhIdExRT3V0eVFBUjJ2dVRkN01wYUg1SF9zaVptS2FBeDZwbVZYbjBqa0tHVjAxLTZ5T1BFbHd0QmoyTURYbENpYlVBcXI4cUFvZkU4Y1dQbkxYU0NsZndPLURBU1VmMmRhVEE?oc=5",
+        "published_at": "2026-12-29T06:39:31.000Z",
+        "source": "문화체육관광부 한국문화원"
       },
       {
         "category": "글로벌",
-        "title": "[국제경제 10대 뉴스-①] 미·이란 전쟁과 워시號 출범 - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rOWhjNlZSeDJGdHFwR0NjWkdwVzlXXzhic0hEUEpSUDNJcV9ISEpMZF91Wk9IWXJHSDEwSzdySkhhY09Ccng0SE5iNDRmMmlITTlpZVJMWEV5Nkc5b3V6MGp0RTNLeWR5WTRLR3pEV2o?oc=5",
-        "published_at": "2026-12-28T02:00:01.000Z",
-        "source": "연합인포맥스"
+        "title": "[국제경제 흐름 읽기] AI 설비투자 영향 미국 11월 상품 무역적자 사상최대 - 포커스온경제",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TdEJlY1VFZklwWHNBbHZiMzVTX0xwcjdjUzVIS1hQNHZoaUx5TmhuMUtjLXI5Y0NBdUhoUTRFZTAzRlBvSE1FT1A5YmJ3MHAwd2p5UzBaeW50Q2dLVzl3Xw?oc=5",
+        "published_at": "2026-12-28T21:04:27.000Z",
+        "source": "포커스온경제"
       },
       {
         "category": "글로벌",
-        "title": "세계 폐배터리 43% 처리 경로 불명…자원순환 관리 사각지대 - ESG경제",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pMktKR21QMnY0WGdZZzA2VUFleENVdGhUUmNodmJfWFItUTVqa2NKY0FpblFlZ1JLQktTYmlwOExjUlpRbURYeUMxT19QeFVkZVYwTThfZ3V1NTlkUWRNLUNfWkY1Z3JzOU1QSw?oc=5",
-        "published_at": "2026-12-28T05:29:34.000Z",
-        "source": "ESG경제"
+        "title": "최대 교역국에 폭격 맞은 쿠바의 딜레마 - 포춘코리아",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JcTQ2cUpvSlh6Y0Z3SnljV2JyT2Z1aC1fbHJvWmJfekNOckdSUVZHbnhvblh1c2pHbTlITmpwNTJrY0xJQ0dBbVVVdGNWaER0cTcxZDZZMEpfRms2Q3FYVks1S0pSQWdBOFN3b2xMY1TSAXZBVV95cUxQZEhsSlpXVnJuVEtxS1gyMXNodEtqNkx6VERzRHhlY2pRal83WGNWVXZjQU9hR2gyQm9pYXdPcnZtVTh4Q3VlbmVpLXFlWC1EcHdhVTZwWXAyaHNEUEFmZ1BTRjVBT1FyU041NTVlQ1JBdHJFeGtB?oc=5",
+        "published_at": "2026-12-29T04:00:00.000Z",
+        "source": "포춘코리아"
       }
     ],
-    "fetched_at": "2026-12-28T06:05:51.147Z",
-    "stale": true,
-    "error": "HTTP 429 https://news.google.com/rss/search?q=%EC%A6%9D%EC%8B%9C%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko"
+    "fetched_at": "2026-12-29T08:13:13.838Z",
+    "stale": false
   }
 }
