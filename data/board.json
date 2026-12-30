@@ -1,78 +1,78 @@
 {
-  "fetched_at": "2026-12-30T06:03:45.800Z",
+  "fetched_at": "2026-12-30T14:08:00.783Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1332.78,
+      "price": 1332.66,
       "previous_close": 1331.13,
-      "change_pct": 0.12,
+      "change_pct": 0.11,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-30T06:03:39.000Z",
+      "market_time": "2026-12-30T14:07:50.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-30T06:03:45.946Z",
+    "fetched_at": "2026-12-30T14:08:00.917Z",
     "stale": false
   },
   "stocks_kr": {
     "data": [
       {
         "symbol": "207940.KS",
-        "price": 1607000,
+        "price": 1591000,
         "previous_close": 1467000,
-        "change_pct": 9.54,
+        "change_pct": 8.45,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-30T05:43:44.000Z",
+        "market_time": "2026-12-30T06:30:27.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/207940.KS?range=1d&interval=1d",
         "name": "삼성바이오로직스"
       },
       {
         "symbol": "068270.KS",
-        "price": 233000,
+        "price": 232500,
         "previous_close": 224500,
-        "change_pct": 3.79,
+        "change_pct": 3.56,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-30T05:43:45.000Z",
+        "market_time": "2026-12-30T06:30:27.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/068270.KS?range=1d&interval=1d",
         "name": "셀트리온"
       },
       {
         "symbol": "373220.KS",
-        "price": 366500,
+        "price": 367000,
         "previous_close": 354500,
-        "change_pct": 3.39,
+        "change_pct": 3.53,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-30T05:43:43.000Z",
+        "market_time": "2026-12-30T06:30:19.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/373220.KS?range=1d&interval=1d",
         "name": "LG에너지솔루션"
       },
       {
         "symbol": "035720.KS",
-        "price": 31650,
+        "price": 31600,
         "previous_close": 31350,
-        "change_pct": 0.96,
+        "change_pct": 0.8,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-30T05:43:45.000Z",
+        "market_time": "2026-12-30T06:30:19.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/035720.KS?range=1d&interval=1d",
         "name": "카카오"
       },
       {
         "symbol": "005380.KS",
-        "price": 318000,
+        "price": 317500,
         "previous_close": 318000,
-        "change_pct": 0,
+        "change_pct": -0.16,
         "currency": "KRW",
         "exchange": "KSE",
-        "market_time": "2026-12-30T05:43:44.000Z",
+        "market_time": "2026-12-30T06:30:27.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/005380.KS?range=1d&interval=1d",
         "name": "현대차"
       }
     ],
-    "fetched_at": "2026-12-30T06:03:46.066Z",
+    "fetched_at": "2026-12-30T14:08:01.055Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,69 +133,69 @@
         "name": "메타"
       }
     ],
-    "fetched_at": "2026-12-30T06:03:46.144Z",
+    "fetched_at": "2026-12-30T14:08:01.143Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "오늘의 증시 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Lb2Qzd21uYkVyR0VOa3hLcmJ2QXJlV2lBaFU4SGNsZnNicV9YeTZIeW1VZlZGZml5QVV0d2NlREJEU1FyaDRFOFhVUTJUZFZhS1hxLTVsZ3FuUHJoTC14bnd0WDhlV0FoNU1kWHZYMzRfZkRpaTRXSExB0gF6QVVfeXFMTmZJOWJEOXJnRXczb2tjc0FyX2tEQjRSNzNkNkh5R1oxd0JwdW1ONUhkcEc0eXQwY1l6Q2xVWmlKRlFBdWpyVThKd3FmNjVJV0lMRWpqRHVObTRrT2xJUzZUZ2NPSllMRG9FdGxBNTNURUF3aEFVXzV3VWc?oc=5",
-        "published_at": "2026-12-30T03:22:11.000Z",
-        "source": "MBC 뉴스"
+        "title": "9천 찍었던 코스피…5,170선으로 올해 증시 마침표 - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SY09pTk1hZXRTb3kySnVlWUNsajNYa2ozMFNXUzExbFF4c1Q2TExuVTJUT3d3dUdnZTJrbktzMFJpc2h0aWdELWlKU2oxM1ZGNjd1akhSb25aMzZ5TmM3LUpiTWVQeFU?oc=5",
+        "published_at": "2026-12-30T11:35:00.000Z",
+        "source": "연합뉴스TV"
       },
       {
         "category": "증시",
         "title": "출발증시 2부 - 한국경제TV",
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0FUUWt6ZHYxNGIyeF81bmNSdzZkVlZJVkk0YUkwZUYwb2pVQ3pQbHNyWFloQ2lDMVJQR0VhYXptdGVNMDE2cmR3YW5TSlhuOUdVdXBfZ1VHQk5HNWRHcnpkYWluWmFFR1JIMHdLbmFqcndNcVh6X2hObDh0bG54X2pxSE04aFVOWTZKLUhoYkRuZFpnNFk0dGc2dklxejhFQk9B?oc=5",
-        "published_at": "2026-12-30T01:26:08.000Z",
+        "published_at": "2026-12-30T07:26:09.000Z",
         "source": "한국경제TV"
       },
       {
         "category": "경제",
-        "title": "올해는 ‘소비 한파’, 내년은 ‘AI 전환’…숨 가쁜 대구 경제 - 대구일보",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TX3liUkFPVW0wRGkyVWRjSDl3RmVIbHJJVE9RdlRHMUVJbmk1TEsxQVV4aElzNVpVSGJPLWdlVmM2dTU1VUN0YlA0YVZhMXZwQm54bFNfaFo1X2VINlR5TUZtSC13MTlH?oc=5",
-        "published_at": "2026-12-30T05:06:30.000Z",
-        "source": "대구일보"
+        "title": "[같이경제] 생산·투자 ‘기대’, 소비는 ‘한파’…명암 뚜렷 - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xeG1GcHoyREtOSlhtVWU2bkNTbDRYZUd5RlZLWU9yb0MxR293ZDdVbE0xM1FTQTBXcV9CX3NEbjJTcGJVa1VibnAtUFlhS0hzZVVGR1RFczc1WHZ2S2pfRHljdUxBdw?oc=5",
+        "published_at": "2026-12-30T10:18:00.000Z",
+        "source": "KBS 뉴스"
       },
       {
         "category": "경제",
-        "title": "세종일자리경제진흥원, 청년성장프로젝트 2년 연속 우수기관 선정 - 세종의소리",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UbUZpakpuWHgwRXZLTDJseGU4dkdrQ0x3d0U0OUpBbWJqSW9KYXNaY1ZMUlNvRGY2aTZVMnY2RVlHU0pFTjhTdHFibWxXbXpZb0IzMnFvMUdmcklDeUJwOGZoSS12aHc?oc=5",
-        "published_at": "2026-12-30T05:12:50.000Z",
-        "source": "세종의소리"
+        "title": "순환경제 조직 격상 발표 하루 만에…환경단체, 기후부 장관·국장 고발 - 기후에너지데이터뱅크",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IN0wwUWQ2NjNyeU4xMUt3VEdsZjhJVzkyT3U2SEZCYi1WUTFKNEFDbVQ2VVRLQjhTajlVLVBnbk80T3QwX3huTDhuUWlxckI3bWZrUFh6RHp5SFltMFE?oc=5",
+        "published_at": "2026-12-30T09:10:03.000Z",
+        "source": "기후에너지데이터뱅크"
       },
       {
         "category": "산업",
-        "title": "산업부, 산업단지 'M.AX 확산' 협력방안 논의 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wcXQzdHNyR09RREZuaDFqWGFpMXlYSGl3WmJEY1NhMFZydzRoQlViYTBvVk9pTXpES1JPOVUtWmpIc0wxdnhjMlg3WVNPRHZHdHFLVE1sbGJaMnfSAWBBVV95cUxPNDg5Q0ozUEhNampEY0QtQU05QTk5TU9HOERjWDJrUExOOFZWMTBNVTVUenRWNEUwaTgyTFI4T3JKdDFhdE50WW1PdTRtSFY5S2M4MXZ2UmhOTHQtdmNuU0Q?oc=5",
-        "published_at": "2026-12-30T05:30:01.000Z",
+        "title": "HD현대중공업, 노사 간 산업 전환 협약 체결 - 디일렉",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43aWtfWnNfeC1ocTFOaUxWREE2VE9oRWpKb0RiVHdJb0FIdkxfT1V6MDFpMHlFVW5sRE5XYUp4SGQwZGVIV0Q1WUYtMEhFR19GcDJYM2llbzJQbUQ1NXI4QmdIRk5fdw?oc=5",
+        "published_at": "2026-12-30T11:05:40.000Z",
+        "source": "디일렉"
+      },
+      {
+        "category": "산업",
+        "title": "[인사] 산업통상부 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zNzJvWjdnV29FeFM5X293U1lUcDJGX2FLVDl5TGFJVVUtQy1pQU1VX1BEVXdKTnVnQTg1OVl2MDNqZWw0OHZwY2VrUzQxOW5UNkd5WEE3eDhwYVnSAWBBVV95cUxQUUR3WVRzZ3puOGVxTjNFaExtbU5iSldsanVSdkg4bzE2cHR4RjdFdUN2LXY2cTVQallEdjdaV3dSb2M0VGtkN29XYWJjSG1WWXhlVGlNanFKakRKYWNUUHM?oc=5",
+        "published_at": "2026-12-30T09:41:45.000Z",
         "source": "연합뉴스"
       },
       {
-        "category": "산업",
-        "title": "산업단지 1370곳에 M.AX 확산…정부·대학·기관 협력 강화 - 전기신문",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOeWtNRmdpOEJyenYxdkJzaE5SUkRSemdmLWZ6RDNFRjlRRTlfZHltVkVFV3NtVTB0UnBodzQ5X1RBd0lhOUU3QTc5amx3cDF3c0h4TFM2UnhpVDRMeWJMOWZGbFJFVGlab3Awd9IBcEFVX3lxTFByWW1IdVU2dnhkMVNZb3N1OHNKNGZ3cUdNZUxMc1ZCOHZlZzQwSmhobVFTZ3djSDdOYlNxWnZTTzFwdjlyV21HbzZBZUNsb3JBcUs1Q1ZZUW1yZFlDcDRBREhJRWp1SEVJUk11T1lZM18?oc=5",
-        "published_at": "2026-12-30T05:30:00.000Z",
-        "source": "전기신문"
+        "category": "글로벌",
+        "title": "AI 패권전쟁이 키운 ‘킹달러·킹위안’…세계 경제 뒤흔든다 - 이데일리",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYVdBa2ZOQk5jSlhxazZFTlN1M2wwMkdDemFFN0tCb2w1RTlibTJkOUx0dmZGVnJsR1JUejFwWEQzZ09aZXM0eDdpTFM1cERPMjJLc0xoOVRSdW55YzZXRUhRMUstZXlzMGVJNVpNSC1tRkdYc3VvZzJSenA4LUhiNw?oc=5",
+        "published_at": "2026-12-30T11:00:04.000Z",
+        "source": "이데일리"
       },
       {
         "category": "글로벌",
-        "title": "“쿠바 사태 과소평가 말라” 텍사스 석유 거물의 경고 - 포춘코리아",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wZ0REMnFvTnFZZDFxX0tOWVZXSU9EUnBoRTc3Nll4enlMMHBTN2VfMWNWQ2kxcTVSWlEwbm0yeVg2NGR5aEE2UUJzdWYxTjZhcHAtYXo1d3dDd2VZeHJPOW5DdTVneGNhSWdUWG9pOFhRUdIBdkFVX3lxTE9fT3gwT0VYR1JhY25tSGlONm0xcXU4T3VsSVp1Qzd5THhCbUtPeDNUdXZfY0VWVktBWUYzRGF6b0xRZG9DclNpdTNnRnZhWDJFNkotOFNCTVlBRGY5ZFk5d1ByQkdZZWFYQWE1SFVOTGJPN1p1cWc?oc=5",
-        "published_at": "2026-12-29T23:40:11.000Z",
+        "title": "빌 게이츠의 두 번째 자선단체는 뭐가 다를까 - 포춘코리아",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5cVFnU281YjBIZDZqb2cyVm95eHgyRkJRazc5WlpKSWFDSU9YMHBiZmd3bHNPVC02eWpObFBPd21fRTQ4R3EzOElaa2E2QXZNVGR1X2RiVDlFTWhqMUFtSWh3N0xES1Vka3N4OXNPOUFld9IBdkFVX3lxTFBkNUxXdHpjWG41MEZEN1FtSWNOMWJuM2h2bU9Lb0xoU25OX3daeTQySDZEalRjNmVDdDZ3RnpjQnFOM2JHVDVEU2lkY2ZxZHpiU0VpNXU4YnF0bHRwUE1RUjg5a2o0dGRsUjZQcjZtYWhtN0lOV3c?oc=5",
+        "published_at": "2026-12-30T06:00:00.000Z",
         "source": "포춘코리아"
-      },
-      {
-        "category": "글로벌",
-        "title": "[2026년 결산] 글로벌 격변 속 빛난 베트남 경제…30년 만에 최고 성장률 눈앞 - 굿모닝베트남미디어",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQNHVBWGZuMEd2R05TX3NGbVFHY05pTWJOUFNzaE8zcnQwSHJWNDljR0laQXVQU1dWTDVNVDNMSGpPTUJKNEdmamFwVFdyTGdzTU5uTlhMZmRSdERrMXNTRnhuMVZPUWhIanRERmF6dmg?oc=5",
-        "published_at": "2026-12-30T02:04:03.000Z",
-        "source": "굿모닝베트남미디어"
       }
     ],
-    "fetched_at": "2026-12-30T06:03:47.637Z",
+    "fetched_at": "2026-12-30T14:08:02.602Z",
     "stale": false
   }
 }
