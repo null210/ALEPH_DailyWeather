@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-30T14:08:00.783Z",
+  "fetched_at": "2026-12-30T21:15:32.043Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1332.66,
+      "price": 1335.06,
       "previous_close": 1331.13,
-      "change_pct": 0.11,
+      "change_pct": 0.3,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-30T14:07:50.000Z",
+      "market_time": "2026-12-30T21:15:21.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-30T14:08:00.917Z",
+    "fetched_at": "2026-12-30T21:15:32.278Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,113 +72,120 @@
         "name": "현대차"
       }
     ],
-    "fetched_at": "2026-12-30T14:08:01.055Z",
+    "fetched_at": "2026-12-30T21:15:32.460Z",
     "stale": false
   },
   "stocks_us": {
     "data": [
       {
-        "symbol": "AMZN",
-        "price": 273.99,
-        "previous_close": 274.04,
-        "change_pct": -0.02,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-29T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1d&interval=1d",
-        "name": "아마존"
-      },
-      {
-        "symbol": "AAPL",
-        "price": 343.4,
-        "previous_close": 343.76,
-        "change_pct": -0.1,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-29T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1d&interval=1d",
-        "name": "애플"
-      },
-      {
         "symbol": "TSLA",
-        "price": 384.24,
-        "previous_close": 385.83,
-        "change_pct": -0.41,
+        "price": 387.54,
+        "previous_close": 384.24,
+        "change_pct": 0.86,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-29T21:00:00.000Z",
+        "market_time": "2026-12-30T21:00:00.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=1d&interval=1d",
         "name": "테슬라"
       },
       {
         "symbol": "MSFT",
-        "price": 461.84,
-        "previous_close": 463.73,
-        "change_pct": -0.41,
+        "price": 462.17,
+        "previous_close": 461.84,
+        "change_pct": 0.07,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-29T21:00:01.000Z",
+        "market_time": "2026-12-30T21:00:01.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=1d&interval=1d",
         "name": "마이크로소프트"
       },
       {
-        "symbol": "META",
-        "price": 722.07,
-        "previous_close": 729.11,
-        "change_pct": -0.97,
+        "symbol": "AMZN",
+        "price": 271.84,
+        "previous_close": 273.99,
+        "change_pct": -0.78,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-29T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=1d&interval=1d",
-        "name": "메타"
+        "market_time": "2026-12-30T21:00:01.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1d&interval=1d",
+        "name": "아마존"
+      },
+      {
+        "symbol": "AMD",
+        "price": 473.05,
+        "previous_close": 476.95,
+        "change_pct": -0.82,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-30T21:00:01.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?range=1d&interval=1d",
+        "name": "AMD"
+      },
+      {
+        "symbol": "AAPL",
+        "price": 339.98,
+        "previous_close": 343.4,
+        "change_pct": -1,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-30T21:00:01.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1d&interval=1d",
+        "name": "애플"
       }
     ],
-    "fetched_at": "2026-12-30T14:08:01.143Z",
+    "fetched_at": "2026-12-30T21:15:32.570Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "9천 찍었던 코스피…5,170선으로 올해 증시 마침표 - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SY09pTk1hZXRTb3kySnVlWUNsajNYa2ozMFNXUzExbFF4c1Q2TExuVTJUT3d3dUdnZTJrbktzMFJpc2h0aWdELWlKU2oxM1ZGNjd1akhSb25aMzZ5TmM3LUpiTWVQeFU?oc=5",
-        "published_at": "2026-12-30T11:35:00.000Z",
+        "title": "9천피 찍고 반토막…롤러코스터 탄 올해 한국 증시 - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBMHhFTHNYWFZiMkJjRkdpMFIxMWVvZGVsVy1ZSzkxZ0JCMFQ4SFp0amZMM0hrUzNkUE8zVm5VVkl4endteXBoaFhGMDZYajlyVGY0SXhCSkFkdW5ManFOcWJsT3RHQVk?oc=5",
+        "published_at": "2026-12-30T15:49:00.000Z",
         "source": "연합뉴스TV"
       },
       {
         "category": "증시",
-        "title": "출발증시 2부 - 한국경제TV",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0FUUWt6ZHYxNGIyeF81bmNSdzZkVlZJVkk0YUkwZUYwb2pVQ3pQbHNyWFloQ2lDMVJQR0VhYXptdGVNMDE2cmR3YW5TSlhuOUdVdXBfZ1VHQk5HNWRHcnpkYWluWmFFR1JIMHdLbmFqcndNcVh6X2hObDh0bG54X2pxSE04aFVOWTZKLUhoYkRuZFpnNFk0dGc2dklxejhFQk9B?oc=5",
-        "published_at": "2026-12-30T07:26:09.000Z",
-        "source": "한국경제TV"
+        "title": "[사설] 환호가 절망으로, ‘증시의 정치화’가 낳은 롤러코스피 - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbTJ4MURxTkNxaVdJck9PT0xiUlEwelhDbmRCVV9pWnIzaWViUXZLSDZicVFBMDVDVDlGWVR4QWRmZko4MjFfelg4RDN3ejVmSFVNaUhpdXlxc0pUTW1iQy1ZS3p1cXkxVmFjS3pKNlhwUXBGUnQwcE1MLU5XMkprYmJ0QlZyZw?oc=5",
+        "published_at": "2026-12-30T15:10:00.000Z",
+        "source": "조선일보"
       },
       {
         "category": "경제",
-        "title": "[같이경제] 생산·투자 ‘기대’, 소비는 ‘한파’…명암 뚜렷 - KBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xeG1GcHoyREtOSlhtVWU2bkNTbDRYZUd5RlZLWU9yb0MxR293ZDdVbE0xM1FTQTBXcV9CX3NEbjJTcGJVa1VibnAtUFlhS0hzZVVGR1RFczc1WHZ2S2pfRHljdUxBdw?oc=5",
-        "published_at": "2026-12-30T10:18:00.000Z",
-        "source": "KBS 뉴스"
+        "title": "[지속가능한 춘천 사회연대]“사회적기업 판로 확대 통한 사회적 경제 활성화, 지역순환 경제 구축 필요” - 강원일보",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNdW1lVnpnUWY0R1NqZFBJSUwxTXVtMnh6RjJCTFhYMEpseU94Zm1ibEZTVlVTTDRMYkVUaDVFVlcxU0V1dWMwVjlwU19waXJydzhRbFhlRFFWS1U?oc=5",
+        "published_at": "2026-12-30T15:00:00.000Z",
+        "source": "강원일보"
       },
       {
         "category": "경제",
-        "title": "순환경제 조직 격상 발표 하루 만에…환경단체, 기후부 장관·국장 고발 - 기후에너지데이터뱅크",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IN0wwUWQ2NjNyeU4xMUt3VEdsZjhJVzkyT3U2SEZCYi1WUTFKNEFDbVQ2VVRLQjhTajlVLVBnbk80T3QwX3huTDhuUWlxckI3bWZrUFh6RHp5SFltMFE?oc=5",
-        "published_at": "2026-12-30T09:10:03.000Z",
-        "source": "기후에너지데이터뱅크"
+        "title": "박준기 한국농촌경제연구원장 - 영농자재신문",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uemtUTERRTlBhWjg1aFdEZDJ3RGZzLWVCUFFUckJiNXpHenk3d0RGZnBRdWpkaE9xdXFSVHFBWk1FMlZCTEtEai1PVFpqS19yd2FKd3g1algtY0lJ?oc=5",
+        "published_at": "2026-12-30T20:22:30.000Z",
+        "source": "영농자재신문"
       },
       {
         "category": "산업",
-        "title": "HD현대중공업, 노사 간 산업 전환 협약 체결 - 디일렉",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43aWtfWnNfeC1ocTFOaUxWREE2VE9oRWpKb0RiVHdJb0FIdkxfT1V6MDFpMHlFVW5sRE5XYUp4SGQwZGVIV0Q1WUYtMEhFR19GcDJYM2llbzJQbUQ1NXI4QmdIRk5fdw?oc=5",
-        "published_at": "2026-12-30T11:05:40.000Z",
-        "source": "디일렉"
+        "title": "원주시, 역대 최대 투자유치 성과 기반 첨단산업도시 도약 - 강원일보",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBacTZiYXcwanZVLWxFU2ppcFIxdl9MV3VZRWdsTHdUQ19LRjdVbkJoV0lIdzNsRVEyS05iOVFvcy1BWld1UFRudkI5Zmp2dFJVRzhMR2tmb043aDg?oc=5",
+        "published_at": "2026-12-30T15:46:00.000Z",
+        "source": "강원일보"
       },
       {
         "category": "산업",
-        "title": "[인사] 산업통상부 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zNzJvWjdnV29FeFM5X293U1lUcDJGX2FLVDl5TGFJVVUtQy1pQU1VX1BEVXdKTnVnQTg1OVl2MDNqZWw0OHZwY2VrUzQxOW5UNkd5WEE3eDhwYVnSAWBBVV95cUxQUUR3WVRzZ3puOGVxTjNFaExtbU5iSldsanVSdkg4bzE2cHR4RjdFdUN2LXY2cTVQallEdjdaV3dSb2M0VGtkN29XYWJjSG1WWXhlVGlNanFKakRKYWNUUHM?oc=5",
-        "published_at": "2026-12-30T09:41:45.000Z",
-        "source": "연합뉴스"
+        "title": "손경식 경총 회장 “산업 대전환기, 지속 가능한 경제 성장과 재도약 이뤄야” - 참여와혁신",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRVHN5MmgwbjlDQjYtNXMzbUl5YkhLX2ZLRTNPUWl5YXhPNnhxXzNGN1RQR1hxZ3k0SjJyNk5FMERITF9uN3hMVUw0cVZ2eTBvam9MQ0lRSFVwdjZCaV9pR3llTU56OEFXT0UxT25n?oc=5",
+        "published_at": "2026-12-30T20:14:18.000Z",
+        "source": "참여와혁신"
+      },
+      {
+        "category": "글로벌",
+        "title": "[2027 세계 경제안보 질서 대전환②] 수출길 막힌 중동, 석유 의존 줄일 AI 키우며 방공망 강화 - 글로벌이코노믹",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOUdwM3plV2w0VXFuamFvb1NQT19ZWUh2YlhucXo5M2xTZGFUTElUcjdyTlNCUlVxNGQ3TVMweDBZelppSVRhYzF4aWpsaTlkTzlBdVlDV2l0VHd1QkkyaXZqd1ZoS0IzeU9pcC1rTkJ4dkFqaG9jQjlmVEV2SmtOOXZ3?oc=5",
+        "published_at": "2026-12-30T18:05:00.000Z",
+        "source": "글로벌이코노믹"
       },
       {
         "category": "글로벌",
@@ -186,16 +193,9 @@
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYVdBa2ZOQk5jSlhxazZFTlN1M2wwMkdDemFFN0tCb2w1RTlibTJkOUx0dmZGVnJsR1JUejFwWEQzZ09aZXM0eDdpTFM1cERPMjJLc0xoOVRSdW55YzZXRUhRMUstZXlzMGVJNVpNSC1tRkdYc3VvZzJSenA4LUhiNw?oc=5",
         "published_at": "2026-12-30T11:00:04.000Z",
         "source": "이데일리"
-      },
-      {
-        "category": "글로벌",
-        "title": "빌 게이츠의 두 번째 자선단체는 뭐가 다를까 - 포춘코리아",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5cVFnU281YjBIZDZqb2cyVm95eHgyRkJRazc5WlpKSWFDSU9YMHBiZmd3bHNPVC02eWpObFBPd21fRTQ4R3EzOElaa2E2QXZNVGR1X2RiVDlFTWhqMUFtSWh3N0xES1Vka3N4OXNPOUFld9IBdkFVX3lxTFBkNUxXdHpjWG41MEZEN1FtSWNOMWJuM2h2bU9Lb0xoU25OX3daeTQySDZEalRjNmVDdDZ3RnpjQnFOM2JHVDVEU2lkY2ZxZHpiU0VpNXU4YnF0bHRwUE1RUjg5a2o0dGRsUjZQcjZtYWhtN0lOV3c?oc=5",
-        "published_at": "2026-12-30T06:00:00.000Z",
-        "source": "포춘코리아"
       }
     ],
-    "fetched_at": "2026-12-30T14:08:02.602Z",
+    "fetched_at": "2026-12-30T21:15:34.259Z",
     "stale": false
   }
 }
