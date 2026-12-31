@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-30T21:15:32.043Z",
+  "fetched_at": "2026-12-31T02:32:09.978Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1335.06,
-      "previous_close": 1331.13,
-      "change_pct": 0.3,
+      "price": 1330.88,
+      "previous_close": 1334.75,
+      "change_pct": -0.29,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-30T21:15:21.000Z",
+      "market_time": "2026-12-31T02:32:08.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-30T21:15:32.278Z",
+    "fetched_at": "2026-12-31T02:32:10.149Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "현대차"
       }
     ],
-    "fetched_at": "2026-12-30T21:15:32.460Z",
+    "fetched_at": "2026-12-31T02:32:10.322Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,69 +133,69 @@
         "name": "애플"
       }
     ],
-    "fetched_at": "2026-12-30T21:15:32.570Z",
+    "fetched_at": "2026-12-31T02:32:10.431Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "9천피 찍고 반토막…롤러코스터 탄 올해 한국 증시 - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBMHhFTHNYWFZiMkJjRkdpMFIxMWVvZGVsVy1ZSzkxZ0JCMFQ4SFp0amZMM0hrUzNkUE8zVm5VVkl4endteXBoaFhGMDZYajlyVGY0SXhCSkFkdW5ManFOcWJsT3RHQVk?oc=5",
-        "published_at": "2026-12-30T15:49:00.000Z",
+        "title": "[글로벌증시] 美연준 추가 긴축 시사에…뉴욕증시 사흘째 하락 - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yS0habzhCUS1FeXFBNlJsSmF4emV0eEhhR0p4MEd0QWVrRTNmYXhaS0ZfQW82dGhwRnA0M3luLVFVSGlQZ3NZTDF0anFfUXViSWlIUWJ2UjBNblc1OXpoaDlQZUN4QlE?oc=5",
+        "published_at": "2026-12-30T21:42:00.000Z",
         "source": "연합뉴스TV"
       },
       {
         "category": "증시",
-        "title": "[사설] 환호가 절망으로, ‘증시의 정치화’가 낳은 롤러코스피 - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbTJ4MURxTkNxaVdJck9PT0xiUlEwelhDbmRCVV9pWnIzaWViUXZLSDZicVFBMDVDVDlGWVR4QWRmZko4MjFfelg4RDN3ejVmSFVNaUhpdXlxc0pUTW1iQy1ZS3p1cXkxVmFjS3pKNlhwUXBGUnQwcE1MLU5XMkprYmJ0QlZyZw?oc=5",
-        "published_at": "2026-12-30T15:10:00.000Z",
-        "source": "조선일보"
+        "title": "[2027 증시 전망] ④ 토큰증권 시행·코스닥 체질개선…뭐가 바뀌나(끝) - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxMmFtWUktdy1VbEZIbXJ5alBLelloSEVaN3E0bnVHTVRQMFVmSFM5X0kyZjJKMkJBUGVkWVJZQkN3c2tqUmdOZ2t3YTNPRjhOTFd1YXU3aEVCSmM?oc=5",
+        "published_at": "2026-12-30T22:02:08.000Z",
+        "source": "연합뉴스"
       },
       {
         "category": "경제",
-        "title": "[지속가능한 춘천 사회연대]“사회적기업 판로 확대 통한 사회적 경제 활성화, 지역순환 경제 구축 필요” - 강원일보",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNdW1lVnpnUWY0R1NqZFBJSUwxTXVtMnh6RjJCTFhYMEpseU94Zm1ibEZTVlVTTDRMYkVUaDVFVlcxU0V1dWMwVjlwU19waXJydzhRbFhlRFFWS1U?oc=5",
-        "published_at": "2026-12-30T15:00:00.000Z",
-        "source": "강원일보"
+        "title": "서울경제진흥원 신임 대표이사에 이수연 前서울시 경제실장 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XSkU3eDJpcXhORFRqTkMyYlptLUdxMks2UEZWZXNZYjZnckJOQTZRYWI0UEFtOGlkTEZaak12Nmhld3RUOFdFV2xPMG1rNGFkd29wVXNTSlgtcHPSAWBBVV95cUxONFRZVnVNQUNEX1hOREV0cUVZLUxfSDJ6eXJSbHJFdWF2alVzSm9wVkxOWEFUdXh0OUlNZXU2V3hjajdzaGFabW1DN2tlYnRaOXNRQXltWjl0WTZZemRPZDY?oc=5",
+        "published_at": "2026-12-31T00:49:32.000Z",
+        "source": "연합뉴스"
       },
       {
         "category": "경제",
-        "title": "박준기 한국농촌경제연구원장 - 영농자재신문",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uemtUTERRTlBhWjg1aFdEZDJ3RGZzLWVCUFFUckJiNXpHenk3d0RGZnBRdWpkaE9xdXFSVHFBWk1FMlZCTEtEai1PVFpqS19yd2FKd3g1algtY0lJ?oc=5",
-        "published_at": "2026-12-30T20:22:30.000Z",
-        "source": "영농자재신문"
+        "title": "2027년 10대 농정 이슈 - KDI 경제교육정보센터",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTZEpGY25lLXJFSVhMSWpjeGJBUXlDWEliUjNDUjVmSXhDTGFOWmVFNzJqWkNKd0hGOGZBUWZXYmpiU2o3R0hvUmRjZlEtSThSZm01aHp3RDYwZEJOdkhlSEI2ODhWRV9JdDhn?oc=5",
+        "published_at": "2026-12-30T23:39:53.000Z",
+        "source": "KDI 경제교육정보센터"
       },
       {
         "category": "산업",
-        "title": "원주시, 역대 최대 투자유치 성과 기반 첨단산업도시 도약 - 강원일보",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBacTZiYXcwanZVLWxFU2ppcFIxdl9MV3VZRWdsTHdUQ19LRjdVbkJoV0lIdzNsRVEyS05iOVFvcy1BWld1UFRudkI5Zmp2dFJVRzhMR2tmb043aDg?oc=5",
-        "published_at": "2026-12-30T15:46:00.000Z",
-        "source": "강원일보"
+        "title": "\"한국 보건의료산업 기술, 세계 최고국과 격차 0.6∼0.8년 단축\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zOHFqYjFiVlhHZ3RZYW1ZY0VsYzFvRWpLYlNXWTJRNnZLX1V3bnptdW1NZXNrdDY0aDhwMXdZTmc4cWNJc3RaUUw3TnFTU2JHMnl6cEI5OVhtVWR6WVhPRXpabVRxLXpDYW4zcHd4cWlkOHgwN0E?oc=5",
+        "published_at": "2026-12-31T02:20:16.000Z",
+        "source": "연합뉴스"
       },
       {
         "category": "산업",
-        "title": "손경식 경총 회장 “산업 대전환기, 지속 가능한 경제 성장과 재도약 이뤄야” - 참여와혁신",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRVHN5MmgwbjlDQjYtNXMzbUl5YkhLX2ZLRTNPUWl5YXhPNnhxXzNGN1RQR1hxZ3k0SjJyNk5FMERITF9uN3hMVUw0cVZ2eTBvam9MQ0lRSFVwdjZCaV9pR3llTU56OEFXT0UxT25n?oc=5",
-        "published_at": "2026-12-30T20:14:18.000Z",
-        "source": "참여와혁신"
+        "title": "한국공학대, 제조 AX 산학협력 모델 전국 산업단지 확산 앞장 - 한국대학신문",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ieGNlWEJaVFZjM2w0N21lalZDcms4VGl3dE9FUGF6Z1owSG1TRDVDcEJFMzFLeGJlUkhtVFR1NzY1OHY5T0t6NWlrWC1qQnBzeG8zWXY2OHpXYVpTOG55M243ZUNpQQ?oc=5",
+        "published_at": "2026-12-30T23:30:00.000Z",
+        "source": "한국대학신문"
       },
       {
         "category": "글로벌",
-        "title": "[2027 세계 경제안보 질서 대전환②] 수출길 막힌 중동, 석유 의존 줄일 AI 키우며 방공망 강화 - 글로벌이코노믹",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOUdwM3plV2w0VXFuamFvb1NQT19ZWUh2YlhucXo5M2xTZGFUTElUcjdyTlNCUlVxNGQ3TVMweDBZelppSVRhYzF4aWpsaTlkTzlBdVlDV2l0VHd1QkkyaXZqd1ZoS0IzeU9pcC1rTkJ4dkFqaG9jQjlmVEV2SmtOOXZ3?oc=5",
-        "published_at": "2026-12-30T18:05:00.000Z",
+        "title": "26센트 인상에 담긴 최저임금의 정치경제학 - 포춘코리아",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84SzZwU25nSjVjbVRNZkdDVDRIUTB4OVl3bWp0ajlsNlp6cXNqaDdoM3pZRjdESGVYbHBGdkE1T2lfV0hnQ0NTX1ZaUE9TWFBHWE5ZMTBxcFdiY25VN0VIdXZWT3RYclNBOGdtQTFWejU0Z9IBdkFVX3lxTFBkTkFObDZIbDlMUkxnVDVoaUVmbWFDZW53WDByLXNOQWtXdXNUdWZ0ZS05UFBRRVJ5WG9uSG11UndaWkNOWmF4S2Q0LW44TDg1WUhXZnFSSTJub19lTUItN0ZNVS1COGdWVlc5Yzh3UzIwUFhHaXc?oc=5",
+        "published_at": "2026-12-31T01:00:00.000Z",
+        "source": "포춘코리아"
+      },
+      {
+        "category": "글로벌",
+        "title": "[전망 2027·세계 경제의 새 문법②] 비료와 전기차 배터리가 황(黃) 놓고 경쟁하는 시대 - 글로벌이코노믹",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc1JFWGluMkZGdmVILXA1RENkU1c4ZnlUbHVfMUdNMnUtQlFmUk1oQzhvTkVzNS1IM1hiOV96SGJheGFTaURvR3poZWdzSzBNV0d0TnJjR3BYMXZvV0loT3B3MlhDbk1iU2NFZ3RWeVU0WnJYNlBZYkxpYmpTZHpZQ3h3?oc=5",
+        "published_at": "2026-12-30T23:00:32.000Z",
         "source": "글로벌이코노믹"
-      },
-      {
-        "category": "글로벌",
-        "title": "AI 패권전쟁이 키운 ‘킹달러·킹위안’…세계 경제 뒤흔든다 - 이데일리",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYVdBa2ZOQk5jSlhxazZFTlN1M2wwMkdDemFFN0tCb2w1RTlibTJkOUx0dmZGVnJsR1JUejFwWEQzZ09aZXM0eDdpTFM1cERPMjJLc0xoOVRSdW55YzZXRUhRMUstZXlzMGVJNVpNSC1tRkdYc3VvZzJSenA4LUhiNw?oc=5",
-        "published_at": "2026-12-30T11:00:04.000Z",
-        "source": "이데일리"
       }
     ],
-    "fetched_at": "2026-12-30T21:15:34.259Z",
+    "fetched_at": "2026-12-31T02:32:12.000Z",
     "stale": false
   }
 }
