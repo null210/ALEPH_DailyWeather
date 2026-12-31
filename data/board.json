@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-31T10:37:58.374Z",
+  "fetched_at": "2026-12-31T18:37:56.043Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1330.86,
+      "price": 1330.53,
       "previous_close": 1334.75,
-      "change_pct": -0.29,
+      "change_pct": -0.32,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-31T10:37:54.000Z",
+      "market_time": "2026-12-31T18:37:49.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2026-12-31T10:37:58.514Z",
+    "fetched_at": "2026-12-31T18:37:56.214Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,113 +72,120 @@
         "name": "현대차"
       }
     ],
-    "fetched_at": "2026-12-31T10:37:58.618Z",
+    "fetched_at": "2026-12-31T18:37:56.394Z",
     "stale": false
   },
   "stocks_us": {
     "data": [
       {
         "symbol": "TSLA",
-        "price": 387.54,
-        "previous_close": 384.24,
-        "change_pct": 0.86,
+        "price": 385.95,
+        "previous_close": 387.54,
+        "change_pct": -0.41,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-30T21:00:00.000Z",
+        "market_time": "2026-12-31T18:37:55.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=1d&interval=1d",
         "name": "테슬라"
       },
       {
-        "symbol": "MSFT",
-        "price": 462.17,
-        "previous_close": 461.84,
-        "change_pct": 0.07,
+        "symbol": "NFLX",
+        "price": 61.79,
+        "previous_close": 62.28,
+        "change_pct": -0.79,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-30T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=1d&interval=1d",
-        "name": "마이크로소프트"
-      },
-      {
-        "symbol": "AMZN",
-        "price": 271.84,
-        "previous_close": 273.99,
-        "change_pct": -0.78,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-30T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1d&interval=1d",
-        "name": "아마존"
-      },
-      {
-        "symbol": "AMD",
-        "price": 473.05,
-        "previous_close": 476.95,
-        "change_pct": -0.82,
-        "currency": "USD",
-        "exchange": "NasdaqGS",
-        "market_time": "2026-12-30T21:00:01.000Z",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?range=1d&interval=1d",
-        "name": "AMD"
+        "market_time": "2026-12-31T18:37:51.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX?range=1d&interval=1d",
+        "name": "넷플릭스"
       },
       {
         "symbol": "AAPL",
-        "price": 339.98,
-        "previous_close": 343.4,
-        "change_pct": -1,
+        "price": 336.67,
+        "previous_close": 339.98,
+        "change_pct": -0.97,
         "currency": "USD",
         "exchange": "NasdaqGS",
-        "market_time": "2026-12-30T21:00:01.000Z",
+        "market_time": "2026-12-31T18:37:54.000Z",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1d&interval=1d",
         "name": "애플"
+      },
+      {
+        "symbol": "GOOGL",
+        "price": 278.935,
+        "previous_close": 282.05,
+        "change_pct": -1.1,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-31T18:37:55.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=1d&interval=1d",
+        "name": "알파벳"
+      },
+      {
+        "symbol": "AMZN",
+        "price": 268.76,
+        "previous_close": 271.84,
+        "change_pct": -1.13,
+        "currency": "USD",
+        "exchange": "NasdaqGS",
+        "market_time": "2026-12-31T18:37:54.000Z",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1d&interval=1d",
+        "name": "아마존"
       }
     ],
-    "fetched_at": "2026-12-31T10:37:58.690Z",
+    "fetched_at": "2026-12-31T18:37:56.520Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "[중국증시-마감] 당국 증시 부양책에 상승 - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HLXJzWXM3d3AxeDRtdlZoREtMb1kwWF82empUMkM3cnplZ3FUMGtIWlhmUnpvdEhXZ19GR0g5Sm1VNXo5U1BJcm56eGwwVTZhb2VRZ1RTM0hfOGdwa3NBYkhGWm0xUGc5T2NNZHZxcHI?oc=5",
-        "published_at": "2026-12-31T09:23:39.000Z",
+        "title": "뉴욕증시, 인플레 우려에 하락 출발 - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWQWJDTmozX004b3BjbEoxU09TdnlDa2otVDhCOEdDTERpMVQwNnR2VmxKX1VJdWs3ZFNuanJ2cTdQT1hVeU9ucXhiYnk1X1dFd2dKRWRrbzQ2eWQteVdONzlmczd3WWo0WVlCWkpsXzQ?oc=5",
+        "published_at": "2026-12-31T14:55:50.000Z",
         "source": "연합인포맥스"
       },
       {
         "category": "증시",
-        "title": "[중국증시 마감] 상승으로 2026년 마무리, AI 보안·구리 공급 우려에 테마주 '들썩' - 뉴스핌",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RS3M1TDd0TVlyNkIyQzZhUXVSMDRfRzJUdmxEV1JQcklLb2hZcGYweURlNXNfdUZFVUw1eFVQUTFFeW0tR3hPeU1Ob3NiUl9Yc1FVbXkwcW5mcmdz?oc=5",
-        "published_at": "2026-12-31T07:32:00.000Z",
-        "source": "뉴스핌"
+        "title": "[앵커리포트] 2026년 마지막 밤…증시·물가·갈등 - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zckdKYlppT0NHWXdKaGxpcjhmNF8ybklBUThTU2Zzc2xzODZmRUh6WkNhWlVCTGdOaE1PN1dsQngzS3JweG1fUDlTSWswdk10R3V2WEhjYUxsWlIweHM5M1V1Z3I0b1E?oc=5",
+        "published_at": "2026-12-31T11:18:00.000Z",
+        "source": "연합뉴스TV"
       },
       {
         "category": "경제",
-        "title": "[신년사] 이병선 속초시장 \"민생경제 회복과 삶의 질 향상 집중\" - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NcFljSUpyRmRQb3hXbjcyZEVXZ3JteFRsTGpQWWp6ck51OGNHSlNWNlJOU21Td0Z4azQtdmt4WFA4TmFqblVKVzh4c2Q5UjZNTkJYSVp4dy1UcGPSAWBBVV95cUxNNERmSDBSTllueHU3MjEyekk0WEhnYzFuQ0lveWhUMTdyYTJFeFJZZDM4T0FWbDZpUUNmLXh3Zk9aSFVzX2hzTWt0R29nOTFEY0ZONXhRVmtzR2Q1eGJfUU4?oc=5",
-        "published_at": "2026-12-31T08:38:57.000Z",
+        "title": "[신년사] 조정식 국회의장 \"민생경제 회복 집중…개헌 논의 주도할 것\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YRkd4R2NOOUF6bUdld2hUMkxDeUZld1l3WVBGQk1qMEZDWF9zdzNBZnpQYWIwVG1RX3JGYURaUGJBcDJyWmZaM1QtYlZ2WFRkQUlLZ2xCRkloTmPSAWBBVV95cUxPaFpCWVlfbjZsRVFCTkF1VDdjTmVCbkRtNWVUbVA4TFJhVm5vd3FoRHZxTUVhN1pTaGVnVWRmS0ZEeDlvSHdmQlpBOXlwMFpVSjZwM1d2XzdPZ2hMZG96NEk?oc=5",
+        "published_at": "2026-12-31T15:00:11.000Z",
         "source": "연합뉴스"
       },
       {
         "category": "경제",
-        "title": "수출로 버텨온 중국 경제…내년 '4% 성장' 방어전 [차이나 워치] - 한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UWXJLRWE3dU01UWZPbWVEZkZCX21VS1ZfWTJOWkQ3Vm5ROGJ0TDdpU2thYllLeFY4NGJEVFBjaVVzTjVaUWZBZWs1aEw1Z3EwMzNlSHZGU2N2dw?oc=5",
-        "published_at": "2026-12-31T08:49:05.000Z",
-        "source": "한국경제"
+        "title": "[설명] 한국경제(12.31.) 혁신 싹부터 자른 공정위 등 기사 관련 - 대한민국 정책브리핑",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMlFRRDQza2ZVQ0dlc1pSN0tGd3NLSGFyNlhHUU40clI4WTk5UThTR2c4QWdjcTZJWTBJQTdPb0d4YWRNbzhCRXJSbEpiQlJ6UmdRdkh1QW1LeGkyZHNJeWtXQXI4aGV1d0MwanBsMExhaTF5bGZweGZudGczSnZ4X0tBSE9CNTBFVnExUmFKSQ?oc=5",
+        "published_at": "2026-12-31T12:00:56.000Z",
+        "source": "대한민국 정책브리핑"
       },
       {
         "category": "산업",
-        "title": "[2027 신년특집] 기관장에게 듣는다 - ① 한국로봇산업진흥원 조영훈 원장 - 로봇신문",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KbXExWjNicTNDRUplam56c0stWlNtUkhhM29mNUJtSzNzV0FTNDF5TEtLNk9FSHctd09BOTNLNTZoY0RzemxpbExRd2dQNUluMDJNcnI2d3R5RE9kcjNwUnotb3VRZ1YwcFhkXw?oc=5",
-        "published_at": "2026-12-31T09:27:04.000Z",
-        "source": "로봇신문"
+        "title": "[인사] 산업통상부 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GRDRXdDlDck9HYkN6SkRybmV6eTBHVDdEbkRJalBZbl8tUW44b2lNMmxwVWlXRVMwX0NIeWdGSWtielM4dzYtTFpyTnZRdHBZNy0zWDVjX1U4ZW_SAWBBVV95cUxNS2JfeGh0dW1oQXRyd1c1TTQ2STh0aFhOeUpRcUE5NjBydmU5VWxJZHZqTXJtUkVQRWRhVkNuc1lfMzJBQmRKUnRfdlpRajY2WVFWT3pvUHNES3NRcVFELWk?oc=5",
+        "published_at": "2026-12-31T12:29:57.000Z",
+        "source": "연합뉴스"
       },
       {
         "category": "산업",
-        "title": "\"미래 성장산업 지원 늘리고 건전성 관리도 강화\" - 한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DWWhjYlVsamZqQm84TnRRWEp6QWFYRDJNanIza29ZcC0yUGd6WVc4WmQ5VlBXVkIzSlBIalVUV3dZZ21fd3NoMVJQTjlHV2tkMFkydDYxV3F5Zw?oc=5",
-        "published_at": "2026-12-31T07:31:26.000Z",
-        "source": "한국경제"
+        "title": "[인사] 산업통상부 신임 철강세라믹과장에 이윤섭 서기관 - 철강금속신문",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5STHpTaU9VbGF3Ni1odV85cTh3ME1QeE52cGZoOEFkSk1LWGtRVTN6a2RpQXN1S2VaMVhSUzJFTHBYclVURl9ud0hEN3dYU0x5OExjbGthZTNuZjU2NTFvaW9RUFJacDFYQlE?oc=5",
+        "published_at": "2026-12-31T18:00:00.000Z",
+        "source": "철강금속신문"
+      },
+      {
+        "category": "글로벌",
+        "title": "[전망 2027·세계 경제의 새 문법④] 세계 증시에서 하루 사라진다 - 글로벌이코노믹",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMU5yZ2FZWkpuNjh5MWs0Q0dvXzZrWXNyUy1wX0ZWY0pGalQ5cjdEUU8ycWc3YlZHanZUTF9zTkJuV1UxSHBxSV9Sd0QtLVYzR3Nkak5UVFhxNmlIU19vMU5RNGR2cy1mTk5ic3BoN3l3REoyRWl0QUtHa0lQbHFsQk5R?oc=5",
+        "published_at": "2026-12-31T16:00:00.000Z",
+        "source": "글로벌이코노믹"
       },
       {
         "category": "글로벌",
@@ -186,16 +193,9 @@
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sYVJaSnpBQ3Bhb1FLV1VkQ21xM3NNVWR0NENGRzd1cXNTMUJKR1R1a3lRZmY3Z2tsS1p4VmVrT3c4TVd6QkxWZFpJMzFQQ2p3dzlhbU5yZlIyVlRFVWdsM010MTlVZmk4cUE?oc=5",
         "published_at": "2026-12-31T07:51:13.000Z",
         "source": "천지일보"
-      },
-      {
-        "category": "글로벌",
-        "title": "수출로 버텨온 중국 경제…내년 '4% 성장' 방어전 [차이나 워치] - 한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UWXJLRWE3dU01UWZPbWVEZkZCX21VS1ZfWTJOWkQ3Vm5ROGJ0TDdpU2thYllLeFY4NGJEVFBjaVVzTjVaUWZBZWs1aEw1Z3EwMzNlSHZGU2N2dw?oc=5",
-        "published_at": "2026-12-31T08:49:05.000Z",
-        "source": "한국경제"
       }
     ],
-    "fetched_at": "2026-12-31T10:38:00.161Z",
+    "fetched_at": "2026-12-31T18:37:58.049Z",
     "stale": false
   }
 }
