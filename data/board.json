@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2027-01-01T00:20:48.540Z",
+  "fetched_at": "2027-01-01T08:06:27.464Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
-      "price": 1330.31,
+      "price": 1326.8,
       "previous_close": 1330.3,
-      "change_pct": 0,
+      "change_pct": -0.26,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2026-12-31T23:18:56.000Z",
+      "market_time": "2027-01-01T07:37:48.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2027-01-01T00:20:48.964Z",
+    "fetched_at": "2027-01-01T08:06:27.584Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "현대차"
       }
     ],
-    "fetched_at": "2027-01-01T00:20:49.195Z",
+    "fetched_at": "2027-01-01T08:06:27.705Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,7 +133,7 @@
         "name": "아마존"
       }
     ],
-    "fetched_at": "2027-01-01T00:20:49.321Z",
+    "fetched_at": "2027-01-01T08:06:27.871Z",
     "stale": false
   },
   "news": {
@@ -147,55 +147,55 @@
       },
       {
         "category": "증시",
-        "title": "뉴욕증시, 나흘 연속 하락 마감…나스닥 1.0%↓ - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tMTV0VjJYWVllenFULWZfSUNvd1lVOGpNMUstRFB1VlFmZVFuVmY3c2hWLU5pRzEzblF6Q1puWkdnN0FhaGtwOTdxc195RGpad1JWa2VBeFJydGvSAWBBVV95cUxOWE9PNFllc2FHZFE5N3lZR0xNU2gyRkNMMjNkV0o4WWFicFpqMnI4SU1kOUNYdHQySUY4YnBXMGFkVTFrTDV1TGIwNzZfa3BRY0ZGZmg3SUZvSTRBcnhOVy0?oc=5",
-        "published_at": "2026-12-31T21:15:52.000Z",
+        "title": "유럽증시, 2년 연속 뉴욕 눌렀다…\"AI 영향 덜 받아\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02M2lrTkp6aS1iNEdlRjNxVmFUZUx0cHhNOGhTWV9PTG9iWmZnSmtoc2lNQ2lVVlBrNy1yU3VnYjF1bE51Qk9lSHlrWjJQTDRrRHFVR2FlSEcxU0HSAWBBVV95cUxOLTV4MkdzbHVSTm9Pa0h6SzBIOW9TVFhDUXh3ZmttXzdpeUJfRThaUm9OY0pDTXJsLXBFekNNMlJPYmJpd1o1d052LXdNcTFNR3dadElQT05IRUNCN2htYmM?oc=5",
+        "published_at": "2027-01-01T01:46:18.000Z",
         "source": "연합뉴스"
       },
       {
         "category": "경제",
-        "title": "'성장의 과실' 분배 나선 李대통령…집권 3년 차 경제개혁 골든타임 - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWMk5EeE5JanBKZm9MX0hKZzBxT0NNQlJBeGx2VHA3QVJPTXZWdkdaN09BVGs5bFlkdV9YZElZcjNYUnRoQWZraExiQTVTalE5Q1VNN1hLTU1YdXBmVWhwbkE2Mk5fbGd4M0lac2FiOVE?oc=5",
-        "published_at": "2026-12-31T22:41:49.000Z",
-        "source": "연합인포맥스"
+        "title": "[이재명 대통령 신년사] 실용 중심의 전략적 경제‧안보 외교 전개 - 재외동포신문",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6MExaRm1Wa2RtQzA4RlQ1bHpkUXp4T1JhQkNDNmwwRkhSZ1lVcE5ac1hxOW5YRk5pWHpjcjNTTlJmZ2FZc2ZnV1BuT3FoWnJLUEFHZy1oWFVwa082TW5PbWJtM0ZGVmxQN1JJYg?oc=5",
+        "published_at": "2027-01-01T07:37:35.000Z",
+        "source": "재외동포신문"
       },
       {
         "category": "경제",
-        "title": "새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TTG1laV8yd3VYNWhEamV4dE03QjNlREhBRjhkMzgwMExwX2dvRWFJbFJFQUVSV2tUWklRbmhCc2F0Z0Z0bHdvMnk1cFFYUEQ4VU5WRmV1N3VFLVXSAWBBVV95cUxPMWkwUzVRTjF1NXBjd3FRcXVZWkZEUUxEVTFHRlR1U3ZqRU1VRUNtTFNFS1JXWUxmNjJUOVRXV0RrWnJUME1fazRpakJ6VDk2SXRJeVJXOWsxRzN2ZlRRS2s?oc=5",
-        "published_at": "2026-12-31T20:35:03.000Z",
+        "title": "산업연구원장 \"올해 경제 3.5% 성장 전망, AI 회의론은 부담\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BNld0UXBHSndHS2RjOTNqaUstbTNIOXJSSkstcVBicFpMODdPd3ZQOVNXcmlhVUU1NVlZM2NrRFNMUk9iQ0lLazd5YWVwSlgwY2ZMWXMtckdMN0HSAWBBVV95cUxPbFctcjZvMTZoZE80VS1mYnR0WHhHc2tDNGJGV0pRLS1wR2J0SXVld1IyV0JOWHBRZExLUkYyRzJWdzBBa1NMcXB0MzNfTzJXTWk4STNWSWt2ODBpSWpORlk?oc=5",
+        "published_at": "2027-01-01T01:00:01.000Z",
         "source": "연합뉴스"
       },
       {
         "category": "산업",
-        "title": "박유식 강원특별자치도 미래산업국장 우수공무원 선정…홍조 근정훈장 영예 - 강원일보",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LaVdNOENVVURSVUE1SmpLNGg4SjlsczZId1NjSDFGbEZNcFd6Umw5THFrckc4bWJuSjJKMXJVOWE0cmplMGVmbXdRd2pJMmhWVHQwWHBBZ3pFdVU?oc=5",
-        "published_at": "2026-12-31T23:01:57.000Z",
-        "source": "강원일보"
+        "title": "공영민 고흥군수, 우주산업 클러스터 핵심사업 현장 점검 - 전남일보|진일보",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82MW5fQktkQVJJY0N5MG5BbkI5VjE1YUpSY1dSSmNxVDFXR0dTYklCNl96ZG9PaEVqM0JDYXhxYUI3WWM4eVJSYTdJQzdYZ2lEVU1TRGRJSFJFcHBLdTFFWEQySEYtTWFURUJxOHBQUQ?oc=5",
+        "published_at": "2027-01-01T07:13:12.000Z",
+        "source": "전남일보|진일보"
       },
       {
         "category": "산업",
-        "title": "[초점] ABB '산업 AI' 경쟁력, 기술 도입에서 실질적 성과로 이어진다 - 에너지데일리",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKbEo2OVFudWpSaWY0WkFCYUVmSWJHcmdDamFzbjVDOS16ZjNwaEVpb19zVEd0dzVaaGRvRk1EMG1Gd3ctTlFfRHNHVmhGZHNOdzBXbFNXa1pBbVdnWVJMTHFaOGxwZkRPbXQycTQ2TGs5Zw?oc=5",
-        "published_at": "2026-12-31T23:20:00.000Z",
-        "source": "에너지데일리"
+        "title": "산업연구원장 \"올해 경제 3.5% 성장 전망, AI 회의론은 부담\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BNld0UXBHSndHS2RjOTNqaUstbTNIOXJSSkstcVBicFpMODdPd3ZQOVNXcmlhVUU1NVlZM2NrRFNMUk9iQ0lLazd5YWVwSlgwY2ZMWXMtckdMN0HSAWBBVV95cUxPbFctcjZvMTZoZE80VS1mYnR0WHhHc2tDNGJGV0pRLS1wR2J0SXVld1IyV0JOWHBRZExLUkYyRzJWdzBBa1NMcXB0MzNfTzJXTWk4STNWSWt2ODBpSWpORlk?oc=5",
+        "published_at": "2027-01-01T01:00:01.000Z",
+        "source": "연합뉴스"
       },
       {
         "category": "글로벌",
-        "title": "[2027 세계 경제안보 질서 대전환⑤] 제조업은 중국의 9분의 1…14억 인도, 부품까지 만드는 ‘세계의 공장’ 노린다 - 글로벌이코노믹",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOWFKbHNMMFJ0Q053QTNKdU5MNVVRbFRtR0tXejRrSEpYUlo1Q2hwNlBPQ0I5cGhEUnY4SlZ5Vzh2S3NIQzVJY0dia2hjbHhYaWw1MUtvOURPb1ppTFJhclBRYTJqRlVCVkhJdmpWQ1JDRDlUdE04TkhyazFFN1lyc3h3?oc=5",
-        "published_at": "2026-12-31T18:50:00.000Z",
-        "source": "글로벌이코노믹"
+        "title": "새해 세계 경제도 ’트럼프 변수’…유가·증시 출렁 - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WWjNDaDdCNG1iSzdRWEZRY25ZaVZCemM2S19CWDBGVlpsUUh5QU56aTVrXzNwcEp4bWhUMnBva1F5a1pOdzQwOGRQaVUzWm9nUGE3b2tjX2pIczRYUUg3TEtpbFlMaTA?oc=5",
+        "published_at": "2027-01-01T04:37:00.000Z",
+        "source": "연합뉴스TV"
       },
       {
         "category": "글로벌",
-        "title": "[김원득의 국제정치논단 ④] 트럼프는 세계경제를 어디까지 망가뜨릴 것인가 - 뉴스N연합",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1rNUdacTVZRGdnUlRITWpNNnQzUUR6dW9vLXVUV182MGJnejBoTC1ja2lBWXNEeXR1R2loSDd4SDBwblRuVVk3LUxn?oc=5",
-        "published_at": "2026-12-31T22:12:00.000Z",
-        "source": "뉴스N연합"
+        "title": "새해 세계 경제도 한국 경제도 불안…AI투자 꺾이면 직격탄 - 영남일보",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uaTNocEZhS29IdUNrT2NaTEFLNzFnTF9nOXdJZHNUQ09oQUx4VEt3OHlRU1ZxUDdjM0lxMFpxZ2NzT0I0NjFvNkhZWUY1RWJWMHYwcEdBSmFuU3A2NFlrNHcxZWFxaVNBVHQ0?oc=5",
+        "published_at": "2027-01-01T02:22:32.000Z",
+        "source": "영남일보"
       }
     ],
-    "fetched_at": "2027-01-01T00:20:50.638Z",
+    "fetched_at": "2027-01-01T08:06:29.152Z",
     "stale": false
   }
 }
