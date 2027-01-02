@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T22:40:20.049Z",
+  "fetched_at": "2027-01-02T03:21:45.483Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
@@ -11,7 +11,7 @@
       "market_time": "2027-01-01T10:30:20.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2027-01-01T22:40:20.233Z",
+    "fetched_at": "2027-01-02T03:21:45.664Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "현대차"
       }
     ],
-    "fetched_at": "2027-01-01T22:40:20.386Z",
+    "fetched_at": "2027-01-02T03:21:45.783Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,11 +133,18 @@
         "name": "아마존"
       }
     ],
-    "fetched_at": "2027-01-01T22:40:20.506Z",
+    "fetched_at": "2027-01-02T03:21:45.865Z",
     "stale": false
   },
   "news": {
     "data": [
+      {
+        "category": "증시",
+        "title": "“코스피 반 토막이 버블 붕괴? ‘이 증시’ 붕괴 확률, 70% 넘어” - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdW1XSWUwc3VyeHFLcXVNZWIyNlF6Vm83UUxFeEt2QzRDSEhMcEJUM05tV1FKWF9DWi11UWl0MG1fTGNDTFdkandpQVhDYnpqdzJDRGMzM0haV0o3cUxCa3FHekJobndfSjlFX19XWDhTVFN3QlA1QVkxVDY3TGlyY2xSZERRNWRkUXFZ?oc=5",
+        "published_at": "2027-01-02T00:40:00.000Z",
+        "source": "조선일보"
+      },
       {
         "category": "증시",
         "title": "기대 낮춘 증권가...새해 증시 변수는 '금리·AI' - YTN",
@@ -146,32 +153,18 @@
         "source": "YTN"
       },
       {
-        "category": "증시",
-        "title": "9천피 다시 갈까…반도체·금리가 가를 새해 증시 - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZN2JUVlFidU8yZGRXcER5U09HYzNReHlxblFOaVUxWDkycHZDOFAyNUpHRGdnRHRqVWxyVmd5ejA1WlVvUmxrME45RG1uUGJQQ3dXUS1oSEdMZ2NqdElCYXJSMFhWaE0?oc=5",
-        "published_at": "2027-01-01T10:47:00.000Z",
-        "source": "연합뉴스TV"
+        "category": "경제",
+        "title": "[리뷰] 北, 2027년 경제정책 '증산·절약'에 초점…경제 성장 동력 약화하나 - SPN 서울평양뉴스",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaTVo1Z1RxNDltZzVyWjF4MTd6aWloNEVkdGN5Z3BxbGJINVg1bVVYZjhqRmhLMVJMQy1uSVNOeDR0TlVWV19vRWhLSUhhNDhqYUNaakxfTW95WllMUDlSY3pjazhBT0J3cGRn?oc=5",
+        "published_at": "2027-01-01T22:47:34.000Z",
+        "source": "SPN 서울평양뉴스"
       },
       {
         "category": "경제",
-        "title": "2027 포항경제 전망 기상 ‘구름’…이차전지에 반등 기대 - 경북매일",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1cTg2QmVZNFd6UWJzV3pDWnE3T084QUxJYnQ1NGJHNzNZQi1CNURDU1ozckJxR0ZfbERSNEFHXzI0MTdmWmFHZWpNeUI4MUlyY2ItSGh3cU9SUQ?oc=5",
-        "published_at": "2027-01-01T11:55:00.000Z",
-        "source": "경북매일"
-      },
-      {
-        "category": "경제",
-        "title": "라오스 골든트라이앵글 경제특구 '여행금지'...7월31일까지 연장 - 재외동포신문",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oUGgzZ1dNYjlaaWRyU1k3MlBqeGVYSF9yazEtWHV6T0g4VVBCclkwQmprUTJNZGRxa1Q5MlRaM2djQlJtbVp5VVRQMDBMTWVvT2dpWkpVR245VmNNaklhTEZMdTkyQnppR1RVWA?oc=5",
-        "published_at": "2027-01-01T22:16:26.000Z",
-        "source": "재외동포신문"
-      },
-      {
-        "category": "산업",
-        "title": "산업부문 저탄소 전환정책 포럼(2차) 개최 - 국가기후위기대응위원회",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdy1XTWNoQnBrQzZDTDZCQzRTVURpNS1veHhFZ2pNV3ZmQ2tIS0RTU1puZDNBS0lKYTBDeXhfWDB6U094a2I5UkhMLXJ3ZWN5ejA3VmhXam53eU9KRmNqS1BNdlVJMWxpaXV1MHJtcnluamRkak4wd1BSTFRqYmctZ2o4dVR6ek54ek1rZzZ5Y2pjejg0RXNldFhwNTA4Y3JjZ0Y3YXZLM3NoSUVXQ05fQ2xYV29hcDdkYWEzQ2M3WS1ScmJvdm9YSGVlaVpySXBGTEZYaW03aw?oc=5",
-        "published_at": "2027-01-01T14:31:56.000Z",
-        "source": "국가기후위기대응위원회"
+        "title": "“공급 부족해도 집값 떨어진다” 2027년 부동산 전망 [경제한방] - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlZklJbHNNTkFDQThHYV83d3EtNFYwcl9YdDJyUEZLSXNJdHJMNUkyLWhNdFhyM04zbi1xSWg4Y2d3WGxRcjZoLXZMdDRpWGNnSTlEM1VOMDFIYV9abFpvTFR2b1VlZw?oc=5",
+        "published_at": "2027-01-01T20:16:34.000Z",
+        "source": "KBS 뉴스"
       },
       {
         "category": "산업",
@@ -181,21 +174,28 @@
         "source": "데일리메디"
       },
       {
+        "category": "산업",
+        "title": "산업부문 저탄소 전환정책 포럼(2차) 개최 - 국가기후위기대응위원회",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdy1XTWNoQnBrQzZDTDZCQzRTVURpNS1veHhFZ2pNV3ZmQ2tIS0RTU1puZDNBS0lKYTBDeXhfWDB6U094a2I5UkhMLXJ3ZWN5ejA3VmhXam53eU9KRmNqS1BNdlVJMWxpaXV1MHJtcnluamRkak4wd1BSTFRqYmctZ2o4dVR6ek54ek1rZzZ5Y2pjejg0RXNldFhwNTA4Y3JjZ0Y3YXZLM3NoSUVXQ05fQ2xYV29hcDdkYWEzQ2M3WS1ScmJvdm9YSGVlaVpySXBGTEZYaW03aw?oc=5",
+        "published_at": "2027-01-01T14:31:56.000Z",
+        "source": "국가기후위기대응위원회"
+      },
+      {
+        "category": "글로벌",
+        "title": "미국인 4명 중 1명은 재난 대비 중 - 포춘코리아",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UdWlPd2llWU01eWJnWmVCaXhnVFpYX2lxMjNhdEFMSS1tUTQzYkxGWGp0WWlfUVhrcExqYzQ4QjRiRTJIdzRMSlhPem5vcW1iQ3V1czJpT3hZS3Y3cThab0NGUEptcHVPcFlGZmRDdnhOZ9IBdkFVX3lxTE5ZNzZuT25xV21QOTlFa0tlMVdNdjVzZmdOOUFtOURKSU9HdnFnV3BMNUd3ZW9wXzdBdk5adDV4VW01NE5Nc3p3Q0VlbVZ4LTMzWkVjUGhKVndHUGZ6YXVhRGJnWTdrNVoweUhXbmZVb1Z4T0w2VGc?oc=5",
+        "published_at": "2027-01-02T01:10:00.000Z",
+        "source": "포춘코리아"
+      },
+      {
         "category": "글로벌",
         "title": "[2027 세계 경제안보 질서 대전환⑥] 미국과 중국, 서로 등 돌릴수록 한국의 몸값은 뛴다 - 글로벌이코노믹",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYllyWVJ6V1hfTTZZakVJM3lWYnlDSGhDcmNOUVdxMVcxekJOYzhhV1V0b1dPUzFMTW9sbkVoZ0Q2YllKdjR4UWxzQ1NhamRjMGFYcUd5MkFzUEZIWWlKTEp5X0FzZ3ViVGtwaXJLQ2NpZG9QSDNSWUZDX25zZW4zcmpR?oc=5",
         "published_at": "2027-01-01T21:05:00.000Z",
         "source": "글로벌이코노믹"
-      },
-      {
-        "category": "글로벌",
-        "title": "[2027 전망(중)] 세계 경제, 고금리의 역습⋯한국 경제의 성장 질주는 가능한가 - 포커스온경제",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00Z0lMaHliMDBiSGtUWGh6Z2ZIdzVkRHlDYjF3RXlwZ3RKQU5ZTWlFWWdMOHdXNlQtc0dVM2U1eWUyc2Z5TDFiSFh3cHFRNDQ1dG5TUW1qbkVnelZVYzRvcg?oc=5",
-        "published_at": "2027-01-01T20:07:54.000Z",
-        "source": "포커스온경제"
       }
     ],
-    "fetched_at": "2027-01-01T22:40:22.028Z",
+    "fetched_at": "2027-01-02T03:21:47.468Z",
     "stale": false
   }
 }
