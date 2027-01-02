@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T03:21:45.483Z",
+  "fetched_at": "2027-01-02T11:21:04.164Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
@@ -8,10 +8,10 @@
       "change_pct": -0.26,
       "currency": "KRW",
       "exchange": "CCY",
-      "market_time": "2027-01-01T10:30:20.000Z",
+      "market_time": "2027-01-02T03:30:32.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2027-01-02T03:21:45.664Z",
+    "fetched_at": "2027-01-02T11:21:04.403Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "현대차"
       }
     ],
-    "fetched_at": "2027-01-02T03:21:45.783Z",
+    "fetched_at": "2027-01-02T11:21:04.598Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,7 +133,7 @@
         "name": "아마존"
       }
     ],
-    "fetched_at": "2027-01-02T03:21:45.865Z",
+    "fetched_at": "2027-01-02T11:21:04.722Z",
     "stale": false
   },
   "news": {
@@ -196,6 +196,7 @@
       }
     ],
     "fetched_at": "2027-01-02T03:21:47.468Z",
-    "stale": false
+    "stale": true,
+    "error": "HTTP 429 https://news.google.com/rss/search?q=%EC%A6%9D%EC%8B%9C%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko"
   }
 }
