@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T11:21:04.164Z",
+  "fetched_at": "2027-01-02T18:15:53.481Z",
   "exchange": {
     "data": {
       "symbol": "KRW=X",
@@ -11,7 +11,7 @@
       "market_time": "2027-01-02T03:30:32.000Z",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=1d"
     },
-    "fetched_at": "2027-01-02T11:21:04.403Z",
+    "fetched_at": "2027-01-02T18:15:53.613Z",
     "stale": false
   },
   "stocks_kr": {
@@ -72,7 +72,7 @@
         "name": "현대차"
       }
     ],
-    "fetched_at": "2027-01-02T11:21:04.598Z",
+    "fetched_at": "2027-01-02T18:15:53.737Z",
     "stale": false
   },
   "stocks_us": {
@@ -133,52 +133,59 @@
         "name": "아마존"
       }
     ],
-    "fetched_at": "2027-01-02T11:21:04.722Z",
+    "fetched_at": "2027-01-02T18:15:53.813Z",
     "stale": false
   },
   "news": {
     "data": [
       {
         "category": "증시",
-        "title": "“코스피 반 토막이 버블 붕괴? ‘이 증시’ 붕괴 확률, 70% 넘어” - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdW1XSWUwc3VyeHFLcXVNZWIyNlF6Vm83UUxFeEt2QzRDSEhMcEJUM05tV1FKWF9DWi11UWl0MG1fTGNDTFdkandpQVhDYnpqdzJDRGMzM0haV0o3cUxCa3FHekJobndfSjlFX19XWDhTVFN3QlA1QVkxVDY3TGlyY2xSZERRNWRkUXFZ?oc=5",
-        "published_at": "2027-01-02T00:40:00.000Z",
-        "source": "조선일보"
+        "title": "“누가 뭐래도 주식보단 부동산?”…광교 집주인 vs 증시 투자자 자산 보니 - 매일경제",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lWU52bV9qZkg1QV9UQ0tLVndfSFV5UDQ3bVJzMGhiS0Zya2VEbkpCbWpXZmFFX0I1Vlc4bUg3eWRyS2t5cUNVOFJkVmN4cVljQXJYQQ?oc=5",
+        "published_at": "2027-01-02T12:14:57.000Z",
+        "source": "매일경제"
       },
       {
         "category": "증시",
-        "title": "기대 낮춘 증권가...새해 증시 변수는 '금리·AI' - YTN",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqWmd2Q3pfMEVvQ2QxNmR0WWlfZHVhNldDbWNOWmpVUmVwTWoxQjNoaUxpR1FyQXU4WjBrRDF4Y0RZeFNqMkxhZHN1RGZNQTNSZng2Rk5qVkNzcFVJcEd2enlLdnhGc3ZHNUd6dG9USnJtZkRTb1E?oc=5",
-        "published_at": "2027-01-01T20:26:00.000Z",
-        "source": "YTN"
+        "title": "외국인 '232조' 매도 폭탄 버티다 무너진 코스피…새해 증시 버팀목 될 큰손은? - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ON2MxOS1pbXpmN01TaVdVQXJRSEJCSENRMmduWXJITVdXSWZqbVJxQjkyaWN5X08wbVB2blJhajZVcE9UMGs2MzJuem1kdw?oc=5",
+        "published_at": "2027-01-02T10:40:39.000Z",
+        "source": "전자신문"
       },
       {
         "category": "경제",
-        "title": "[리뷰] 北, 2027년 경제정책 '증산·절약'에 초점…경제 성장 동력 약화하나 - SPN 서울평양뉴스",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaTVo1Z1RxNDltZzVyWjF4MTd6aWloNEVkdGN5Z3BxbGJINVg1bVVYZjhqRmhLMVJMQy1uSVNOeDR0TlVWV19vRWhLSUhhNDhqYUNaakxfTW95WllMUDlSY3pjazhBT0J3cGRn?oc=5",
-        "published_at": "2027-01-01T22:47:34.000Z",
-        "source": "SPN 서울평양뉴스"
+        "title": "[美 이란 공격] '경제 마비' 공언한 이란, 호르무즈 인근 선박 공격 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMUDVVRkdrcTVRN29UQjZ5d0xRamhZTDljZVlhaFpfUzZvTWtCa1JlV3RHY1lJanFWRnhJZzc4LXlnM09POVRoZUJDblZCckRiQWU5SDUzMDdSSGfSAWBBVV95cUxPY251ZTBBTjZVV19DTnVHTTZUV0JHOTFhODZGbUctalUtb3h1MlF2emxmQi15LVM3MmNZMzlZT1ZFN21NUGJndDhMX0g0d214SFJYVXJSV3p5a1JVdUtScnY?oc=5",
+        "published_at": "2027-01-02T16:10:31.000Z",
+        "source": "연합뉴스"
       },
       {
         "category": "경제",
-        "title": "“공급 부족해도 집값 떨어진다” 2027년 부동산 전망 [경제한방] - KBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlZklJbHNNTkFDQThHYV83d3EtNFYwcl9YdDJyUEZLSXNJdHJMNUkyLWhNdFhyM04zbi1xSWg4Y2d3WGxRcjZoLXZMdDRpWGNnSTlEM1VOMDFIYV9abFpvTFR2b1VlZw?oc=5",
-        "published_at": "2027-01-01T20:16:34.000Z",
-        "source": "KBS 뉴스"
+        "title": "이란 \"미국과 동맹국 경제 마비시킬 것\" - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaMGFfdks0MXFWaEhrVmkzcmJUUWZUM3FMTlZUdGF5U1JYX0lkQUhBblFna0IzYmFLQ3FqMlNTQ2JVT1IyY2xXUTB5cjRXbF9xc2tzdzlwX1JzN00yV0dfMEZoa1RwdUU?oc=5",
+        "published_at": "2027-01-02T11:20:00.000Z",
+        "source": "연합뉴스TV"
       },
       {
         "category": "산업",
-        "title": "韓 보건의료산업 기술 美 81.8% 수준…中·日에 밀려 - 데일리메디",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yVlFFSHNuS3FScEZITDFtMTRVRC1GYnlLY0tIQWJyNG9NbWRMclRESlltUDh4UnFiYUUtUzRyTHZHNjVGMFctejRlRURNSjFobUFXUjFRd01Ha21HTVhkeVRGRU9TMEFx?oc=5",
-        "published_at": "2027-01-01T21:40:00.000Z",
-        "source": "데일리메디"
+        "title": "에머슨, 아시아태평양 성장 전략 공개…한국 성장 동력으로 반도체 산업 주목 - 헬로티",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yRXIxMkxwcFJOcjY1Ry1MMXozc1haV21tSmhWa2VmcEpnVkNmQ1ZfWkF0LVFlLUJBbzNEbUNNVHUyYTdoRWV1N3ZMZ3ZkcUxCdV9yenpVSFFrRmFGanpR?oc=5",
+        "published_at": "2027-01-02T10:51:21.000Z",
+        "source": "헬로티"
       },
       {
         "category": "산업",
-        "title": "산업부문 저탄소 전환정책 포럼(2차) 개최 - 국가기후위기대응위원회",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdy1XTWNoQnBrQzZDTDZCQzRTVURpNS1veHhFZ2pNV3ZmQ2tIS0RTU1puZDNBS0lKYTBDeXhfWDB6U094a2I5UkhMLXJ3ZWN5ejA3VmhXam53eU9KRmNqS1BNdlVJMWxpaXV1MHJtcnluamRkak4wd1BSTFRqYmctZ2o4dVR6ek54ek1rZzZ5Y2pjejg0RXNldFhwNTA4Y3JjZ0Y3YXZLM3NoSUVXQ05fQ2xYV29hcDdkYWEzQ2M3WS1ScmJvdm9YSGVlaVpySXBGTEZYaW03aw?oc=5",
-        "published_at": "2027-01-01T14:31:56.000Z",
-        "source": "국가기후위기대응위원회"
+        "title": "시흥산업진흥원 개인정보 유출…그룹웨어 이메일 해킹 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nTU1WWHdQempwQUVqRnJ4MTJka2UtYWZqSjEwUUN3bkVvVlQySGZCQllwX1dXb013dXpYSWY2ZkhfNW5JSHVxU2RiUDdzSi1Xd2ltbVdWMHZFaUHSAWBBVV95cUxQc3FXWC16WTVnR0E2Q3BLd2M0aUJZT3JJa0tteTZzUWN3LVZ4a1c5cUtJdUJNTS1FLXc2a2M5YTBHbUlBZEIzaGlwMFFyS0FKTVktWko4a0VJd3AtRXNtVDc?oc=5",
+        "published_at": "2027-01-02T06:34:00.000Z",
+        "source": "연합뉴스"
+      },
+      {
+        "category": "글로벌",
+        "title": "[국제경제·안보 특집] 중동의 화염, 세계 경제를 흔든다…한국 경제에 닥친 에너지·물가 복합 충격 - 양파티브이뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WUmZwbS01TmJQQl9CNnNIdVl3NXJaeGFCQkVkaGlmcjdHNTllTnczZEw5VlE4MWYwYTZhcGNhV21nUVdtREJKNE03ZnMyVERuNUJob2p5MzROREVYVXlDTE1xWXFreXlu?oc=5",
+        "published_at": "2027-01-02T10:11:24.000Z",
+        "source": "양파티브이뉴스"
       },
       {
         "category": "글로벌",
@@ -186,17 +193,9 @@
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UdWlPd2llWU01eWJnWmVCaXhnVFpYX2lxMjNhdEFMSS1tUTQzYkxGWGp0WWlfUVhrcExqYzQ4QjRiRTJIdzRMSlhPem5vcW1iQ3V1czJpT3hZS3Y3cThab0NGUEptcHVPcFlGZmRDdnhOZ9IBdkFVX3lxTE5ZNzZuT25xV21QOTlFa0tlMVdNdjVzZmdOOUFtOURKSU9HdnFnV3BMNUd3ZW9wXzdBdk5adDV4VW01NE5Nc3p3Q0VlbVZ4LTMzWkVjUGhKVndHUGZ6YXVhRGJnWTdrNVoweUhXbmZVb1Z4T0w2VGc?oc=5",
         "published_at": "2027-01-02T01:10:00.000Z",
         "source": "포춘코리아"
-      },
-      {
-        "category": "글로벌",
-        "title": "[2027 세계 경제안보 질서 대전환⑥] 미국과 중국, 서로 등 돌릴수록 한국의 몸값은 뛴다 - 글로벌이코노믹",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYllyWVJ6V1hfTTZZakVJM3lWYnlDSGhDcmNOUVdxMVcxekJOYzhhV1V0b1dPUzFMTW9sbkVoZ0Q2YllKdjR4UWxzQ1NhamRjMGFYcUd5MkFzUEZIWWlKTEp5X0FzZ3ViVGtwaXJLQ2NpZG9QSDNSWUZDX25zZW4zcmpR?oc=5",
-        "published_at": "2027-01-01T21:05:00.000Z",
-        "source": "글로벌이코노믹"
       }
     ],
-    "fetched_at": "2027-01-02T03:21:47.468Z",
-    "stale": true,
-    "error": "HTTP 429 https://news.google.com/rss/search?q=%EC%A6%9D%EC%8B%9C%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko"
+    "fetched_at": "2027-01-02T18:15:55.356Z",
+    "stale": false
   }
 }
